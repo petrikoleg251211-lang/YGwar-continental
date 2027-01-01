@@ -1,0 +1,591 @@
+add_namespace = YGwarEra
+
+#########################################################
+# 1. AUGUST 1991 — SOVIET AUGUST COUP (GKChP BRANCH)
+#########################################################
+country_event = {
+	id = YGwarEra.1
+	title = YGwarEra.1.t
+	desc = YGwarEra.1.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		date > 1991.8.18
+		NOT = { has_global_flag = ygwar_ussr_dissolved }
+	}
+	mean_time_to_happen = { days = 2 }
+
+	# Historical: Coup fails, Yeltsin rallies Moscow
+	option = {
+		name = YGwarEra.1.a
+		ai_chance = {
+			factor = 90
+			modifier = { factor = 0 has_game_rule = { rule = YGWAR_SOV_FATE_PATH option = SOV_GKCHP_SURVIVAL } }
+		}
+		add_stability = -0.08
+		add_popularity = { ideology = democratic popularity = 0.20 }
+		if = {
+			limit = { has_power_balance = { id = SOV_union_bop } }
+			add_power_balance_value = { id = SOV_union_bop value = 0.45 }
+		}
+		set_global_flag = ygwar_gkchp_failed
+		news_event = { id = YGwarEra.2 days = 1 }
+	}
+
+	# Alt-History: GKChP secures Moscow, USSR survives under hardliners!
+	option = {
+		name = YGwarEra.1.b
+		ai_chance = {
+			factor = 10
+			modifier = { add = 100 has_game_rule = { rule = YGWAR_SOV_FATE_PATH option = SOV_GKCHP_SURVIVAL } }
+		}
+		set_global_flag = ygwar_gkchp_victory
+		add_stability = -0.15
+		add_war_support = 0.15
+		add_political_power = -100
+		add_popularity = { ideology = communism popularity = 0.25 }
+		if = {
+			limit = { has_power_balance = { id = SOV_union_bop } }
+			add_power_balance_value = { id = SOV_union_bop value = -0.60 }
+		}
+		news_event = { id = YGwarEra.2 days = 1 }
+	}
+}
+
+news_event = {
+	id = YGwarEra.2
+	title = YGwarEra.2.t
+	desc = YGwarEra.2.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.2.a }
+}
+
+# October 1993 — Russian Constitutional Crisis
+country_event = {
+	id = YGwarEra.3
+	title = YGwarEra.3.t
+	desc = YGwarEra.3.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		has_global_flag = ygwar_ussr_dissolved
+		date > 1993.10.2
+	}
+	mean_time_to_happen = { days = 3 }
+
+	option = {
+		name = YGwarEra.3.a
+		ai_chance = { factor = 80 }
+		add_stability = -0.06
+		add_political_power = 100
+		add_popularity = { ideology = democratic popularity = 0.12 }
+	}
+	option = {
+		name = YGwarEra.3.b
+		ai_chance = { factor = 20 }
+		add_stability = 0.04
+		add_political_power = -60
+		add_popularity = { ideology = communism popularity = 0.15 }
+	}
+}
+
+#########################################################
+# 2. UKRAINE 1991-1994 — NUCLEAR ARSENAL, CRIMEA FLEET & ELECTION
+#########################################################
+country_event = {
+	id = YGwarEra.5
+	title = YGwarEra.5.t
+	desc = YGwarEra.5.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = yes
+	trigger = {
+		tag = UKR
+		country_exists = UKR
+		date > 1992.4.1
+	}
+	mean_time_to_happen = { days = 15 }
+
+	# Historical: Budapest Memorandum & Denuclearization
+	option = {
+		name = YGwarEra.5.a
+		ai_chance = { factor = 75 }
+		add_stability = 0.06
+		add_political_power = 80
+		random_owned_controlled_state = {
+			limit = { is_core_of = UKR }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+		}
+		add_opinion_modifier = { target = ENG modifier = large_increase }
+		add_opinion_modifier = { target = GER modifier = large_increase }
+		add_opinion_modifier = { target = FRA modifier = large_increase }
+		if = { limit = { has_power_balance = { id = UKR_geopolitics_bop } } add_power_balance_value = { id = UKR_geopolitics_bop value = 0.25 } }
+		set_country_flag = ukr_signed_budapest
+	}
+
+	# Alt-History: Retain the Third-Largest Nuclear Deterrent!
+	option = {
+		name = YGwarEra.5.b
+		ai_chance = { factor = 25 }
+		add_war_support = 0.15
+		add_stability = -0.05
+		army_experience = 40
+		add_tech_bonus = { name = YGwarEra.5.b bonus = 1.0 uses = 2 category = nuclear }
+		if = { limit = { has_power_balance = { id = UKR_geopolitics_bop } } add_power_balance_value = { id = UKR_geopolitics_bop value = 0.35 } }
+		set_country_flag = ukr_kept_nukes
+		news_event = { id = YGwarEra.8 days = 2 }
+	}
+}
+
+news_event = {
+	id = YGwarEra.8
+	title = YGwarEra.8.t
+	desc = YGwarEra.8.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.8.a }
+}
+
+# Sevastopol & Black Sea Fleet Standoff (Crimea = 1108)
+country_event = {
+	id = YGwarEra.6
+	title = YGwarEra.6.t
+	desc = YGwarEra.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	trigger = {
+		tag = UKR
+		owns_state = 1108
+		date > 1992.6.1
+	}
+	mean_time_to_happen = { days = 20 }
+
+	option = {
+		name = YGwarEra.6.a
+		ai_chance = { factor = 75 }
+		navy_experience = 35
+		add_stability = 0.05
+		1108 = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		}
+	}
+	option = {
+		name = YGwarEra.6.b
+		ai_chance = { factor = 25 }
+		navy_experience = 60
+		add_war_support = 0.08
+		add_equipment_to_stockpile = { type = convoy amount = 30 producer = UKR }
+		SOV = { add_opinion_modifier = { target = UKR modifier = medium_decrease } }
+	}
+}
+
+# July 1994 — Ukrainian Presidential Election
+country_event = {
+	id = YGwarEra.7
+	title = YGwarEra.7.t
+	desc = YGwarEra.7.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = yes
+	trigger = {
+		tag = UKR
+		date > 1994.7.10
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarEra.7.a
+		ai_chance = { factor = 60 }
+		add_political_power = 75
+		add_stability = 0.04
+		if = { limit = { has_power_balance = { id = UKR_geopolitics_bop } } add_power_balance_value = { id = UKR_geopolitics_bop value = -0.20 } }
+	}
+	option = {
+		name = YGwarEra.7.b
+		ai_chance = { factor = 40 }
+		add_political_power = 50
+		add_war_support = 0.04
+		if = { limit = { has_power_balance = { id = UKR_geopolitics_bop } } add_power_balance_value = { id = UKR_geopolitics_bop value = 0.25 } }
+	}
+}
+
+#########################################################
+# 3. BALKANS 1990-1998 — SKJ CONGRESS, KNIN, SARAJEVO, STORM, KOSOVO
+#########################################################
+country_event = {
+	id = YGwarEra.10
+	title = YGwarEra.10.t
+	desc = YGwarEra.10.d
+	picture = GFX_report_event_generic_rally_3
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1990.1.22
+	}
+	mean_time_to_happen = { days = 2 }
+
+	# Historical deadlock
+	option = {
+		name = YGwarEra.10.a
+		ai_chance = {
+			factor = 70
+			modifier = { factor = 0 has_game_rule = { rule = YGWAR_YUG_CRISIS_PATH option = YUG_MARKOVIC_SURVIVAL } }
+			modifier = { factor = 0 has_game_rule = { rule = YGWAR_YUG_CRISIS_PATH option = YUG_JNA_TAKEOVER } }
+		}
+		add_stability = -0.06
+		add_political_power = -40
+		if = { limit = { has_power_balance = { id = YUG_federation_bop } } add_power_balance_value = { id = YUG_federation_bop value = -0.15 } }
+	}
+
+	# Markovic Reform Compromise
+	option = {
+		name = YGwarEra.10.b
+		ai_chance = {
+			factor = 20
+			modifier = { add = 100 has_game_rule = { rule = YGWAR_YUG_CRISIS_PATH option = YUG_MARKOVIC_SURVIVAL } }
+		}
+		add_stability = 0.05
+		add_political_power = -50
+		if = { limit = { has_power_balance = { id = YUG_federation_bop } } add_power_balance_value = { id = YUG_federation_bop value = 0.30 } }
+	}
+
+	# Emergency JNA Federal Mandate
+	option = {
+		name = YGwarEra.10.c
+		ai_chance = {
+			factor = 10
+			modifier = { add = 100 has_game_rule = { rule = YGWAR_YUG_CRISIS_PATH option = YUG_JNA_TAKEOVER } }
+		}
+		add_war_support = 0.10
+		add_stability = -0.10
+		army_experience = 25
+		if = { limit = { has_power_balance = { id = YUG_federation_bop } } add_power_balance_value = { id = YUG_federation_bop value = -0.35 } }
+	}
+}
+
+# August 1990 — Log Revolution in Knin
+country_event = {
+	id = YGwarEra.11
+	title = YGwarEra.11.t
+	desc = YGwarEra.11.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1990.8.17
+	}
+	mean_time_to_happen = { days = 3 }
+
+	option = {
+		name = YGwarEra.11.a
+		add_stability = -0.05
+		add_war_support = 0.05
+		add_named_threat = { threat = 3 name = YGwarEra.11.t }
+	}
+}
+
+# 1992 — Siege of Sarajevo
+country_event = {
+	id = YGwarEra.12
+	title = YGwarEra.12.t
+	desc = YGwarEra.12.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		tag = BOS
+		has_war = yes
+		date > 1992.4.5
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarEra.12.a
+		add_war_support = 0.12
+		add_manpower = 25000
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = BOS }
+	}
+}
+
+# August 1995 — Operation Storm (Oluja)
+country_event = {
+	id = YGwarEra.13
+	title = YGwarEra.13.t
+	desc = YGwarEra.13.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		tag = CRO
+		country_exists = RSK
+		date > 1995.8.1
+	}
+	mean_time_to_happen = { days = 4 }
+
+	option = {
+		name = YGwarEra.13.a
+		ai_chance = { factor = 90 }
+		add_war_support = 0.10
+		army_experience = 40
+		if = {
+			limit = { NOT = { has_war_with = RSK } }
+			declare_war_on = { target = RSK type = annex_everything }
+		}
+	}
+	option = {
+		name = YGwarEra.13.b
+		ai_chance = { factor = 10 }
+		add_political_power = 50
+		add_stability = 0.05
+	}
+}
+
+# 1998 — Kosovo Escalation
+country_event = {
+	id = YGwarEra.14
+	title = YGwarEra.14.t
+	desc = YGwarEra.14.d
+	picture = GFX_report_event_generic_army
+	fire_only_once = yes
+	trigger = {
+		OR = { tag = SER tag = YUG }
+		controls_state = 54
+		date > 1998.3.1
+	}
+	mean_time_to_happen = { days = 15 }
+
+	option = {
+		name = YGwarEra.14.a
+		ai_chance = { factor = 80 }
+		add_war_support = 0.08
+		add_stability = -0.05
+		add_named_threat = { threat = 6 name = YGwarEra.14.t }
+	}
+	option = {
+		name = YGwarEra.14.b
+		ai_chance = { factor = 20 }
+		add_political_power = -75
+		add_stability = 0.05
+	}
+}
+
+#########################################################
+# 4. EUROPE & MIDDLE EAST 1990s MILESTONES
+#########################################################
+# February 1992 — Treaty of Maastricht (Founding of the European Union)
+country_event = {
+	id = YGwarEra.16
+	title = YGwarEra.16.t
+	desc = YGwarEra.16.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		date > 1992.2.7
+		has_government = democratic
+	}
+	mean_time_to_happen = { days = 3 }
+
+	option = {
+		name = YGwarEra.16.a
+		every_country = {
+			limit = {
+				OR = { tag = GER tag = FRA tag = ITA tag = ENG tag = HOL tag = BEL tag = LUX tag = SPR tag = POR tag = GRE tag = DEN tag = IRE }
+				has_government = democratic
+			}
+			add_political_power = 60
+			add_stability = 0.04
+		}
+		set_global_flag = ygwar_maastricht_signed
+		news_event = { id = YGwarEra.17 days = 1 }
+	}
+}
+
+news_event = {
+	id = YGwarEra.17
+	title = YGwarEra.17.t
+	desc = YGwarEra.17.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.17.a }
+}
+
+# September 1993 — Oslo Accords
+country_event = {
+	id = YGwarEra.18
+	title = YGwarEra.18.t
+	desc = YGwarEra.18.d
+	picture = GFX_report_event_generic_sign_treaty1
+	fire_only_once = yes
+	trigger = {
+		tag = ISR
+		date > 1993.9.13
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarEra.18.a
+		ai_chance = { factor = 80 }
+		add_stability = 0.06
+		add_political_power = 60
+		add_opinion_modifier = { target = EGY modifier = medium_increase }
+		add_opinion_modifier = { target = JOR modifier = medium_increase }
+		news_event = { id = YGwarEra.19 days = 1 }
+	}
+	option = {
+		name = YGwarEra.18.b
+		ai_chance = { factor = 20 }
+		add_war_support = 0.08
+		add_stability = -0.04
+	}
+}
+
+news_event = {
+	id = YGwarEra.19
+	title = YGwarEra.19.t
+	desc = YGwarEra.19.d
+	picture = GFX_news_event_ygwar_gulf
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.19.a }
+}
+
+# 1999 — NATO Eastern Enlargement (Poland, Hungary, Czech Republic)
+country_event = {
+	id = YGwarEra.20
+	title = YGwarEra.20.t
+	desc = YGwarEra.20.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_faction_leader = yes
+		has_global_flag = ygwar_warsaw_pact_dissolved
+		date > 1999.3.12
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarEra.20.a
+		ai_chance = { factor = 90 }
+		every_country = {
+			limit = {
+				OR = { tag = POL tag = HUN tag = CZE }
+				is_in_faction = no
+				has_government = democratic
+				has_war = no
+			}
+			ENG = { add_to_faction = PREV }
+		}
+		news_event = { id = YGwarEra.21 days = 1 }
+	}
+	option = {
+		name = YGwarEra.20.b
+		ai_chance = { factor = 10 }
+		add_political_power = -50
+	}
+}
+
+news_event = {
+	id = YGwarEra.21
+	title = YGwarEra.21.t
+	desc = YGwarEra.21.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.21.a }
+}
+
+# 1990 Gulf Oil Price Shock
+country_event = {
+	id = YGwarEra.22
+	title = YGwarEra.22.t
+	desc = YGwarEra.22.d
+	picture = GFX_report_event_generic_read_write
+	fire_only_once = yes
+	trigger = {
+		tag = SAU
+		has_global_flag = ygwar_gulf_war_started
+	}
+	mean_time_to_happen = { days = 10 }
+
+	option = {
+		name = YGwarEra.22.a
+		add_political_power = 120
+		add_fuel = 100000
+		NOR = { add_political_power = 80 }
+		SOV = { add_political_power = 80 }
+		ENG = { add_political_power = 60 }
+	}
+}
+
+#########################################################
+# 5. SCRIPTED PEACE WORLD NEWS EVENTS (100..106)
+#########################################################
+news_event = {
+	id = YGwarEra.100
+	title = YGwarEra.100.t
+	desc = YGwarEra.100.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.100.a }
+}
+news_event = {
+	id = YGwarEra.101
+	title = YGwarEra.101.t
+	desc = YGwarEra.101.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.101.a }
+}
+news_event = {
+	id = YGwarEra.102
+	title = YGwarEra.102.t
+	desc = YGwarEra.102.d
+	picture = GFX_news_event_ygwar_gulf
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.102.a }
+}
+news_event = {
+	id = YGwarEra.103
+	title = YGwarEra.103.t
+	desc = YGwarEra.103.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.103.a }
+}
+news_event = {
+	id = YGwarEra.104
+	title = YGwarEra.104.t
+	desc = YGwarEra.104.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.104.a }
+}
+news_event = {
+	id = YGwarEra.105
+	title = YGwarEra.105.t
+	desc = YGwarEra.105.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.105.a }
+}
+news_event = {
+	id = YGwarEra.106
+	title = YGwarEra.106.t
+	desc = YGwarEra.106.d
+	picture = GFX_news_event_ygwar_kremlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarEra.106.a }
+}

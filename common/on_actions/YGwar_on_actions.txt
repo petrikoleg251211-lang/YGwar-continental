@@ -1,19 +1,42 @@
 on_actions = {
-	# Game start: guarantee the cores written in history/states (federal core on everything, national core per republic).
+	# Game start: guarantee cores and initialize 1990s Balance of Power scales.
 	on_startup = {
 		effect = {
 			YUG = {
 				YGwar_ensure_cores = yes
+				set_power_balance = {
+					id = YUG_federation_bop
+					left_side = YUG_bop_centralism_side
+					right_side = YUG_bop_confederal_side
+				}
+			}
+			SOV = {
+				set_power_balance = {
+					id = SOV_union_bop
+					left_side = SOV_bop_gkchp_side
+					right_side = SOV_bop_reform_side
+				}
 			}
 		}
 	}
-	# Vanilla on_weekly fires for every country; the crisis tick is limited to YUG.
+	# Weekly tick: YUG federation crisis & unity + UKR BoP activation upon independence.
 	on_weekly = {
 		effect = {
 			if = {
 				limit = { tag = YUG }
 				YGwar_crisis_tick = yes
 				YGwar_unity_weekly_eval = yes
+			}
+			if = {
+				limit = {
+					tag = UKR
+					NOT = { has_any_power_balance = yes }
+				}
+				set_power_balance = {
+					id = UKR_geopolitics_bop
+					left_side = UKR_bop_multivector_side
+					right_side = UKR_bop_euroatlantic_side
+				}
 			}
 		}
 	}

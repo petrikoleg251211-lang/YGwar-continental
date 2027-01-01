@@ -1,0 +1,71 @@
+YGwar_bop_decisions_cat = {
+	YGwar_bop_yug_empower_jna = {
+		icon = decision_generic_military_pressure
+		visible = { tag = YUG has_power_balance = { id = YUG_federation_bop } }
+		cost = 35
+		days_re_enable = 60
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_power_balance_value = { id = YUG_federation_bop value = -0.15 }
+			army_experience = 10
+		}
+	}
+	YGwar_bop_yug_markovic_reforms = {
+		icon = decision_generic_political_pressure
+		visible = { tag = YUG has_power_balance = { id = YUG_federation_bop } }
+		cost = 35
+		days_re_enable = 60
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_power_balance_value = { id = YUG_federation_bop value = 0.15 }
+			add_stability = 0.02
+		}
+	}
+	YGwar_bop_sov_empower_gkchp = {
+		icon = decision_generic_military_pressure
+		visible = { tag = SOV has_power_balance = { id = SOV_union_bop } NOT = { has_global_flag = ygwar_ussr_dissolved } }
+		cost = 40
+		days_re_enable = 60
+		ai_will_do = {
+			factor = 1
+			modifier = { add = 10 has_game_rule = { rule = YGWAR_SOV_FATE_PATH option = SOV_GKCHP_SURVIVAL } }
+		}
+		complete_effect = {
+			add_power_balance_value = { id = SOV_union_bop value = -0.18 }
+			add_war_support = 0.03
+		}
+	}
+	YGwar_bop_sov_republic_concessions = {
+		icon = decision_generic_political_pressure
+		visible = { tag = SOV has_power_balance = { id = SOV_union_bop } NOT = { has_global_flag = ygwar_ussr_dissolved } }
+		cost = 40
+		days_re_enable = 60
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_power_balance_value = { id = SOV_union_bop value = 0.18 }
+			add_stability = 0.02
+		}
+	}
+	YGwar_bop_ukr_euroatlantic_drive = {
+		icon = decision_generic_political_pressure
+		visible = { tag = UKR has_power_balance = { id = UKR_geopolitics_bop } }
+		cost = 35
+		days_re_enable = 60
+		ai_will_do = { factor = 3 }
+		complete_effect = {
+			add_power_balance_value = { id = UKR_geopolitics_bop value = 0.18 }
+			army_experience = 10
+		}
+	}
+	YGwar_bop_ukr_cis_trade_links = {
+		icon = decision_generic_industry
+		visible = { tag = UKR has_power_balance = { id = UKR_geopolitics_bop } }
+		cost = 35
+		days_re_enable = 60
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			add_power_balance_value = { id = UKR_geopolitics_bop value = -0.18 }
+			add_political_power = 25
+		}
+	}
+}

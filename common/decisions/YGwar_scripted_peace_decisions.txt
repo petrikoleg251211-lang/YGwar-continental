@@ -1,0 +1,185 @@
+YGwar_scripted_peace_cat = {
+
+	YGwar_peace_dayton_accords = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = BOS tag = SER tag = RSB tag = CRO }
+			OR = {
+				has_war_with = BOS
+				has_war_with = RSB
+				has_war_with = SER
+			}
+		}
+		available = {
+			date > 1993.6.1
+		}
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+			modifier = { add = 20 date > 1995.10.1 }
+		}
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = { tag = BOS tag = RSB tag = SER tag = CRO tag = HRZ tag = YUG }
+					has_war_with = ROOT
+				}
+				white_peace = ROOT
+			}
+			if = { limit = { country_exists = BOS country_exists = RSB BOS = { has_war_with = RSB } } BOS = { white_peace = RSB } }
+			if = { limit = { country_exists = BOS country_exists = SER BOS = { has_war_with = SER } } BOS = { white_peace = SER } }
+			if = { limit = { country_exists = BOS country_exists = HRZ BOS = { has_war_with = HRZ } } BOS = { white_peace = HRZ } }
+			add_stability = 0.08
+			add_political_power = 50
+			set_global_flag = ygwar_dayton_signed
+			news_event = { id = YGwarEra.100 days = 1 }
+		}
+	}
+
+	YGwar_peace_erdut_croatia = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = CRO tag = RSK tag = SER }
+			OR = { has_war_with = RSK has_war_with = CRO }
+		}
+		available = {
+			date > 1992.6.1
+		}
+		cost = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+			modifier = { add = 15 date > 1995.8.1 }
+		}
+		complete_effect = {
+			if = { limit = { country_exists = CRO country_exists = RSK CRO = { has_war_with = RSK } } CRO = { white_peace = RSK } }
+			if = { limit = { country_exists = CRO country_exists = SER CRO = { has_war_with = SER } } CRO = { white_peace = SER } }
+			if = { limit = { country_exists = CRO country_exists = YUG CRO = { has_war_with = YUG } } CRO = { white_peace = YUG } }
+			add_stability = 0.06
+			set_global_flag = ygwar_erdut_signed
+			news_event = { id = YGwarEra.101 days = 1 }
+		}
+	}
+
+	YGwar_peace_safwan_gulf = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = ENG tag = SAU tag = IRQ }
+			has_global_flag = ygwar_gulf_war_started
+			OR = { has_war_with = IRQ has_war_with = ENG has_war_with = SAU }
+		}
+		available = {
+			date > 1991.3.1
+			OR = {
+				NOT = { IRQ = { controls_state = 697 } }
+				date > 1991.8.1
+			}
+		}
+		cost = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 5
+			modifier = { add = 25 NOT = { IRQ = { controls_state = 697 } } }
+		}
+		complete_effect = {
+			if = {
+				limit = { NOT = { country_exists = KUW } }
+				KUW = {
+					transfer_state = 697
+					transfer_state = 698
+				}
+			}
+			else = {
+				KUW = {
+					if = { limit = { NOT = { owns_state = 697 } } transfer_state = 697 }
+					if = { limit = { NOT = { owns_state = 698 } } transfer_state = 698 }
+				}
+			}
+			every_country = {
+				limit = { has_war_with = IRQ }
+				white_peace = IRQ
+			}
+			set_global_flag = ygwar_gulf_war_ended
+			add_stability = 0.05
+			news_event = { id = YGwarEra.102 days = 1 }
+		}
+	}
+
+	YGwar_peace_bishkek_karabakh = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = AZR tag = NGK tag = ARM }
+			OR = { has_war_with = NGK has_war_with = AZR }
+		}
+		available = { date > 1993.6.1 }
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+			modifier = { add = 20 date > 1994.5.1 }
+		}
+		complete_effect = {
+			if = { limit = { AZR = { has_war_with = NGK } } AZR = { white_peace = NGK } }
+			if = { limit = { AZR = { has_war_with = ARM } } AZR = { white_peace = ARM } }
+			add_stability = 0.05
+			news_event = { id = YGwarEra.103 days = 1 }
+		}
+	}
+
+	YGwar_peace_dniestr_truce = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = MOL tag = PMR }
+			OR = { has_war_with = PMR has_war_with = MOL }
+		}
+		available = { date > 1992.7.1 }
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 15 }
+		complete_effect = {
+			if = { limit = { MOL = { has_war_with = PMR } } MOL = { white_peace = PMR } }
+			add_stability = 0.05
+			news_event = { id = YGwarEra.104 days = 1 }
+		}
+	}
+
+	YGwar_peace_caucasus_ceasefire = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = GEO tag = ABK tag = SOS }
+			OR = { has_war_with = ABK has_war_with = SOS has_war_with = GEO }
+		}
+		available = { date > 1993.6.1 }
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 15 }
+		complete_effect = {
+			if = { limit = { GEO = { has_war_with = ABK } } GEO = { white_peace = ABK } }
+			if = { limit = { GEO = { has_war_with = SOS } } GEO = { white_peace = SOS } }
+			add_stability = 0.05
+			news_event = { id = YGwarEra.105 days = 1 }
+		}
+	}
+
+	YGwar_peace_khasavyurt_chechnya = {
+		icon = decision_generic_political_pressure
+		visible = {
+			OR = { tag = SOV tag = RUS tag = CHE }
+			OR = { has_war_with = CHE has_war_with = SOV has_war_with = RUS }
+		}
+		available = { date > 1995.8.1 }
+		cost = 30
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 1
+			modifier = { add = 20 date > 1996.8.1 }
+		}
+		complete_effect = {
+			if = { limit = { SOV = { has_war_with = CHE } } SOV = { white_peace = CHE } }
+			if = { limit = { RUS = { has_war_with = CHE } } RUS = { white_peace = CHE } }
+			add_stability = 0.06
+			news_event = { id = YGwarEra.106 days = 1 }
+		}
+	}
+}

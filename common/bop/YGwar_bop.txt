@@ -1,0 +1,211 @@
+# YGwar 1990s Balance of Power Systems
+
+YUG_federation_bop = {
+	initial_value = 0.0
+	left_side = YUG_bop_centralism_side
+	right_side = YUG_bop_confederal_side
+	decision_category = YGwar_bop_decisions_cat
+
+	range = {
+		id = YUG_bop_equilibrium
+		min = -0.15
+		max = 0.15
+		modifier = {
+			political_power_factor = 0.05
+			stability_factor = 0.03
+		}
+	}
+
+	side = {
+		id = YUG_bop_centralism_side
+		icon = GFX_idea_generic_manpower_bonus
+
+		range = {
+			id = YUG_bop_centralism_low
+			min = -0.55
+			max = -0.15
+			modifier = {
+				war_support_factor = 0.06
+				army_org_factor = 0.04
+				stability_factor = -0.04
+			}
+		}
+		range = {
+			id = YUG_bop_centralism_high
+			min = -1.0
+			max = -0.55
+			modifier = {
+				war_support_factor = 0.12
+				army_org_factor = 0.08
+				mobilization_speed = 0.15
+				stability_factor = -0.10
+			}
+		}
+	}
+
+	side = {
+		id = YUG_bop_confederal_side
+		icon = GFX_idea_generic_pp_unity_bonus
+
+		range = {
+			id = YUG_bop_confederal_low
+			min = 0.15
+			max = 0.55
+			modifier = {
+				stability_factor = 0.05
+				production_speed_industrial_complex_factor = 0.08
+				war_support_factor = -0.04
+			}
+		}
+		range = {
+			id = YUG_bop_confederal_high
+			min = 0.55
+			max = 1.0
+			modifier = {
+				stability_factor = 0.10
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.10
+				war_support_factor = -0.10
+			}
+		}
+	}
+}
+
+SOV_union_bop = {
+	initial_value = 0.0
+	left_side = SOV_bop_gkchp_side
+	right_side = SOV_bop_reform_side
+	decision_category = YGwar_bop_decisions_cat
+
+	range = {
+		id = SOV_bop_perestroika_center
+		min = -0.15
+		max = 0.15
+		modifier = {
+			political_power_factor = 0.05
+			research_speed_factor = 0.03
+		}
+	}
+
+	side = {
+		id = SOV_bop_gkchp_side
+		icon = GFX_idea_generic_communism_drift_bonus
+
+		range = {
+			id = SOV_bop_gkchp_low
+			min = -0.55
+			max = -0.15
+			modifier = {
+				industrial_capacity_factory = 0.06
+				war_support_factor = 0.06
+				stability_factor = -0.04
+			}
+		}
+		range = {
+			id = SOV_bop_gkchp_high
+			min = -1.0
+			max = -0.55
+			modifier = {
+				industrial_capacity_factory = 0.12
+				war_support_factor = 0.12
+				command_power_gain_mult = 0.20
+				stability_factor = -0.10
+			}
+		}
+	}
+
+	side = {
+		id = SOV_bop_reform_side
+		icon = GFX_idea_generic_democratic_drift_bonus
+
+		range = {
+			id = SOV_bop_reform_low
+			min = 0.15
+			max = 0.55
+			modifier = {
+				production_speed_industrial_complex_factor = 0.08
+				trade_opinion_factor = 0.15
+				war_support_factor = -0.05
+			}
+		}
+		range = {
+			id = SOV_bop_reform_high
+			min = 0.55
+			max = 1.0
+			modifier = {
+				production_speed_industrial_complex_factor = 0.14
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.06
+				war_support_factor = -0.10
+			}
+		}
+	}
+}
+
+UKR_geopolitics_bop = {
+	initial_value = 0.0
+	left_side = UKR_bop_multivector_side
+	right_side = UKR_bop_euroatlantic_side
+	decision_category = YGwar_bop_decisions_cat
+
+	range = {
+		id = UKR_bop_sovereign_center
+		min = -0.15
+		max = 0.15
+		modifier = {
+			stability_factor = 0.05
+			political_power_factor = 0.05
+		}
+	}
+
+	side = {
+		id = UKR_bop_multivector_side
+		icon = GFX_idea_generic_production_bonus
+
+		range = {
+			id = UKR_bop_multivector_low
+			min = -0.55
+			max = -0.15
+			modifier = {
+				local_resources_factor = 0.08
+				production_speed_industrial_complex_factor = 0.06
+			}
+		}
+		range = {
+			id = UKR_bop_multivector_high
+			min = -1.0
+			max = -0.55
+			modifier = {
+				local_resources_factor = 0.15
+				production_speed_industrial_complex_factor = 0.12
+				trade_opinion_factor = 0.15
+			}
+		}
+	}
+
+	side = {
+		id = UKR_bop_euroatlantic_side
+		icon = GFX_idea_generic_morale_bonus
+
+		range = {
+			id = UKR_bop_euroatlantic_low
+			min = 0.15
+			max = 0.55
+			modifier = {
+				army_org_factor = 0.05
+				research_speed_factor = 0.04
+			}
+		}
+		range = {
+			id = UKR_bop_euroatlantic_high
+			min = 0.55
+			max = 1.0
+			modifier = {
+				army_org_factor = 0.10
+				army_defence_factor = 0.08
+				research_speed_factor = 0.08
+				war_support_factor = 0.08
+			}
+		}
+	}
+}

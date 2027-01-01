@@ -1,0 +1,6 @@
+YGwar_scripted_peace_cat = {
+	icon = decision_category_generic_political_actions
+	priority = 90
+	allowed = { always = yes }
+	visible = { has_war = yes }
+}

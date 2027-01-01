@@ -1,0 +1,86 @@
+# YGwar 1990s Custom AI & Scenario Game Rules
+
+YGWAR_YUG_CRISIS_PATH = {
+	name = "YGWAR_YUG_CRISIS_PATH"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "YGWAR_YUG_CRISIS_DEFAULT_DESC"
+	}
+	option = {
+		name = YUG_HISTORICAL_BREAKUP
+		text = "YGWAR_RULE_YUG_HISTORICAL"
+		desc = "YGWAR_RULE_YUG_HISTORICAL_DESC"
+	}
+	option = {
+		name = YUG_MARKOVIC_SURVIVAL
+		text = "YGWAR_RULE_YUG_MARKOVIC"
+		desc = "YGWAR_RULE_YUG_MARKOVIC_DESC"
+	}
+	option = {
+		name = YUG_JNA_TAKEOVER
+		text = "YGWAR_RULE_YUG_JNA"
+		desc = "YGWAR_RULE_YUG_JNA_DESC"
+	}
+}
+
+YGWAR_SOV_FATE_PATH = {
+	name = "YGWAR_SOV_FATE_PATH"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "YGWAR_SOV_FATE_DEFAULT_DESC"
+	}
+	option = {
+		name = SOV_HISTORICAL_DISSOLUTION
+		text = "YGWAR_RULE_SOV_HISTORICAL"
+		desc = "YGWAR_RULE_SOV_HISTORICAL_DESC"
+	}
+	option = {
+		name = SOV_GKCHP_SURVIVAL
+		text = "YGWAR_RULE_SOV_GKCHP"
+		desc = "YGWAR_RULE_SOV_GKCHP_DESC"
+	}
+}
+
+YGWAR_GER_REUNIFICATION_PATH = {
+	name = "YGWAR_GER_REUNIFICATION_PATH"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "YGWAR_GER_DEFAULT_DESC"
+	}
+	option = {
+		name = GER_HISTORICAL_REUNIFICATION
+		text = "YGWAR_RULE_GER_HISTORICAL"
+		desc = "YGWAR_RULE_GER_HISTORICAL_DESC"
+	}
+	option = {
+		name = GER_INDEPENDENT_DDR
+		text = "YGWAR_RULE_GER_DDR_STAYS"
+		desc = "YGWAR_RULE_GER_DDR_STAYS_DESC"
+	}
+}
+
+YGWAR_GULF_CRISIS_PATH = {
+	name = "YGWAR_GULF_CRISIS_PATH"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "YGWAR_GULF_DEFAULT_DESC"
+	}
+	option = {
+		name = GULF_HISTORICAL_WAR
+		text = "YGWAR_RULE_GULF_WAR"
+		desc = "YGWAR_RULE_GULF_WAR_DESC"
+	}
+	option = {
+		name = GULF_PEACEFUL_SETTLEMENT
+		text = "YGWAR_RULE_GULF_PEACE"
+		desc = "YGWAR_RULE_GULF_PEACE_DESC"
+	}
+}

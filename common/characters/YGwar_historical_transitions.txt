@@ -5,7 +5,7 @@ characters = {
 			civilian = { large = "GFX_portrait_real_RUS_boris_yeltsin" }
 		}
 		country_leader = {
-			ideology = liberalism
+			ideology = market_reformism
 			expire = "2008.1.1.1"
 			id = -1
 		}

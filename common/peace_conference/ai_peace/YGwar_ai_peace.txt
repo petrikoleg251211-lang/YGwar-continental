@@ -1,0 +1,94 @@
+# YGwar Anti-Border-Gore Peace Conference AI Desires
+
+peace_ai_desires = {
+	# Strongly prefer taking own cores and claims
+	ygwar_take_cores = {
+		peace_action_type = take_states
+		enable = {
+			ROOT.FROM.FROM.FROM = {
+				is_core_of = ROOT
+			}
+		}
+		ai_desire = 120
+	}
+
+	ygwar_take_claims = {
+		peace_action_type = take_states
+		enable = {
+			ROOT.FROM.FROM.FROM = {
+				is_claimed_by = ROOT
+			}
+		}
+		ai_desire = 80
+	}
+
+	# Prefer contiguous border expansion
+	ygwar_contiguous_states = {
+		peace_action_type = take_states
+		enable = {
+			ROOT.FROM.FROM.FROM = {
+				any_neighbor_state = {
+					OR = {
+						is_owned_by = ROOT
+						pc_is_state_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		ai_desire = 35
+	}
+
+	# Strongly discourage annexing distant non-core/non-claim enclaves (anti-border-gore)
+	ygwar_avoid_distant_border_gore = {
+		peace_action_type = take_states
+		enable = {
+			ROOT.FROM.FROM.FROM = {
+				NOT = { is_core_of = ROOT }
+				NOT = { is_claimed_by = ROOT }
+				NOT = {
+					any_neighbor_state = {
+						OR = {
+							is_owned_by = ROOT
+							pc_is_state_claimed_by = ROOT
+						}
+					}
+				}
+			}
+		}
+		ai_desire = -90
+	}
+
+	# Democracies prefer liberating or puppet/government change over annexing foreign cores
+	ygwar_democratic_liberate = {
+		peace_action_type = { liberate force_government }
+		enable = {
+			ROOT = { has_government = democratic }
+		}
+		ai_desire = 65
+	}
+
+	ygwar_democratic_avoid_annex = {
+		peace_action_type = take_states
+		enable = {
+			ROOT = { has_government = democratic }
+			ROOT.FROM.FROM.FROM = {
+				NOT = { is_core_of = ROOT }
+				NOT = { is_claimed_by = ROOT }
+			}
+		}
+		ai_desire = -75
+	}
+
+	# Non-democracies prefer puppet/buffer states when far from home
+	ygwar_prefer_buffer_puppet = {
+		peace_action_type = puppet
+		enable = {
+			ROOT = { NOT = { has_government = democratic } }
+			ROOT.FROM.FROM.FROM = {
+				NOT = { is_core_of = ROOT }
+				NOT = { is_claimed_by = ROOT }
+			}
+		}
+		ai_desire = 40
+	}
+}

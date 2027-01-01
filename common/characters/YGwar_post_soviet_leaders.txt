@@ -54,7 +54,7 @@ characters = {
 			army = { large = "GFX_portrait_real_archival_civilian_90s" }
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = authoritarian_presidentialism
 			expire = "2020.1.1"
 			id = -1
 		}

@@ -22,7 +22,10 @@ country_event = {
 
 	option = {
 		name = YGwarGeo.1.a
-		ai_chance = { factor = 95 }
+		ai_chance = {
+			factor = 95
+			modifier = { factor = 0 has_game_rule = { rule = YGWAR_GULF_CRISIS_PATH option = GULF_PEACEFUL_SETTLEMENT } }
+		}
 		add_named_threat = { threat = 12 name = YGwarGeo_gulf_threat }
 		declare_war_on = {
 			target = KUW
@@ -34,7 +37,10 @@ country_event = {
 
 	option = {
 		name = YGwarGeo.1.b
-		ai_chance = { factor = 5 }
+		ai_chance = {
+			factor = 5
+			modifier = { add = 100 has_game_rule = { rule = YGWAR_GULF_CRISIS_PATH option = GULF_PEACEFUL_SETTLEMENT } }
+		}
 		add_political_power = -75
 		add_stability = -0.05
 	}
@@ -125,6 +131,7 @@ country_event = {
 		tag = GER
 		date > 1990.10.2
 		country_exists = DDR
+		NOT = { has_game_rule = { rule = YGWAR_GER_REUNIFICATION_PATH option = GER_INDEPENDENT_DDR } }
 		NOT = { has_war_with = DDR }
 	}
 
@@ -232,7 +239,11 @@ country_event = {
 
 	option = {
 		name = YGwarGeo.8.a
-		ai_chance = { factor = 95 }
+		ai_chance = {
+			factor = 95
+			modifier = { factor = 0 has_game_rule = { rule = YGWAR_SOV_FATE_PATH option = SOV_GKCHP_SURVIVAL } }
+			modifier = { factor = 0 has_global_flag = ygwar_gkchp_victory }
+		}
 		if = {
 			limit = { is_faction_leader = yes }
 			dismantle_faction = yes
@@ -270,7 +281,11 @@ country_event = {
 
 	option = {
 		name = YGwarGeo.8.b
-		ai_chance = { factor = 5 }
+		ai_chance = {
+			factor = 5
+			modifier = { add = 100 has_game_rule = { rule = YGWAR_SOV_FATE_PATH option = SOV_GKCHP_SURVIVAL } }
+			modifier = { add = 100 has_global_flag = ygwar_gkchp_victory }
+		}
 		add_stability = -0.25
 		add_war_support = -0.15
 		add_political_power = -200

@@ -1,0 +1,14 @@
+YGwar_bop_decisions_cat = {
+	icon = decision_category_generic_political_actions
+	priority = 95
+	allowed = {
+		OR = {
+			original_tag = YUG
+			original_tag = SOV
+			original_tag = UKR
+		}
+	}
+	visible = {
+		has_any_power_balance = yes
+	}
+}

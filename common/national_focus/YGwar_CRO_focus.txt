@@ -278,4 +278,236 @@ focus_tree = {
 		}
 	}
 	# --- YGWAR_EXPANSION_CRO_END ---
+
+	# --- YGWAR_FOCUS_EXPANSION_START ---
+	focus = {
+		id = CRO_exp_croatian_destiny
+		icon = GFX_goal_generic_national_unity
+		x = 20
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_political_power = 90
+		}
+	}
+	focus = {
+		id = CRO_exp_guards_brigades
+		icon = GFX_goal_generic_special_forces
+		x = 16
+		y = 1
+		cost = 7
+		prerequisite = { focus = CRO_exp_croatian_destiny }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_ideas = CRO_exp_guards_brigades_idea
+			army_experience = 40
+		}
+	}
+	focus = {
+		id = CRO_exp_break_embargo
+		icon = GFX_goal_generic_military_deal
+		x = 16
+		y = 2
+		cost = 7
+		prerequisite = { focus = CRO_exp_guards_brigades }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 producer = CRO }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 120 producer = CRO }
+		}
+	}
+	focus = {
+		id = CRO_exp_operation_storm
+		icon = GFX_goal_generic_major_war
+		x = 16
+		y = 3
+		cost = 7
+		prerequisite = { focus = CRO_exp_break_embargo }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_war_support = 0.12
+			army_experience = 45
+		}
+	}
+	focus = {
+		id = CRO_exp_washington_accord
+		icon = GFX_goal_generic_alliance
+		x = 16
+		y = 4
+		cost = 7
+		prerequisite = { focus = CRO_exp_operation_storm }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_opinion_modifier = { target = BOS modifier = large_increase }
+			add_stability = 0.08
+		}
+	}
+	focus = {
+		id = CRO_exp_dalmatian_ports
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 20
+		y = 1
+		cost = 7
+		prerequisite = { focus = CRO_exp_croatian_destiny }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_ideas = CRO_exp_adriatic_boom_idea
+		}
+	}
+	focus = {
+		id = CRO_exp_zagreb_split_hwy
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = CRO_exp_dalmatian_ports }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = CRO_exp_german_partnership
+		icon = GFX_goal_support_democracy
+		x = 20
+		y = 3
+		cost = 7
+		prerequisite = { focus = CRO_exp_zagreb_split_hwy }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = large_increase }
+			add_opinion_modifier = { target = AUS modifier = large_increase }
+			add_political_power = 90
+		}
+	}
+	focus = {
+		id = CRO_exp_euroatlantic_road
+		icon = GFX_goal_generic_improve_relations
+		x = 20
+		y = 4
+		cost = 7
+		prerequisite = { focus = CRO_exp_german_partnership }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = CRO_exp_djuro_djakovic
+		icon = GFX_goal_generic_army_tanks
+		x = 24
+		y = 1
+		cost = 7
+		prerequisite = { focus = CRO_exp_croatian_destiny }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_tech_bonus = { name = CRO_exp_djuro_djakovic bonus = 0.75 uses = 2 category = armor }
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = CRO_exp_adriatic_flotilla
+		icon = GFX_goal_generic_navy_cruiser
+		x = 24
+		y = 2
+		cost = 7
+		prerequisite = { focus = CRO_exp_djuro_djakovic }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			navy_experience = 40
+			add_tech_bonus = { name = CRO_exp_adriatic_flotilla bonus = 0.75 uses = 2 category = naval_equipment }
+		}
+	}
+	focus = {
+		id = CRO_exp_hrz_migs
+		icon = GFX_goal_generic_air_fighter
+		x = 24
+		y = 3
+		cost = 7
+		prerequisite = { focus = CRO_exp_adriatic_flotilla }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = CRO_exp_hrz_migs bonus = 0.75 uses = 2 category = air_equipment }
+		}
+	}
+	focus = {
+		id = CRO_exp_velebit_defense
+		icon = GFX_goal_generic_fortify_city
+		x = 24
+		y = 4
+		cost = 7
+		prerequisite = { focus = CRO_exp_hrz_migs }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			army_experience = 30
+			add_command_power = 40
+		}
+	}
+	focus = {
+		id = CRO_exp_ina_refineries
+		icon = GFX_goal_generic_oil_refinery
+		x = 26
+		y = 1
+		cost = 5
+		prerequisite = { focus = CRO_exp_croatian_destiny }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_fuel = 50000
+			capital_scope = { add_resource = { type = oil amount = 8 } }
+		}
+	}
+	focus = {
+		id = CRO_exp_industrial_zagreb
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 26
+		y = 2
+		cost = 7
+		prerequisite = { focus = CRO_exp_ina_refineries }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = CRO_exp_zagreb_research
+		icon = GFX_goal_generic_scientific_exchange
+		x = 26
+		y = 3
+		cost = 7
+		prerequisite = { focus = CRO_exp_industrial_zagreb }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = CRO_exp_modern_artillery
+		icon = GFX_goal_generic_army_artillery2
+		x = 26
+		y = 4
+		cost = 5
+		prerequisite = { focus = CRO_exp_zagreb_research }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 150 producer = CRO }
+		}
+	}
+	focus = {
+		id = CRO_exp_adriatic_triumph
+		icon = GFX_goal_generic_national_unity
+		x = 20
+		y = 5
+		cost = 7
+		prerequisite = { focus = CRO_exp_washington_accord focus = CRO_exp_euroatlantic_road focus = CRO_exp_velebit_defense }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.08
+		}
+	}
+	# --- YGWAR_FOCUS_EXPANSION_END ---
 }

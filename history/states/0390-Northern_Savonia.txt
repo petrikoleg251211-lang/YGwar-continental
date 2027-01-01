@@ -1,7 +1,7 @@
 state={
 	id=390
 	name="STATE_390"
-	manpower=59341
+	manpower=164390
 	state_category=city
 	history={
 		owner = FIN

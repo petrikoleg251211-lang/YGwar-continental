@@ -1,7 +1,7 @@
 state={
 	id=606
 	name="STATE_606"
-	manpower=1147791
+	manpower=2126791
 	state_category=metropolis
 	history={
 		owner = ITA
@@ -9,7 +9,7 @@ state={
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 5251 15 }

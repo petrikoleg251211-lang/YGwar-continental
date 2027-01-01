@@ -1,4 +1,5 @@
 capital = 133
+oob = "HUN_OOB"
 set_research_slots = 3
 set_stability = 0.55
 set_war_support = 0.30

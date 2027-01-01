@@ -1,7 +1,7 @@
 state={
 	id=750
 	name="STATE_750"
-	manpower=43102
+	manpower=23908
 	state_category=wasteland
 	history={
 		owner = MLI

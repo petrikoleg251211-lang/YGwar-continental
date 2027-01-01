@@ -1,18 +1,15 @@
 state={
 	id=328
 	name="STATE_328"
-	manpower=3607608
+	manpower=4344946
 	state_category=metropolis
-	resources={
-		aluminium=16
-	}
-	history={
+history={
 		owner = EGY
 		add_core_of = EGY
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 2132 10 }
@@ -23,3 +20,7 @@ state={
 		2132 2137 2144 2157 2158 2161 2173 2186 2187 2193 2211 2212 2215 2233 2237 2241 2250 2253 2256 2280 2285 2303
 	}
 }
+
+	resources={
+		aluminium=20
+	}

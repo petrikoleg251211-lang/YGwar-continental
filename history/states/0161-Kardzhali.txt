@@ -1,18 +1,13 @@
 state={
 	id=161
 	name="STATE_161"
-	manpower=98302
+	manpower=198129
 	state_category=town
-	resources={
-		tungsten=8
-		chromium=6
-	}
-	history={
+history={
 		owner = BUL
 		add_core_of = BUL
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		victory_points = { 1117 3 }
 	}
@@ -20,3 +15,8 @@ state={
 		1117 1220 1227 1254 1273 1283
 	}
 }
+
+	resources={
+		tungsten=12
+		chromium=8
+	}

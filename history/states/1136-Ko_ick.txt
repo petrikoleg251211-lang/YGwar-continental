@@ -1,13 +1,9 @@
 state={
 	id=1136
 	name="STATE_1136"
-	manpower=391959
+	manpower=821334
 	state_category=city
-	resources={
-		aluminium=8
-		steel=22
-	}
-	history={
+history={
 		owner = CZE
 		add_core_of = CZE
 		add_core_of = SLO
@@ -23,3 +19,8 @@ state={
 		12228 12241 12242 12253 12268 12270 12289 12296 12297
 	}
 }
+
+	resources={
+		aluminium=12
+		steel=26
+	}

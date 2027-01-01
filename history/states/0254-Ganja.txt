@@ -1,15 +1,21 @@
 state={
 	id=254
 	name="STATE_254"
-	manpower=1227154
+	manpower=2285958
 	state_category=large_city
+	resources={
+		aluminium=6
+		tungsten=14
+	}
 	history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = AZR
+		add_core_of = NGK
+		add_claim_by = ARM
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 		}

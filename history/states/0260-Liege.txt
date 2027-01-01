@@ -1,17 +1,14 @@
 state={
 	id=260
 	name="STATE_260"
-	manpower=479933
+	manpower=1001975
 	state_category=city
-	resources={
-		steel=28
-	}
-	history={
+history={
 		owner = BEL
 		add_core_of = BEL
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
 			air_base = 3
 		}
@@ -21,3 +18,7 @@ state={
 		737 751 753 798 812
 	}
 }
+
+	resources={
+		steel=34
+	}

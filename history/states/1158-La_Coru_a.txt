@@ -1,17 +1,14 @@
 state={
 	id=1158
 	name="STATE_1158"
-	manpower=566392
+	manpower=952098
 	state_category=large_city
-	resources={
-		tungsten=18
-	}
-	history={
+history={
 		owner = SPR
 		add_core_of = SPR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 			12322 = {
@@ -24,3 +21,8 @@ state={
 		12322 12353 12415 12436 12453 12555 12577 12596 12618 12634 12647 12667 12689 12713 12739 12763 12781
 	}
 }
+
+	resources={
+		aluminium=12
+		tungsten=24
+	}

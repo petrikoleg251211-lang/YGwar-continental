@@ -1,7 +1,7 @@
 state={
 	id=308
 	name="STATE_308"
-	manpower=153809
+	manpower=386076
 	state_category=town
 	history={
 		owner = DDR
@@ -10,6 +10,8 @@ state={
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
 			1996 = {
 				naval_base = 1
 			}

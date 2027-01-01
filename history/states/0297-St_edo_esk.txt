@@ -1,13 +1,9 @@
 state={
 	id=297
 	name="STATE_297"
-	manpower=589141
+	manpower=1234521
 	state_category=city
-	resources={
-		rubber=10
-		steel=12
-	}
-	history={
+history={
 		owner = CZE
 		add_core_of = CZE
 		buildings = {
@@ -22,3 +18,9 @@ state={
 		1753 1761 1772 1774 1794 1795 1797 1800 1807 1808 1810 1812 1816 1817 1823 1842 1856 1863
 	}
 }
+
+	resources={
+		rubber=16
+		tungsten=8
+		steel=14
+	}

@@ -1,8 +1,11 @@
 state={
 	id=1243
 	name="STATE_1243"
-	manpower=1108300
+	manpower=2064556
 	state_category=large_city
+	resources={
+		aluminium=20
+	}
 	history={
 		owner = SOV
 		add_core_of = SOV

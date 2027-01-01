@@ -1,8 +1,12 @@
 state={
 	id=279
 	name="STATE_279"
-	manpower=63317
+	manpower=2673823
 	state_category=town
+	resources={
+		oil=10
+		tungsten=4
+	}
 	history={
 		owner = CHA
 		add_core_of = CHA

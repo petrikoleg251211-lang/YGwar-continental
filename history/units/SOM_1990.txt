@@ -1,0 +1,40 @@
+# SOM_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Somali National Army Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Somali Infantry Brigade"
+		location = 12298
+		division_template = "Somali National Army Brigade"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Somali Infantry Brigade"
+		location = 12300
+		division_template = "Somali National Army Brigade"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Somali Infantry Brigade"
+		location = 12298
+		division_template = "Somali National Army Brigade"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+}

@@ -1,7 +1,7 @@
 state={
 	id=1072
 	name="STATE_1072"
-	manpower=6513
+	manpower=12133
 	state_category=wasteland
 	history={
 		owner = SOV

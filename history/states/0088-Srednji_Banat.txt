@@ -1,16 +1,13 @@
 state={
 	id=88
 	name="STATE_88"
-	manpower=98629
+	manpower=199846
 	state_category=town
-	resources={
-		oil=14
-		rubber=10
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = VOJ
+		add_core_of = SER
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -21,3 +18,8 @@ state={
 		14791 14817 14833 14845 14849 14865 14868 14884 14891 14892 14898 14904 14909 14916 14917 14928
 	}
 }
+
+	resources={
+		oil=14
+		rubber=12
+	}

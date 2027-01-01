@@ -1,13 +1,9 @@
 state={
 	id=252
 	name="STATE_252"
-	manpower=1913433
+	manpower=3564368
 	state_category=large_city
-	resources={
-		oil=48
-		rubber=10
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = AZR
@@ -28,3 +24,8 @@ state={
 		656 658 662 664 666 671 672 675 677 679 680 682 685 687 691 694 697 701 702 707 708
 	}
 }
+
+	resources={
+		oil=52
+		rubber=14
+	}

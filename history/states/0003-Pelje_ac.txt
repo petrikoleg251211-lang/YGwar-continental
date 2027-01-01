@@ -1,7 +1,7 @@
 state={
 	id=3
 	name="STATE_3"
-	manpower=17231
+	manpower=34914
 	state_category=town
 	history={
 		owner = YUG
@@ -9,9 +9,8 @@ state={
 		add_core_of = CRO
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 			1608 = {
-				naval_base = 1
+				naval_base = 3
 			}
 		}
 		victory_points = { 1608 3 }

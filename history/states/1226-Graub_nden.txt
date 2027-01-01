@@ -1,7 +1,7 @@
 state={
 	id=1226
 	name="STATE_1226"
-	manpower=90363
+	manpower=164904
 	state_category=town
 	history={
 		owner = SWI

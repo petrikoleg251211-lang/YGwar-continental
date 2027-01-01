@@ -1,7 +1,7 @@
 state={
 	id=801
 	name="STATE_801"
-	manpower=68954
+	manpower=187395
 	state_category=town
 	history={
 		owner = NOR

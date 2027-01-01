@@ -1,18 +1,15 @@
 state={
 	id=1046
 	name="STATE_1046"
-	manpower=448012
+	manpower=834563
 	state_category=city
-	resources={
-		tungsten=22
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = RUS
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}
@@ -22,3 +19,7 @@ state={
 		9357 9483 9710 9723 10010 10727 11550
 	}
 }
+
+	resources={
+		tungsten=28
+	}

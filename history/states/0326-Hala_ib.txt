@@ -1,11 +1,12 @@
 state={
 	id=326
 	name="STATE_326"
-	manpower=19210
-	state_category=wasteland
+	manpower=23136
+	state_category=pastoral
 	history={
 		owner = EGY
 		add_core_of = EGY
+		add_claim_by = SUD
 		buildings = {
 			infrastructure = 1
 			2172 = {

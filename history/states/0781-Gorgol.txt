@@ -1,14 +1,13 @@
 state={
 	id=781
 	name="STATE_781"
-	manpower=367353
+	manpower=316769
 	state_category=large_town
 	history={
 		owner = MRT
 		add_core_of = MRT
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
 			air_base = 3
 		}
 		victory_points = { 7060 1 }

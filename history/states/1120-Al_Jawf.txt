@@ -1,14 +1,14 @@
 state={
 	id=1120
 	name="STATE_1120"
-	manpower=289499
+	manpower=283686
 	state_category=city
 	history={
 		owner = SAU
 		add_core_of = SAU
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 			11742 = {

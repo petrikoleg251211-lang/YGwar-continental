@@ -1,12 +1,9 @@
 state={
 	id=777
 	name="STATE_777"
-	manpower=34738
-	state_category=wasteland
-	resources={
-		steel=18
-	}
-	history={
+	manpower=29955
+	state_category=pastoral
+history={
 		owner = MRT
 		add_core_of = MRT
 		buildings = {
@@ -18,3 +15,7 @@ state={
 		7058 7087 7094 7097 7102 7103
 	}
 }
+
+	resources={
+		steel=20
+	}

@@ -1,7 +1,7 @@
 state={
 	id=129
 	name="STATE_129"
-	manpower=166554
+	manpower=310618
 	state_category=town
 	history={
 		owner = ALB

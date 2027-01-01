@@ -1,16 +1,20 @@
 state={
 	id=1354
 	name="STATE_1354"
-	manpower=1324218
+	manpower=2466770
 	state_category=metropolis
+	resources={
+		steel=14
+		chromium=26
+	}
 	history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = UKR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 14110 15 }

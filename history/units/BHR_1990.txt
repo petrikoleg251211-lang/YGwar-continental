@@ -1,0 +1,47 @@
+# BHR_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Bahrain Defence Force Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "BHR Motorized Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Bahrain Defense Brigade"
+		location = 814
+		division_template = "BHR Motorized Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Bahrain Defense Brigade"
+		location = 814
+		division_template = "Bahrain Defence Force Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+}

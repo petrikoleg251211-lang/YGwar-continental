@@ -1,19 +1,16 @@
 state={
 	id=791
 	name="STATE_791"
-	manpower=147130
+	manpower=399852
 	state_category=large_city
-	resources={
-		oil=28
-		aluminium=28
-	}
-	history={
+history={
 		owner = NOR
 		add_core_of = NOR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
+			dockyard = 1
 			air_base = 4
 			7186 = {
 				naval_base = 1
@@ -25,3 +22,8 @@ state={
 		7186 7209 7233 7245 7257 7269 7272 7276
 	}
 }
+
+	resources={
+		oil=32
+		aluminium=34
+	}

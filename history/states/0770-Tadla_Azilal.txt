@@ -1,15 +1,14 @@
 state={
 	id=770
 	name="STATE_770"
-	manpower=966661
+	manpower=1242925
 	state_category=city
 	history={
 		owner = MOR
 		add_core_of = MOR
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			air_base = 3
 		}
 		victory_points = { 6828 10 }

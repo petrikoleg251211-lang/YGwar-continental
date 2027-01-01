@@ -1,19 +1,15 @@
 state={
 	id=1251
 	name="STATE_1251"
-	manpower=285958
+	manpower=532686
 	state_category=city
-	resources={
-		oil=24
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = TMS
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			air_base = 3
 			13328 = {
 				naval_base = 1
@@ -25,3 +21,7 @@ state={
 		13328 13329 13331 13340 13342 13345 13346 13353
 	}
 }
+
+	resources={
+		oil=28
+	}

@@ -1,7 +1,7 @@
 state={
 	id=709
 	name="STATE_709"
-	manpower=291737
+	manpower=378983
 	state_category=city
 	history={
 		owner = LBA

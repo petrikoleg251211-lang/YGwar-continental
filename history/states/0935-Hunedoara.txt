@@ -1,12 +1,9 @@
 state={
 	id=935
 	name="STATE_935"
-	manpower=257572
+	manpower=536435
 	state_category=large_town
-	resources={
-		steel=24
-	}
-	history={
+history={
 		owner = ROM
 		add_core_of = ROM
 		buildings = {
@@ -20,3 +17,7 @@ state={
 		8659 8662 8674 8696 8715 8739 8753 8796 9021
 	}
 }
+
+	resources={
+		steel=28
+	}

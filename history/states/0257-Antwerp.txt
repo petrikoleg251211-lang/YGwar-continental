@@ -1,18 +1,15 @@
 state={
 	id=257
 	name="STATE_257"
-	manpower=754242
+	manpower=1574661
 	state_category=large_city
-	resources={
-		rubber=12
-	}
-	history={
+history={
 		owner = BEL
 		add_core_of = BEL
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 4
+			arms_factory = 2
 			air_base = 4
 		}
 		victory_points = { 734 10 }
@@ -21,3 +18,8 @@ state={
 		734 744 757 760 763 769 773 774 790 800 801 809 810 811
 	}
 }
+
+	resources={
+		aluminium=8
+		rubber=18
+	}

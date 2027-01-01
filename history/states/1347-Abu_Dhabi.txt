@@ -1,17 +1,14 @@
 state={
 	id=1347
 	name="STATE_1347"
-	manpower=842287
+	manpower=646658
 	state_category=metropolis
-	resources={
-		oil=84
-	}
-	history={
+history={
 		owner = UAE
 		add_core_of = UAE
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 4
 			arms_factory = 2
 			dockyard = 1
 			air_base = 4
@@ -27,3 +24,7 @@ state={
 		14082 14084 14087 14088 14092 14093 14096 14097 14100 14101 14102 14103 14104 14105 14106
 	}
 }
+
+	resources={
+		oil=86
+	}

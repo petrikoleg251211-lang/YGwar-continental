@@ -1,15 +1,14 @@
 state={
 	id=785
 	name="STATE_785"
-	manpower=1576159
+	manpower=3803052
 	state_category=large_city
 	history={
 		owner = NGR
 		add_core_of = NGR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			air_base = 4
 		}
 		victory_points = { 7113 1 }

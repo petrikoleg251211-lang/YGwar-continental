@@ -1,8 +1,12 @@
 state={
 	id=869
 	name="STATE_869"
-	manpower=190550
+	manpower=414427
 	state_category=large_town
+	resources={
+		aluminium=10
+		tungsten=14
+	}
 	history={
 		owner = POL
 		add_core_of = POL

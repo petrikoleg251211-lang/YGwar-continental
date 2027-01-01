@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Finnish Navy"
+		naval_base = 2729
+		task_force = {
+			name = "Finnish Navy"
+			location = 2729
+			ship = { name = "FNS Turunmaa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "FNS Karjala" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "FNS Pohjanmaa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "FNS Helsinki" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "FNS Turku" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+			ship = { name = "FNS Oulu" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FIN } } }
+		}
+	}
+}

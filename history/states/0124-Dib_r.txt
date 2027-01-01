@@ -1,17 +1,13 @@
 state={
 	id=124
 	name="STATE_124"
-	manpower=55344
+	manpower=103215
 	state_category=town
-	resources={
-		chromium=36
-	}
-	history={
+history={
 		owner = ALB
 		add_core_of = ALB
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		victory_points = { 116 3 }
 	}
@@ -19,3 +15,7 @@ state={
 		85 101 116 124
 	}
 }
+
+	resources={
+		chromium=38
+	}

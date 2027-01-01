@@ -1,7 +1,7 @@
 state={
 	id=40
 	name="STATE_40"
-	manpower=731437
+	manpower=1482067
 	state_category=metropolis
 	history={
 		owner = YUG
@@ -9,8 +9,8 @@ state={
 		add_core_of = SER
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 11882 15 }

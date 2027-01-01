@@ -1,18 +1,15 @@
 state={
 	id=865
 	name="STATE_865"
-	manpower=1206962
+	manpower=2625018
 	state_category=metropolis
-	resources={
-		steel=24
-	}
-	history={
+history={
 		owner = POL
 		add_core_of = POL
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 8076 15 }
@@ -21,3 +18,7 @@ state={
 		8076 8178 8190 8192 8207 8215 8235 8252 8272 8279 8280 8295 8302 8342 8365 8389 8394 8425 8428 8505 8513
 	}
 }
+
+	resources={
+		steel=28
+	}

@@ -1,14 +1,14 @@
 state={
 	id=1256
 	name="STATE_1256"
-	manpower=592808
+	manpower=801171
 	state_category=city
 	history={
 		owner = TUN
 		add_core_of = TUN
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 			13426 = {

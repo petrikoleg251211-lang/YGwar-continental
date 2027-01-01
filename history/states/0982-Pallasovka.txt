@@ -1,7 +1,7 @@
 state={
 	id=982
 	name="STATE_982"
-	manpower=35975
+	manpower=67015
 	state_category=pastoral
 	history={
 		owner = SOV

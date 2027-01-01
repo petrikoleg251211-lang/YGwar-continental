@@ -1,19 +1,16 @@
 state={
 	id=916
 	name="STATE_916"
-	manpower=292454
+	manpower=609082
 	state_category=city
-	resources={
-		aluminium=14
-		steel=22
-	}
-	history={
+history={
 		owner = ROM
 		add_core_of = ROM
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			8906 = {
 				naval_base = 1
@@ -25,3 +22,8 @@ state={
 		8640 8665 8805 8813 8906 8928 9078 9079 9117 9142
 	}
 }
+
+	resources={
+		aluminium=18
+		steel=26
+	}

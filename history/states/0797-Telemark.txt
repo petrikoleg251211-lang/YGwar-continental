@@ -1,13 +1,14 @@
 state={
 	id=797
 	name="STATE_797"
-	manpower=55491
+	manpower=150807
 	state_category=rural
 	history={
 		owner = NOR
 		add_core_of = NOR
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 			7193 = {
 				naval_base = 1
 			}

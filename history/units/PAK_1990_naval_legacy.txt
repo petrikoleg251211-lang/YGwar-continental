@@ -1,0 +1,21 @@
+units = {
+	fleet = {
+		name = "Pakistan Navy"
+		naval_base = 7338
+		task_force = {
+			name = "Pakistan Navy"
+			location = 7338
+			ship = { name = "PNS Babur" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Tariq" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Khaibar" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Badr" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shah Jahan" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shamsher" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Zulfiquar" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Hangor" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Shushuk" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Mangro" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PAK } } }
+			ship = { name = "PNS Hashmat" definition = submarine equipment = { submarine_1 = { amount = 1 owner = PAK } } }
+		}
+	}
+}

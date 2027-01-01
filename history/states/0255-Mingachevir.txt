@@ -1,7 +1,7 @@
 state={
 	id=255
 	name="STATE_255"
-	manpower=730009
+	manpower=1359870
 	state_category=city
 	history={
 		owner = SOV
@@ -9,7 +9,7 @@ state={
 		add_core_of = AZR
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}

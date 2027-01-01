@@ -1,14 +1,14 @@
 state={
 	id=726
 	name="STATE_726"
-	manpower=480954
+	manpower=551655
 	state_category=city
 	history={
 		owner = LEB
 		add_core_of = LEB
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 			6277 = {

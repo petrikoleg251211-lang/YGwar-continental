@@ -1,14 +1,14 @@
 state={
 	id=589
 	name="STATE_589"
-	manpower=808092
+	manpower=913021
 	state_category=metropolis
 	history={
 		owner = IRQ
 		add_core_of = IRQ
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 2
 			arms_factory = 2
 			air_base = 4
 		}

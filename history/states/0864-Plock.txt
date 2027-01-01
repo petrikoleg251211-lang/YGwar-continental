@@ -1,18 +1,14 @@
 state={
 	id=864
 	name="STATE_864"
-	manpower=332081
+	manpower=722242
 	state_category=city
-	resources={
-		oil=6
-		rubber=10
-	}
-	history={
+history={
 		owner = POL
 		add_core_of = POL
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}
@@ -22,3 +18,8 @@ state={
 		8101 8162 8205 8249 8277 8278 8306 8423 8443 8444
 	}
 }
+
+	resources={
+		oil=8
+		rubber=14
+	}

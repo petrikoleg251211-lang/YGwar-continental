@@ -1,15 +1,19 @@
 state={
 	id=532
 	name="STATE_532"
-	manpower=2314405
-	state_category=large_city
+	manpower=3743538
+	state_category=megalopolis
+	resources={
+		rubber=8
+		steel=8
+	}
 	history={
 		owner = GRE
 		add_core_of = GRE
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 6
+			arms_factory = 3
 			dockyard = 1
 			air_base = 4
 			4141 = {

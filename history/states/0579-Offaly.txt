@@ -1,7 +1,7 @@
 state={
 	id=579
 	name="STATE_579"
-	manpower=88309
+	manpower=181854
 	state_category=town
 	history={
 		owner = IRE

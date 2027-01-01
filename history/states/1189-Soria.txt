@@ -1,7 +1,7 @@
 state={
 	id=1189
 	name="STATE_1189"
-	manpower=54824
+	manpower=92158
 	state_category=rural
 	history={
 		owner = SPR

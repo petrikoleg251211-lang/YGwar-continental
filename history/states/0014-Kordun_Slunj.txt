@@ -1,8 +1,12 @@
 state={
 	id=14
 	name="STATE_14"
-	manpower=105925
+	manpower=214629
 	state_category=large_town
+	resources={
+		oil=8
+		rubber=8
+	}
 	history={
 		owner = YUG
 		add_core_of = YUG
@@ -10,6 +14,7 @@ state={
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
+			dockyard = 1
 			air_base = 3
 			1422 = {
 				naval_base = 1

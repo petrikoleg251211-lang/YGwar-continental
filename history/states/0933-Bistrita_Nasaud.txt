@@ -1,7 +1,7 @@
 state={
 	id=933
 	name="STATE_933"
-	manpower=153908
+	manpower=320538
 	state_category=town
 	history={
 		owner = ROM

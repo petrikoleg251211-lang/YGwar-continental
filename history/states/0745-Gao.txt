@@ -1,15 +1,13 @@
 state={
 	id=745
 	name="STATE_745"
-	manpower=374905
+	manpower=207955
 	state_category=city
 	history={
 		owner = MLI
 		add_core_of = MLI
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
 			air_base = 3
 		}
 		victory_points = { 6526 5 }

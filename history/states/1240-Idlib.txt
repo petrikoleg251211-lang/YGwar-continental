@@ -1,14 +1,14 @@
 state={
 	id=1240
 	name="STATE_1240"
-	manpower=781026
+	manpower=932666
 	state_category=city
 	history={
 		owner = SYR
 		add_core_of = SYR
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}

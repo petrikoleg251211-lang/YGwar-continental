@@ -1,7 +1,7 @@
 state={
 	id=948
 	name="STATE_948"
-	manpower=11079
+	manpower=23074
 	state_category=pastoral
 	history={
 		owner = ROM

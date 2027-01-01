@@ -1,14 +1,14 @@
 state={
 	id=287
 	name="STATE_287"
-	manpower=562042
+	manpower=1177736
 	state_category=large_city
 	history={
 		owner = CZE
 		add_core_of = CZE
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
 			air_base = 4
 		}

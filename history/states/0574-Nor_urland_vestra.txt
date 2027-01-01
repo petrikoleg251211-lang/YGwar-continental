@@ -1,18 +1,16 @@
 state={
 	id=574
 	name="STATE_574"
-	manpower=74095
+	manpower=209020
 	state_category=city
-	resources={
-		aluminium=22
-	}
-	history={
+history={
 		owner = ICE
 		add_core_of = ICE
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			4968 = {
 				naval_base = 1
@@ -24,3 +22,7 @@ state={
 		4968 4969 4971 4972 4973 4976 4977 4980 4981 4982 4984 4985
 	}
 }
+
+	resources={
+		aluminium=26
+	}

@@ -1,7 +1,7 @@
 state={
 	id=310
 	name="STATE_310"
-	manpower=395201
+	manpower=991993
 	state_category=city
 	history={
 		owner = DDR

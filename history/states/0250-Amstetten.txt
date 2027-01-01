@@ -1,7 +1,7 @@
 state={
 	id=250
 	name="STATE_250"
-	manpower=203089
+	manpower=391069
 	state_category=large_town
 	history={
 		owner = AUS

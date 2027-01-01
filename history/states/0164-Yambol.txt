@@ -1,7 +1,7 @@
 state={
 	id=164
 	name="STATE_164"
-	manpower=157933
+	manpower=318316
 	state_category=town
 	history={
 		owner = BUL
@@ -9,6 +9,7 @@ state={
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = { 1108 5 }
 	}

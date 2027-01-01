@@ -1,14 +1,15 @@
 state={
 	id=549
 	name="STATE_549"
-	manpower=5000
-	state_category=wasteland
+	manpower=12000
+	state_category=rural
 	history={
 		owner = DEN
 		add_core_of = DEN
 		add_core_of = GRL
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 			4414 = {
 				naval_base = 1
 			}

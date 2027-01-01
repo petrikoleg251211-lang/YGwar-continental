@@ -1,13 +1,9 @@
 state={
 	id=128
 	name="STATE_128"
-	manpower=234835
+	manpower=437960
 	state_category=large_town
-	resources={
-		oil=10
-		steel=6
-	}
-	history={
+history={
 		owner = ALB
 		add_core_of = ALB
 		buildings = {
@@ -24,3 +20,8 @@ state={
 		76 78 88 99 102 112 130
 	}
 }
+
+	resources={
+		oil=12
+		steel=8
+	}

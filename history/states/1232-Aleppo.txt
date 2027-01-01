@@ -1,7 +1,7 @@
 state={
 	id=1232
 	name="STATE_1232"
-	manpower=2285080
+	manpower=2728738
 	state_category=metropolis
 	history={
 		owner = SYR

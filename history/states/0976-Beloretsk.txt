@@ -1,7 +1,7 @@
 state={
 	id=976
 	name="STATE_976"
-	manpower=82093
+	manpower=152924
 	state_category=town
 	history={
 		owner = SOV
@@ -9,7 +9,6 @@ state={
 		add_core_of = RUS
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		victory_points = { 9447 5 }
 	}

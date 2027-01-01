@@ -1,0 +1,246 @@
+YGwar_resource_prospecting_cat = {
+
+	# ===== REGIONAL 1990s STRATEGIC RESOURCE MEGAPROJECTS =====
+	YGwar_prospect_trepca_mines = {
+		icon = decision_generic_industry
+		highlight_states = { highlight_state_targets = { state = 7 } }
+		visible = { controls_state = 7 }
+		available = { controls_state = 7 num_of_civilian_factories_available_for_projects > 1 }
+		fire_only_once = yes
+		cost = 40
+		days_remove = 75
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 8 }
+		remove_effect = {
+			7 = {
+				add_resource = { type = tungsten amount = 10 }
+				add_resource = { type = chromium amount = 8 }
+				add_resource = { type = steel amount = 6 }
+			}
+		}
+	}
+
+	YGwar_prospect_bor_metals = {
+		icon = decision_generic_industry
+		highlight_states = { highlight_state_targets = { state = 53 } }
+		visible = { controls_state = 53 }
+		available = { controls_state = 53 num_of_civilian_factories_available_for_projects > 1 }
+		fire_only_once = yes
+		cost = 40
+		days_remove = 75
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 8 }
+		remove_effect = {
+			53 = {
+				add_resource = { type = tungsten amount = 12 }
+				add_resource = { type = steel amount = 10 }
+			}
+		}
+	}
+
+	YGwar_prospect_bosnia_heavy_industry = {
+		icon = decision_generic_industry
+		highlight_states = { highlight_state_targets = { state = 84 state = 46 } }
+		visible = { OR = { controls_state = 84 controls_state = 46 } }
+		available = { OR = { controls_state = 84 controls_state = 46 } num_of_civilian_factories_available_for_projects > 1 }
+		fire_only_once = yes
+		cost = 45
+		days_remove = 80
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 8 }
+		remove_effect = {
+			if = { limit = { controls_state = 84 } 84 = { add_resource = { type = steel amount = 14 } } }
+			if = { limit = { controls_state = 46 } 46 = { add_resource = { type = aluminium amount = 12 } } }
+		}
+	}
+
+	YGwar_prospect_adriatic_refineries = {
+		icon = decision_oil
+		highlight_states = { highlight_state_targets = { state = 43 } }
+		visible = { controls_state = 43 }
+		available = { controls_state = 43 num_of_civilian_factories_available_for_projects > 1 }
+		fire_only_once = yes
+		cost = 45
+		days_remove = 80
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 8 }
+		remove_effect = {
+			43 = {
+				add_resource = { type = oil amount = 12 }
+				add_resource = { type = rubber amount = 8 }
+			}
+		}
+	}
+
+	YGwar_prospect_ukraine_dnipro_carpathians = {
+		icon = decision_oil
+		highlight_states = { highlight_state_targets = { state = 1354 state = 1374 } }
+		visible = { OR = { controls_state = 1354 controls_state = 1374 } }
+		available = { OR = { controls_state = 1354 controls_state = 1374 } num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 8 }
+		remove_effect = {
+			if = { limit = { controls_state = 1354 } 1354 = { add_resource = { type = chromium amount = 14 } add_resource = { type = steel amount = 14 } } }
+			if = { limit = { controls_state = 1374 } 1374 = { add_resource = { type = oil amount = 12 } add_resource = { type = rubber amount = 8 } } }
+		}
+	}
+
+	YGwar_prospect_ruhr_synthetics = {
+		icon = decision_rubber
+		highlight_states = { highlight_state_targets = { state = 503 } }
+		visible = { controls_state = 503 }
+		available = { controls_state = 503 num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 6 }
+		remove_effect = {
+			503 = {
+				add_resource = { type = rubber amount = 18 }
+				add_resource = { type = aluminium amount = 12 }
+			}
+		}
+	}
+
+	YGwar_prospect_north_sea_deepwater = {
+		icon = decision_oil
+		highlight_states = { highlight_state_targets = { state = 348 state = 793 } }
+		visible = { OR = { controls_state = 348 controls_state = 793 } }
+		available = { OR = { controls_state = 348 controls_state = 793 } num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 6 }
+		remove_effect = {
+			if = { limit = { controls_state = 348 } 348 = { add_resource = { type = oil amount = 24 } } }
+			if = { limit = { controls_state = 793 } 793 = { add_resource = { type = oil amount = 24 } } }
+		}
+	}
+
+	YGwar_prospect_caspian_offshore = {
+		icon = decision_oil
+		highlight_states = { highlight_state_targets = { state = 252 } }
+		visible = { controls_state = 252 }
+		available = { controls_state = 252 num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 6 }
+		remove_effect = {
+			252 = {
+				add_resource = { type = oil amount = 26 }
+				add_resource = { type = rubber amount = 8 }
+			}
+		}
+	}
+
+	YGwar_prospect_norilsk_expansion = {
+		icon = decision_generic_industry
+		highlight_states = { highlight_state_targets = { state = 1091 } }
+		visible = { controls_state = 1091 }
+		available = { controls_state = 1091 num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 6 }
+		remove_effect = {
+			1091 = {
+				add_resource = { type = chromium amount = 16 }
+				add_resource = { type = tungsten amount = 14 }
+			}
+		}
+	}
+
+	YGwar_prospect_gulf_petrochemicals = {
+		icon = decision_rubber
+		highlight_states = { highlight_state_targets = { state = 1112 } }
+		visible = { controls_state = 1112 }
+		available = { controls_state = 1112 num_of_civilian_factories_available_for_projects > 2 }
+		fire_only_once = yes
+		cost = 50
+		days_remove = 90
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = { factor = 6 }
+		remove_effect = {
+			1112 = {
+				add_resource = { type = oil amount = 28 }
+				add_resource = { type = rubber amount = 16 }
+			}
+		}
+	}
+
+	# ===== UNIVERSAL 1990s RESOURCE & SYNTHETIC DEVELOPMENT (ANY COUNTRY) =====
+	YGwar_build_synth_elastomer_plant = {
+		icon = decision_rubber
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			NOT = { has_country_flag = ygwar_synth_plant_built }
+		}
+		visible = {
+			NOT = { has_country_flag = ygwar_synth_plant_built }
+		}
+		cost = 55
+		days_remove = 90
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 3 }
+		remove_effect = {
+			set_country_flag = ygwar_synth_plant_built
+			capital_scope = {
+				add_resource = { type = rubber amount = 10 }
+				add_resource = { type = oil amount = 4 }
+			}
+		}
+	}
+
+	YGwar_build_electric_arc_steel_mill = {
+		icon = decision_steel
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			NOT = { has_country_flag = ygwar_eaf_steel_built }
+		}
+		visible = {
+			NOT = { has_country_flag = ygwar_eaf_steel_built }
+		}
+		cost = 50
+		days_remove = 80
+		modifier = { civilian_factory_use = 2 }
+		ai_will_do = { factor = 3 }
+		remove_effect = {
+			set_country_flag = ygwar_eaf_steel_built
+			capital_scope = {
+				add_resource = { type = steel amount = 14 }
+			}
+		}
+	}
+
+	YGwar_national_geological_survey = {
+		icon = decision_generic_industry
+		available = {
+			num_of_civilian_factories_available_for_projects > 0
+			NOT = { has_country_flag = ygwar_geo_survey_done }
+		}
+		visible = {
+			NOT = { has_country_flag = ygwar_geo_survey_done }
+		}
+		cost = 60
+		days_remove = 90
+		modifier = { civilian_factory_use = 1 }
+		ai_will_do = { factor = 2 }
+		remove_effect = {
+			set_country_flag = ygwar_geo_survey_done
+			random_owned_controlled_state = {
+				limit = { is_fully_controlled_by = ROOT }
+				add_resource = { type = tungsten amount = 6 }
+				add_resource = { type = aluminium amount = 6 }
+				add_resource = { type = chromium amount = 6 }
+			}
+		}
+	}
+}

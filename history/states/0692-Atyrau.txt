@@ -1,19 +1,17 @@
 state={
 	id=692
 	name="STATE_692"
-	manpower=248481
+	manpower=462874
 	state_category=large_city
-	resources={
-		oil=44
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = KAZ
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
+			dockyard = 1
 			air_base = 4
 			5745 = {
 				naval_base = 1
@@ -25,3 +23,7 @@ state={
 		5745 5758 5780 5795 5823 5824 5828 5829 5849
 	}
 }
+
+	resources={
+		oil=48
+	}

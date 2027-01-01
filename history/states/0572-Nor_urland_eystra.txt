@@ -1,15 +1,16 @@
 state={
 	id=572
 	name="STATE_572"
-	manpower=9527
-	state_category=wasteland
+	manpower=26875
+	state_category=rural
 	history={
 		owner = ICE
 		add_core_of = ICE
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 			4970 = {
-				naval_base = 1
+				naval_base = 3
 			}
 		}
 		victory_points = { 4970 1 }

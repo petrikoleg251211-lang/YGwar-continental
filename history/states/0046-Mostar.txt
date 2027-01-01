@@ -1,20 +1,19 @@
 state={
 	id=46
 	name="STATE_46"
-	manpower=142112
+	manpower=287953
 	state_category=city
-	resources={
-		aluminium=22
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = BOS
 		add_core_of = HRZ
+		add_claim_by = CRO
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			4708 = {
 				naval_base = 1
@@ -26,3 +25,7 @@ state={
 		4663 4667 4668 4669 4670 4675 4676 4682 4683 4686 4689 4691 4694 4697 4701 4704 4706 4708 4714 4715
 	}
 }
+
+	resources={
+		aluminium=24
+	}

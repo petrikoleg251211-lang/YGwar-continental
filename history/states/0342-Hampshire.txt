@@ -1,17 +1,14 @@
 state={
 	id=342
 	name="STATE_342"
-	manpower=858146
+	manpower=1895614
 	state_category=large_city
-	resources={
-		rubber=14
-	}
-	history={
+history={
 		owner = ENG
 		add_core_of = ENG
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
 			dockyard = 1
 			air_base = 4
@@ -26,3 +23,7 @@ state={
 		2331 2340 2385 2436 2472 2483 2534 2562 2595 2656
 	}
 }
+
+	resources={
+		rubber=20
+	}

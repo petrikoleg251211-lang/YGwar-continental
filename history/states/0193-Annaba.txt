@@ -1,17 +1,14 @@
 state={
 	id=193
 	name="STATE_193"
-	manpower=386771
+	manpower=513080
 	state_category=large_city
-	resources={
-		steel=16
-	}
-	history={
+history={
 		owner = ALG
 		add_core_of = ALG
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 			138 = {
@@ -24,3 +21,7 @@ state={
 		138 317 456 515
 	}
 }
+
+	resources={
+		steel=20
+	}

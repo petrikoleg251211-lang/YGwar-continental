@@ -1,15 +1,14 @@
 state={
 	id=132
 	name="STATE_132"
-	manpower=58134
+	manpower=108418
 	state_category=city
 	history={
 		owner = ALB
 		add_core_of = ALB
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			air_base = 3
 			73 = {
 				naval_base = 1

@@ -1,12 +1,9 @@
 state={
 	id=426
 	name="STATE_426"
-	manpower=489621
+	manpower=941253
 	state_category=city
-	resources={
-		steel=52
-	}
-	history={
+history={
 		owner = FRA
 		add_core_of = FRA
 		buildings = {
@@ -21,3 +18,7 @@ state={
 		2858 2925 2999 3019 3055 3102 3175 3391 3443 3522 3541
 	}
 }
+
+	resources={
+		steel=60
+	}

@@ -1,7 +1,7 @@
 state={
 	id=1372
 	name="STATE_1372"
-	manpower=597576
+	manpower=1113172
 	state_category=large_city
 	history={
 		owner = SOV
@@ -9,7 +9,7 @@ state={
 		add_core_of = UKR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 		}

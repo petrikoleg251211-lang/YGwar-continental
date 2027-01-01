@@ -1,18 +1,14 @@
 state={
 	id=1231
 	name="STATE_1231"
-	manpower=414508
+	manpower=756438
 	state_category=city
-	resources={
-		aluminium=10
-		steel=6
-	}
-	history={
+history={
 		owner = SWI
 		add_core_of = SWI
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
 			air_base = 3
 		}
@@ -22,3 +18,9 @@ state={
 		13143 13160 13174 13179 13182 13189
 	}
 }
+
+	resources={
+		aluminium=16
+		rubber=8
+		steel=8
+	}

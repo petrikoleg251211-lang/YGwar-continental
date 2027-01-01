@@ -1,0 +1,13 @@
+units = {
+	fleet = {
+		name = "Tunisian National Navy"
+		naval_base = 13355
+		task_force = {
+			name = "Tunisian National Navy"
+			location = 13355
+			ship = { name = "TNS President Bourguiba" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUN } } }
+			ship = { name = "TNS La Galite" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUN } } }
+			ship = { name = "TNS Tunis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUN } } }
+		}
+	}
+}

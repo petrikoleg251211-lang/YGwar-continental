@@ -1,14 +1,15 @@
 state={
 	id=912
 	name="STATE_912"
-	manpower=353903
+	manpower=737060
 	state_category=large_city
 	history={
 		owner = ROM
 		add_core_of = ROM
+		add_claim_by = HUN
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 		}

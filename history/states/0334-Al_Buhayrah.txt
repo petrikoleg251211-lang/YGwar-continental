@@ -1,7 +1,7 @@
 state={
 	id=334
 	name="STATE_334"
-	manpower=3513967
+	manpower=4232166
 	state_category=metropolis
 	history={
 		owner = EGY
@@ -9,7 +9,7 @@ state={
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			dockyard = 1
 			air_base = 4
 			2141 = {

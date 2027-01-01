@@ -1,7 +1,7 @@
 state={
 	id=134
 	name="STATE_134"
-	manpower=443348
+	manpower=834361
 	state_category=city
 	history={
 		owner = HUN

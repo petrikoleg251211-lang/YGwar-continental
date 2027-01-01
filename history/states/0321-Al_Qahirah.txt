@@ -1,17 +1,14 @@
 state={
 	id=321
 	name="STATE_321"
-	manpower=8032983
+	manpower=9674797
 	state_category=megalopolis
-	resources={
-		steel=18
-	}
-	history={
+history={
 		owner = EGY
 		add_core_of = EGY
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 4
+			industrial_complex = 5
 			arms_factory = 2
 			air_base = 5
 		}
@@ -24,3 +21,8 @@ state={
 		2126 2147 2223 2284
 	}
 }
+
+	resources={
+		rubber=8
+		steel=24
+	}

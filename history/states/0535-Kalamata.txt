@@ -1,7 +1,7 @@
 state={
 	id=535
 	name="STATE_535"
-	manpower=142571
+	manpower=230608
 	state_category=town
 	history={
 		owner = GRE

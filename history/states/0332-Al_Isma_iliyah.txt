@@ -1,14 +1,14 @@
 state={
 	id=332
 	name="STATE_332"
-	manpower=448362
+	manpower=540000
 	state_category=large_city
 	history={
 		owner = EGY
 		add_core_of = EGY
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 			2134 = {

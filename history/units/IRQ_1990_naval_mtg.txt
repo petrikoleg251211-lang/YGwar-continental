@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Iraqi Navy"
+		naval_base = 5084
+		task_force = {
+			name = "Iraqi Navy"
+			location = 5084
+			ship = { name = "INS Hittin" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Thi Qar" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Al Qadisiyah" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Al Yarmouk" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Mussa Ben Nussair" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Tariq Ibn Ziyad" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = IRQ version_name = "1990 Frigate Class" } } }
+		}
+	}
+}

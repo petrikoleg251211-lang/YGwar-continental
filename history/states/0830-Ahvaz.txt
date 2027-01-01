@@ -1,18 +1,15 @@
 state={
 	id=830
 	name="STATE_830"
-	manpower=1838198
+	manpower=2009506
 	state_category=metropolis
-	resources={
-		oil=92
-	}
-	history={
+history={
 		owner = PER
 		add_core_of = PER
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 2
+			arms_factory = 1
 			dockyard = 1
 			air_base = 4
 			7697 = {
@@ -27,3 +24,8 @@ state={
 		7389 7404 7464 7487 7522 7552 7598 7604 7611 7654 7658 7697 7726 7731 7740 7785 7862 7896 7925 7938 7959 7990 8003 8047 8065
 	}
 }
+
+	resources={
+		oil=96
+		rubber=10
+	}

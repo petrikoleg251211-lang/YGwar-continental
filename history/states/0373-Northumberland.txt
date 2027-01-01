@@ -1,8 +1,11 @@
 state={
 	id=373
 	name="STATE_373"
-	manpower=410525
+	manpower=906835
 	state_category=large_city
+	resources={
+		aluminium=14
+	}
 	history={
 		owner = ENG
 		add_core_of = ENG
@@ -10,6 +13,7 @@ state={
 			infrastructure = 4
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 4
 			2315 = {
 				naval_base = 5

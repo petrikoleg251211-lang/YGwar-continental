@@ -1,0 +1,61 @@
+# LEB_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Lebanese Army Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "LEB Motorized Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Lebanese Infantry Brigade"
+		location = 6275
+		division_template = "LEB Motorized Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Lebanese Infantry Brigade"
+		location = 6276
+		division_template = "Lebanese Army Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Lebanese Infantry Brigade"
+		location = 6277
+		division_template = "Lebanese Army Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4. Lebanese Infantry Brigade"
+		location = 6275
+		division_template = "Lebanese Army Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+}

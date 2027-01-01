@@ -1,12 +1,13 @@
 state={
 	id=67
 	name="STATE_67"
-	manpower=81445
+	manpower=165027
 	state_category=town
 	history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = MAC
+		add_claim_by = BUL
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

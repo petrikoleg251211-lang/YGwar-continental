@@ -1,20 +1,16 @@
 state={
 	id=602
 	name="STATE_602"
-	manpower=1194544
-	state_category=city
-	resources={
-		rubber=6
-		steel=10
-	}
-	history={
+	manpower=866142
+	state_category=large_city
+history={
 		owner = ISR
 		add_core_of = ISR
+		add_claim_by = SYR
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
-			dockyard = 1
+			industrial_complex = 4
+			arms_factory = 3
 			air_base = 3
 			5241 = {
 				naval_base = 3
@@ -26,3 +22,9 @@ state={
 		5239 5241 5242 5243 5247
 	}
 }
+
+	resources={
+		aluminium=6
+		rubber=12
+		steel=14
+	}

@@ -1,15 +1,15 @@
 state={
 	id=1274
 	name="STATE_1274"
-	manpower=876365
+	manpower=1201015
 	state_category=metropolis
 	history={
 		owner = TUR
 		add_core_of = TUR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 1
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 13448 15 }

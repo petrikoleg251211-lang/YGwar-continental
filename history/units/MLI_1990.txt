@@ -1,0 +1,40 @@
+# MLI_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Malian Infantry Regiment"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Malian Infantry Brigade"
+		location = 6520
+		division_template = "Malian Infantry Regiment"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Malian Infantry Brigade"
+		location = 6521
+		division_template = "Malian Infantry Regiment"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Malian Infantry Brigade"
+		location = 6523
+		division_template = "Malian Infantry Regiment"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+}

@@ -1,0 +1,18 @@
+units = {
+	fleet = {
+		name = "Royal Saudi Navy"
+		naval_base = 11696
+		task_force = {
+			name = "Royal Saudi Navy"
+			location = 11696
+			ship = { name = "HMS Al Madinah" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Hofouf" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Abha" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Taif" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Badr" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Al Yarmook" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Hitteen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+			ship = { name = "HMS Tabuk" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SAU } } }
+		}
+	}
+}

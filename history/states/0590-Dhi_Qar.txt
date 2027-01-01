@@ -1,7 +1,7 @@
 state={
 	id=590
 	name="STATE_590"
-	manpower=879892
+	manpower=994144
 	state_category=large_city
 	history={
 		owner = IRQ

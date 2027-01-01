@@ -1,14 +1,14 @@
 state={
 	id=424
 	name="STATE_424"
-	manpower=293841
+	manpower=564883
 	state_category=city
 	history={
 		owner = FRA
 		add_core_of = FRA
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}

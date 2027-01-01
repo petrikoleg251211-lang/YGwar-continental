@@ -1,15 +1,15 @@
 state={
 	id=1223
 	name="STATE_1223"
-	manpower=783307
-	state_category=large_city
+	manpower=1429461
+	state_category=metropolis
 	history={
 		owner = SWI
 		add_core_of = SWI
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 6
+			arms_factory = 2
 			air_base = 4
 		}
 		victory_points = { 13141 10 }

@@ -1,19 +1,15 @@
 state={
 	id=806
 	name="STATE_806"
-	manpower=1645793
+	manpower=1612618
 	state_category=large_city
-	resources={
-		oil=38
-		chromium=14
-	}
-	history={
+history={
 		owner = OMA
 		add_core_of = OMA
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 4
+			arms_factory = 2
 			dockyard = 1
 			air_base = 4
 			7296 = {
@@ -26,3 +22,8 @@ state={
 		7293 7294 7295 7296 7297 7299 7300 7301 7302 7303 7304 7305 7307 7311
 	}
 }
+
+	resources={
+		oil=40
+		chromium=16
+	}

@@ -1,7 +1,7 @@
 state={
 	id=571
 	name="STATE_571"
-	manpower=158553
+	manpower=328104
 	state_category=large_town
 	history={
 		owner = HOL

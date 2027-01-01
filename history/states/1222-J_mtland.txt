@@ -1,8 +1,8 @@
 state={
 	id=1222
 	name="STATE_1222"
-	manpower=38532
-	state_category=wasteland
+	manpower=100188
+	state_category=pastoral
 	history={
 		owner = SWE
 		add_core_of = SWE

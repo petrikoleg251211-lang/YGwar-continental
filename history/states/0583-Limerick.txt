@@ -1,12 +1,9 @@
 state={
 	id=583
 	name="STATE_583"
-	manpower=103644
+	manpower=213433
 	state_category=town
-	resources={
-		aluminium=14
-	}
-	history={
+history={
 		owner = IRE
 		add_core_of = IRE
 		buildings = {
@@ -22,3 +19,8 @@ state={
 		4997 5010 5036 5043 5049
 	}
 }
+
+	resources={
+		aluminium=18
+		steel=6
+	}

@@ -1,8 +1,13 @@
 state={
 	id=682
 	name="STATE_682"
-	manpower=1920328
+	manpower=2054518
 	state_category=metropolis
+	resources={
+		rubber=6
+		tungsten=4
+		steel=6
+	}
 	history={
 		owner = JOR
 		add_core_of = JOR

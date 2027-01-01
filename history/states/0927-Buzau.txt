@@ -1,14 +1,14 @@
 state={
 	id=927
 	name="STATE_927"
-	manpower=286286
+	manpower=596237
 	state_category=city
 	history={
 		owner = ROM
 		add_core_of = ROM
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}

@@ -1,20 +1,16 @@
 state={
 	id=974
 	name="STATE_974"
-	manpower=1389946
+	manpower=2589209
 	state_category=metropolis
-	resources={
-		oil=42
-		rubber=12
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = RUS
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 2
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 9303 15 }
@@ -24,3 +20,8 @@ state={
 		9303 9352 9378 9404 9459 9470 9557 9601 9681 9705 9837 9884 9919 9953 9976 9996 10077 10113 10122 10227 10228 10229 10267 10283 10309 10355 10541 10822 10994 11158 11182 11187 11197 11229 11393 11419
 	}
 }
+
+	resources={
+		oil=44
+		rubber=16
+	}

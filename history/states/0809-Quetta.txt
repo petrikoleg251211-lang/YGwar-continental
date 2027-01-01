@@ -1,8 +1,13 @@
 state={
 	id=809
 	name="STATE_809"
-	manpower=2908265
+	manpower=4981852
 	state_category=metropolis
+	resources={
+		oil=8
+		steel=14
+		chromium=18
+	}
 	history={
 		owner = PAK
 		add_core_of = PAK

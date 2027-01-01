@@ -1,7 +1,7 @@
 state={
 	id=537
 	name="STATE_537"
-	manpower=503878
+	manpower=815020
 	state_category=city
 	history={
 		owner = GRE
@@ -10,6 +10,7 @@ state={
 			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			4147 = {
 				naval_base = 3

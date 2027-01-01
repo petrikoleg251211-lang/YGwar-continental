@@ -1,15 +1,15 @@
 state={
 	id=491
 	name="STATE_491"
-	manpower=187785
+	manpower=349808
 	state_category=large_town
 	history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = GEO
+		add_core_of = SOS
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
 			air_base = 3
 		}
 		victory_points = { 3565 1 }

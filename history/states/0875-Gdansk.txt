@@ -1,7 +1,7 @@
 state={
 	id=875
 	name="STATE_875"
-	manpower=683428
+	manpower=1486386
 	state_category=large_city
 	history={
 		owner = POL
@@ -10,6 +10,7 @@ state={
 			infrastructure = 4
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 4
 			8080 = {
 				naval_base = 3

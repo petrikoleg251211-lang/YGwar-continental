@@ -1,14 +1,9 @@
 state={
 	id=958
 	name="STATE_958"
-	manpower=1500398
+	manpower=2794961
 	state_category=metropolis
-	resources={
-		aluminium=24
-		tungsten=14
-		steel=42
-	}
-	history={
+history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = RUS
@@ -26,3 +21,9 @@ state={
 		9296 9330 9371 9386 9421 9441 9458 9512 9540 9544 9581 9585 9604 9651 9706 9847 9887 9974 9981 10201 10626 10935 11032 11074 11240 11287 11325 11350 11572
 	}
 }
+
+	resources={
+		aluminium=28
+		tungsten=18
+		steel=46
+	}

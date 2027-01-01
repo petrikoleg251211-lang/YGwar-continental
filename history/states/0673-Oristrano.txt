@@ -1,18 +1,16 @@
 state={
 	id=673
 	name="STATE_673"
-	manpower=613113
+	manpower=1136064
 	state_category=city
-	resources={
-		aluminium=18
-	}
-	history={
+history={
 		owner = ITA
 		add_core_of = ITA
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			5662 = {
 				naval_base = 3
@@ -24,3 +22,8 @@ state={
 		5662 5667 5668 5669 5671 5673 5674 5675 5676 5678 5679
 	}
 }
+
+	resources={
+		aluminium=24
+		tungsten=6
+	}

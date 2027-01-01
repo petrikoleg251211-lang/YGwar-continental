@@ -1,7 +1,7 @@
 state={
 	id=300
 	name="STATE_300"
-	manpower=1314818
+	manpower=3300322
 	state_category=large_city
 	history={
 		owner = DDR
@@ -9,8 +9,8 @@ state={
 		add_core_of = GER
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 5
+			arms_factory = 2
 			air_base = 4
 		}
 		victory_points = { 1867 10 }

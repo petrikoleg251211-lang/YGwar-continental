@@ -1,17 +1,14 @@
 state={
 	id=243
 	name="STATE_243"
-	manpower=593458
+	manpower=1142764
 	state_category=large_city
-	resources={
-		steel=24
-	}
-	history={
+history={
 		owner = AUS
 		add_core_of = AUS
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 4
 			arms_factory = 1
 			air_base = 4
 		}
@@ -21,3 +18,7 @@ state={
 		548 579 587 589 590 592 595 596 599 614 615 618 620 627 629 640 647 650 651 653
 	}
 }
+
+	resources={
+		steel=28
+	}

@@ -1,0 +1,13 @@
+units = {
+	fleet = {
+		name = "Kuwaiti Naval Force"
+		naval_base = 6010
+		task_force = {
+			name = "Kuwaiti Naval Force"
+			location = 6010
+			ship = { name = "KNS Al Boom" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KUW version_name = "1990 Frigate Class" } } }
+			ship = { name = "KNS Al Betteel" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KUW version_name = "1990 Frigate Class" } } }
+			ship = { name = "KNS Istiqlal" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = KUW version_name = "1990 Frigate Class" } } }
+		}
+	}
+}

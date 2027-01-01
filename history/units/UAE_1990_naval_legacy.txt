@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "United Arab Emirates Navy"
+		naval_base = 14082
+		task_force = {
+			name = "United Arab Emirates Navy"
+			location = 14082
+			ship = { name = "UAENS Muray-Jib" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = UAE } } }
+			ship = { name = "UAENS Das" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = UAE } } }
+			ship = { name = "UAENS Bani Yas" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = UAE } } }
+			ship = { name = "UAENS Marban" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = UAE } } }
+		}
+	}
+}

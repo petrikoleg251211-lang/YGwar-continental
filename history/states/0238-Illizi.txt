@@ -1,12 +1,9 @@
 state={
 	id=238
 	name="STATE_238"
-	manpower=23203
-	state_category=wasteland
-	resources={
-		oil=28
-	}
-	history={
+	manpower=30780
+	state_category=pastoral
+history={
 		owner = ALG
 		add_core_of = ALG
 		buildings = {
@@ -18,3 +15,7 @@ state={
 		236 273 289 295 298 305 371 377 386 408 421 437 451 473 474 478 516 517
 	}
 }
+
+	resources={
+		oil=30
+	}

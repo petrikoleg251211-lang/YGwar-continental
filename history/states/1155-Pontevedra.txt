@@ -1,14 +1,14 @@
 state={
 	id=1155
 	name="STATE_1155"
-	manpower=453623
+	manpower=762535
 	state_category=large_city
 	history={
 		owner = SPR
 		add_core_of = SPR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 			12319 = {

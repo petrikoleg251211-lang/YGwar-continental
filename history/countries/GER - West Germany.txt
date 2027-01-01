@@ -1,4 +1,5 @@
 capital = 511
+set_convoys = 220
 set_research_slots = 3
 set_stability = 0.65
 set_war_support = 0.25

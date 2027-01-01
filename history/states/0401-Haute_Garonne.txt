@@ -1,7 +1,7 @@
 state={
 	id=401
 	name="STATE_401"
-	manpower=592746
+	manpower=1139501
 	state_category=large_city
 	history={
 		owner = FRA

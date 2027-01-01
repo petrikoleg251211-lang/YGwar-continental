@@ -17,4 +17,16 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 2705;2711;sea;17405;-1;-1;-1;-1;;Estonia-Saaremaa
 13073;13140;sea;15162;-1;-1;-1;-1;;Sweden-Oland
 5383;5661;sea;15279;-1;-1;-1;-1;;Italy-Elba
+1442;1720;sea;15563;-1;-1;-1;-1;;Cres-Istria (Brestova-Porozina)
+1710;1463;sea;16999;-1;-1;-1;-1;;Pag Bridge (Dalmatia)
+814;11700;sea;14999;-1;-1;-1;-1;;King Fahd Causeway (Bahrain-Saudi)
+2113;2108;sea;15850;-1;-1;-1;-1;;Storstrom (Lolland-Zealand)
+4353;4324;sea;17143;-1;-1;-1;-1;;Corfu-Epirus Strait
+4359;13624;sea;15809;-1;-1;-1;-1;;Chios-Cesme Strait
+4356;13727;sea;15101;-1;-1;-1;-1;;Lesbos-Ayvalik Strait
+4381;13851;sea;16192;-1;-1;-1;-1;;Rhodes-Marmaris Strait
+2694;2709;sea;16805;-1;-1;-1;-1;;Estonia-Hiiumaa
+2307;2582;sea;16442;-1;-1;-1;-1;;Pentland Firth (Orkney-Scotland)
+13443;13365;sea;15320;-1;-1;-1;-1;;Djerba Causeway (Tunisia)
+2118;11742;sea;16051;-1;-1;-1;-1;;Strait of Tiran (Sinai-Saudi)
 -1;-1;;-1;-1;-1;-1;-1;-1

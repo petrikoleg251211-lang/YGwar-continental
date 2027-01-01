@@ -1,12 +1,9 @@
 state={
 	id=372
 	name="STATE_372"
-	manpower=205442
+	manpower=453814
 	state_category=large_town
-	resources={
-		tungsten=12
-	}
-	history={
+history={
 		owner = ENG
 		add_core_of = ENG
 		buildings = {
@@ -23,3 +20,7 @@ state={
 		2482 2507 2543 2552 2574 2608
 	}
 }
+
+	resources={
+		tungsten=20
+	}

@@ -1,4 +1,5 @@
 capital = 126
+set_convoys = 25
 set_research_slots = 2
 set_stability = 0.50
 set_war_support = 0.35
@@ -52,3 +53,53 @@ recruit_character = ALB_staff_econ_min
 recruit_character = ALB_staff_diplo_min
 recruit_character = ALB_staff_theorist
 # --- YGWAR_ALL97_STAFF_END ---
+
+# --- YGWAR_NAVAL_1990_EXPANSION_START ---
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		early_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		early_ship_hull_submarine = 1
+		basic_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+	}
+	create_equipment_variant = {
+		name = "1990 Frigate Class"
+		type = ship_hull_light_1
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = ship_torpedo_1
+		}
+	}
+	create_equipment_variant = {
+		name = "1990 Guided Missile Cruiser"
+		type = ship_hull_cruiser_1
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+		}
+	}
+	create_equipment_variant = {
+		name = "1990 Attack Submarine"
+		type = ship_hull_submarine_1
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_1
+		}
+	}
+	set_naval_oob = "ALB_1990_naval_mtg"
+}
+else = {
+	set_technology = {
+		early_destroyer = 1
+		early_light_cruiser = 1
+		early_submarine = 1
+	}
+	set_naval_oob = "ALB_1990_naval_legacy"
+}
+# --- YGWAR_NAVAL_1990_EXPANSION_END ---

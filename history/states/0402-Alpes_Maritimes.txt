@@ -1,7 +1,7 @@
 state={
 	id=402
 	name="STATE_402"
-	manpower=529446
+	manpower=1017813
 	state_category=large_city
 	history={
 		owner = FRA
@@ -10,6 +10,7 @@ state={
 			infrastructure = 4
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 4
 			2832 = {
 				naval_base = 3

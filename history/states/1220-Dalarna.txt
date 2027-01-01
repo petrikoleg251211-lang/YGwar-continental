@@ -1,13 +1,9 @@
 state={
 	id=1220
 	name="STATE_1220"
-	manpower=108040
+	manpower=280918
 	state_category=town
-	resources={
-		tungsten=14
-		steel=24
-	}
-	history={
+history={
 		owner = SWE
 		add_core_of = SWE
 		buildings = {
@@ -20,3 +16,8 @@ state={
 		13027 13063 13076 13079 13099 13100 13117 13135
 	}
 }
+
+	resources={
+		tungsten=20
+		steel=28
+	}

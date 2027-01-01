@@ -1,18 +1,14 @@
 state={
 	id=919
 	name="STATE_919"
-	manpower=419859
+	manpower=874424
 	state_category=city
-	resources={
-		oil=34
-		rubber=8
-	}
-	history={
+history={
 		owner = ROM
 		add_core_of = ROM
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}
@@ -22,3 +18,8 @@ state={
 		8643 8678 8724 8758 8771 8773 8777 8782 8841 8846 8856 8931 8937 9016 9070 9101 9113 9122
 	}
 }
+
+	resources={
+		oil=36
+		rubber=12
+	}

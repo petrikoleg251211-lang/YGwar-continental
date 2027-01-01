@@ -1,7 +1,7 @@
 state={
 	id=956
 	name="STATE_956"
-	manpower=3982260
+	manpower=7418206
 	state_category=megalopolis
 	history={
 		owner = SOV

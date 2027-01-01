@@ -1,11 +1,12 @@
 state={
 	id=773
 	name="STATE_773"
-	manpower=8387
-	state_category=wasteland
+	manpower=12000
+	state_category=pastoral
 	history={
 		owner = MOR
 		add_core_of = MOR
+		add_core_of = WES
 		buildings = {
 			infrastructure = 1
 			6988 = {

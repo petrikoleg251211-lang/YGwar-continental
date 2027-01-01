@@ -1,7 +1,7 @@
 state={
 	id=159
 	name="STATE_159"
-	manpower=327609
+	manpower=660300
 	state_category=large_city
 	history={
 		owner = BUL

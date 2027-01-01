@@ -1,14 +1,14 @@
 state={
 	id=892
 	name="STATE_892"
-	manpower=1308864
+	manpower=2131925
 	state_category=large_city
 	history={
 		owner = POR
 		add_core_of = POR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
 			dockyard = 1
 			air_base = 4

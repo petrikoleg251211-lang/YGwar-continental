@@ -1,7 +1,7 @@
 state={
 	id=776
 	name="STATE_776"
-	manpower=272663
+	manpower=235118
 	state_category=large_town
 	history={
 		owner = MRT

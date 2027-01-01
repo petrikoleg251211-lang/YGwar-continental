@@ -1,4 +1,6 @@
 capital = 1143
+oob = "SOM_1990"
+set_convoys = 15
 set_research_slots = 3
 set_stability = 0.65
 set_war_support = 0.25

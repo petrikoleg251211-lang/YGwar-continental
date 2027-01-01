@@ -1,18 +1,13 @@
 state={
 	id=1333
 	name="STATE_1333"
-	manpower=206510
+	manpower=283012
 	state_category=city
-	resources={
-		steel=28
-	}
-	history={
+history={
 		owner = TUR
 		add_core_of = TUR
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
 			air_base = 3
 			13538 = {
 				naval_base = 1
@@ -24,3 +19,7 @@ state={
 		13503 13538 13884 13975 14026
 	}
 }
+
+	resources={
+		steel=32
+	}

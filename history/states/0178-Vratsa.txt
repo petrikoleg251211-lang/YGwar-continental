@@ -1,7 +1,7 @@
 state={
 	id=178
 	name="STATE_178"
-	manpower=108442
+	manpower=218566
 	state_category=town
 	history={
 		owner = BUL

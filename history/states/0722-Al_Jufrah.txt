@@ -1,7 +1,7 @@
 state={
 	id=722
 	name="STATE_722"
-	manpower=36277
+	manpower=47126
 	state_category=wasteland
 	history={
 		owner = LBA

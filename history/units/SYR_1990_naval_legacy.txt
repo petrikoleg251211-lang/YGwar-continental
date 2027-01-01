@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Syrian Arab Navy"
+		naval_base = 13205
+		task_force = {
+			name = "Syrian Arab Navy"
+			location = 13205
+			ship = { name = "SNS Al Assad" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SYR } } }
+			ship = { name = "SNS Al Hirasa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SYR } } }
+			ship = { name = "SNS Latakia" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SYR } } }
+			ship = { name = "SNS Tartus" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = SYR } } }
+			ship = { name = "SNS S-101" definition = submarine equipment = { submarine_1 = { amount = 1 owner = SYR } } }
+			ship = { name = "SNS S-102" definition = submarine equipment = { submarine_1 = { amount = 1 owner = SYR } } }
+		}
+	}
+}

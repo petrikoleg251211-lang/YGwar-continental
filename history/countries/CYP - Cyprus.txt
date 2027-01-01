@@ -1,4 +1,6 @@
 capital = 285
+oob = "CYP_1990"
+set_convoys = 90
 set_research_slots = 3
 set_stability = 0.65
 set_war_support = 0.25

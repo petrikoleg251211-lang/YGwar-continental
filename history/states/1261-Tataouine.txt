@@ -1,17 +1,13 @@
 state={
 	id=1261
 	name="STATE_1261"
-	manpower=97473
+	manpower=131733
 	state_category=town
-	resources={
-		oil=14
-	}
-	history={
+history={
 		owner = TUN
 		add_core_of = TUN
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		victory_points = { 13368 5 }
 	}
@@ -19,3 +15,8 @@ state={
 		13368 13420 13430 13438
 	}
 }
+
+	resources={
+		oil=16
+		steel=4
+	}

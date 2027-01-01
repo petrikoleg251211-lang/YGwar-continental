@@ -1,7 +1,7 @@
 state={
 	id=377
 	name="STATE_377"
-	manpower=730121
+	manpower=3191946
 	state_category=city
 	history={
 		owner = ETH
@@ -9,7 +9,7 @@ state={
 		add_core_of = ERI
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 3
 		}

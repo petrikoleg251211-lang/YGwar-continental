@@ -1,8 +1,12 @@
 state={
 	id=383
 	name="STATE_383"
-	manpower=3080703
+	manpower=13468229
 	state_category=metropolis
+	resources={
+		tungsten=10
+		steel=8
+	}
 	history={
 		owner = ETH
 		add_core_of = ETH

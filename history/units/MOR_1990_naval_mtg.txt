@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "Royal Moroccan Navy"
+		naval_base = 6814
+		task_force = {
+			name = "Royal Moroccan Navy"
+			location = 6814
+			ship = { name = "RMNS Lieutenant-Colonel Errahmani" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = MOR version_name = "1990 Frigate Class" } } }
+			ship = { name = "RMNS Commandant El Khattabi" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = MOR version_name = "1990 Frigate Class" } } }
+			ship = { name = "RMNS Commandant Boutouba" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = MOR version_name = "1990 Frigate Class" } } }
+			ship = { name = "RMNS Commandant El Harty" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = MOR version_name = "1990 Frigate Class" } } }
+		}
+	}
+}

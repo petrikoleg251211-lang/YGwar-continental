@@ -1,8 +1,12 @@
 state={
 	id=728
 	name="STATE_728"
-	manpower=810051
+	manpower=929130
 	state_category=city
+	resources={
+		rubber=4
+		steel=6
+	}
 	history={
 		owner = LEB
 		add_core_of = LEB
@@ -10,7 +14,6 @@ state={
 			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 1
-			dockyard = 1
 			air_base = 3
 			6276 = {
 				naval_base = 3

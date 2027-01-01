@@ -1,7 +1,7 @@
 state={
 	id=1214
 	name="STATE_1214"
-	manpower=95670
+	manpower=248754
 	state_category=town
 	history={
 		owner = SWE
@@ -9,6 +9,7 @@ state={
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
+			arms_factory = 1
 			13018 = {
 				naval_base = 1
 			}

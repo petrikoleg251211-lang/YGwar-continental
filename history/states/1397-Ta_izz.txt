@@ -1,7 +1,7 @@
 state={
 	id=1397
 	name="STATE_1397"
-	manpower=6400296
+	manpower=4408202
 	state_category=metropolis
 	history={
 		owner = YEM
@@ -9,7 +9,7 @@ state={
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			dockyard = 1
 			air_base = 4
 			14967 = {

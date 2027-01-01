@@ -1,14 +1,13 @@
 state={
 	id=534
 	name="STATE_534"
-	manpower=47956
+	manpower=77569
 	state_category=large_town
 	history={
 		owner = GRE
 		add_core_of = GRE
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
 			air_base = 3
 			4352 = {
 				naval_base = 1

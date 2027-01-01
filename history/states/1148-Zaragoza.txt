@@ -1,7 +1,7 @@
 state={
 	id=1148
 	name="STATE_1148"
-	manpower=481018
+	manpower=808585
 	state_category=large_city
 	history={
 		owner = SPR

@@ -1,18 +1,16 @@
 state={
 	id=314
 	name="STATE_314"
-	manpower=470399
+	manpower=1090790
 	state_category=city
-	resources={
-		oil=18
-	}
-	history={
+history={
 		owner = DEN
 		add_core_of = DEN
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
+			industrial_complex = 3
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			2049 = {
 				naval_base = 3
@@ -24,3 +22,8 @@ state={
 		2049 2052 2054 2059 2061 2062 2065 2067 2068 2069 2072 2086 2088 2091 2110 2111
 	}
 }
+
+	resources={
+		oil=22
+		steel=6
+	}

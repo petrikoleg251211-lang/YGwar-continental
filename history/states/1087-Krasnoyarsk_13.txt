@@ -3,6 +3,7 @@ state={
 	name="STATE_1087"
 	manpower=5000
 	state_category=wasteland
+	impassable = yes
 	history={
 		owner = SOV
 		add_core_of = SOV

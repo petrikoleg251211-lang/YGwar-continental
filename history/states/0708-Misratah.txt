@@ -1,17 +1,14 @@
 state={
 	id=708
 	name="STATE_708"
-	manpower=238346
+	manpower=309625
 	state_category=large_city
-	resources={
-		steel=10
-	}
-	history={
+history={
 		owner = LBA
 		add_core_of = LBA
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 			6084 = {
@@ -24,3 +21,7 @@ state={
 		6084 6097 6167 6173 6180 6243 6265
 	}
 }
+
+	resources={
+		steel=14
+	}

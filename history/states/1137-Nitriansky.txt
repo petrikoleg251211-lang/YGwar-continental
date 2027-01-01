@@ -1,7 +1,7 @@
 state={
 	id=1137
 	name="STATE_1137"
-	manpower=353426
+	manpower=740590
 	state_category=city
 	history={
 		owner = CZE

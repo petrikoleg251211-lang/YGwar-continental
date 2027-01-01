@@ -1,15 +1,19 @@
 state={
 	id=385
 	name="STATE_385"
-	manpower=500025
+	manpower=1385202
 	state_category=large_city
+	resources={
+		rubber=10
+	}
 	history={
 		owner = FIN
 		add_core_of = FIN
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 4
+			arms_factory = 2
+			dockyard = 1
 			air_base = 4
 			2729 = {
 				naval_base = 5

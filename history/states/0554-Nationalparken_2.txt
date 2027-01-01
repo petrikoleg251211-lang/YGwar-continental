@@ -1,7 +1,7 @@
 state={
 	id=554
 	name="STATE_554"
-	manpower=5000
+	manpower=12000
 	state_category=pastoral
 	history={
 		owner = DEN

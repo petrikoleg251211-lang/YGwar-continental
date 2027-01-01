@@ -1,13 +1,9 @@
 state={
 	id=53
 	name="STATE_53"
-	manpower=88485
+	manpower=179292
 	state_category=town
-	resources={
-		tungsten=14
-		steel=8
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = SER
@@ -21,3 +17,8 @@ state={
 		11894 11898 11901 11994 12013 12021 12068 12073 12109 12133 12156 12164 12180 12204 12208
 	}
 }
+
+	resources={
+		tungsten=18
+		steel=10
+	}

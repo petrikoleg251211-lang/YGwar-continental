@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Finnish Navy"
+		naval_base = 2729
+		task_force = {
+			name = "Finnish Navy"
+			location = 2729
+			ship = { name = "FNS Turunmaa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+			ship = { name = "FNS Karjala" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+			ship = { name = "FNS Pohjanmaa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+			ship = { name = "FNS Helsinki" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+			ship = { name = "FNS Turku" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+			ship = { name = "FNS Oulu" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FIN version_name = "1990 Frigate Class" } } }
+		}
+	}
+}

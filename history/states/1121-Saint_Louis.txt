@@ -1,14 +1,14 @@
 state={
 	id=1121
 	name="STATE_1121"
-	manpower=527428
+	manpower=467737
 	state_category=large_city
 	history={
 		owner = SEN
 		add_core_of = SEN
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 		}

@@ -1,17 +1,14 @@
 state={
 	id=586
 	name="STATE_586"
-	manpower=1193938
+	manpower=1348968
 	state_category=metropolis
-	resources={
-		oil=84
-	}
-	history={
+history={
 		owner = IRQ
 		add_core_of = IRQ
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 2
 			arms_factory = 2
 			dockyard = 1
 			air_base = 4
@@ -26,3 +23,8 @@ state={
 		5053 5066 5084 5086 5120 5149 5155 5221 5228
 	}
 }
+
+	resources={
+		oil=88
+		rubber=8
+	}

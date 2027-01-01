@@ -1,7 +1,7 @@
 state={
 	id=900
 	name="STATE_900"
-	manpower=182483
+	manpower=297235
 	state_category=large_town
 	history={
 		owner = POR

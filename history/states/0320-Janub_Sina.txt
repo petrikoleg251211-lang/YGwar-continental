@@ -1,17 +1,13 @@
 state={
 	id=320
 	name="STATE_320"
-	manpower=98942
+	manpower=119164
 	state_category=town
-	resources={
-		oil=44
-	}
-	history={
+history={
 		owner = EGY
 		add_core_of = EGY
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 			2118 = {
 				naval_base = 1
 			}
@@ -22,3 +18,7 @@ state={
 		2118 2119 2122 2123 2124
 	}
 }
+
+	resources={
+		oil=48
+	}

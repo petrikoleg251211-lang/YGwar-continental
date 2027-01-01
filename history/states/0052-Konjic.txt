@@ -1,13 +1,14 @@
 state={
 	id=52
 	name="STATE_52"
-	manpower=23412
+	manpower=47438
 	state_category=rural
 	history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = BOS
 		add_core_of = HRZ
+		add_claim_by = CRO
 		buildings = {
 			infrastructure = 2
 		}

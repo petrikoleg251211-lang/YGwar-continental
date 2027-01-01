@@ -1,0 +1,75 @@
+# CHI_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "PLA Xinjiang Garrison Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "CHI Motorized Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Xinjiang Border Division"
+		location = 1354
+		division_template = "CHI Motorized Brigade"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Xinjiang Border Division"
+		location = 1356
+		division_template = "PLA Xinjiang Garrison Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Xinjiang Border Division"
+		location = 1359
+		division_template = "PLA Xinjiang Garrison Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4. Xinjiang Border Division"
+		location = 1355
+		division_template = "PLA Xinjiang Garrison Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5. Xinjiang Border Division"
+		location = 1380
+		division_template = "PLA Xinjiang Garrison Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6. Xinjiang Border Division"
+		location = 1354
+		division_template = "PLA Xinjiang Garrison Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.0
+	}
+}

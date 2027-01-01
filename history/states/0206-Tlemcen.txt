@@ -1,15 +1,14 @@
 state={
 	id=206
 	name="STATE_206"
-	manpower=517244
+	manpower=686162
 	state_category=city
 	history={
 		owner = ALG
 		add_core_of = ALG
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
+			industrial_complex = 1
 			air_base = 3
 			252 = {
 				naval_base = 3

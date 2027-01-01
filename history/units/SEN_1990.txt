@@ -1,0 +1,54 @@
+# SEN_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Senegalese Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "SEN Motorized Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Senegalese Brigade"
+		location = 11791
+		division_template = "SEN Motorized Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Senegalese Brigade"
+		location = 11792
+		division_template = "Senegalese Infantry Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3. Senegalese Brigade"
+		location = 11793
+		division_template = "Senegalese Infantry Brigade"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.0
+	}
+}

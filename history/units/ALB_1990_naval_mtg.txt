@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Albanian Naval Force"
+		naval_base = 109
+		task_force = {
+			name = "Albanian Naval Force"
+			location = 109
+			ship = { name = "ANS Durrës" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ALB version_name = "1990 Frigate Class" } } }
+			ship = { name = "ANS Vlorë" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ALB version_name = "1990 Frigate Class" } } }
+			ship = { name = "ANS N-510" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALB version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ANS N-512" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALB version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ANS N-514" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALB version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ANS N-516" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALB version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

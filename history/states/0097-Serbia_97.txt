@@ -1,7 +1,7 @@
 state={
 	id=97
 	name="STATE_97"
-	manpower=10028
+	manpower=20319
 	state_category=rural
 	history={
 		owner = YUG

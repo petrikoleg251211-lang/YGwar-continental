@@ -1,13 +1,9 @@
 state={
 	id=302
 	name="STATE_302"
-	manpower=324911
+	manpower=815558
 	state_category=city
-	resources={
-		tungsten=10
-		steel=10
-	}
-	history={
+history={
 		owner = DDR
 		add_core_of = DDR
 		add_core_of = GER
@@ -23,3 +19,8 @@ state={
 		1877 1882 1945 1954 1970 1980
 	}
 }
+
+	resources={
+		tungsten=18
+		steel=12
+	}

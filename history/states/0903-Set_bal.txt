@@ -1,12 +1,9 @@
 state={
 	id=903
 	name="STATE_903"
-	manpower=447864
+	manpower=729497
 	state_category=large_town
-	resources={
-		steel=8
-	}
-	history={
+history={
 		owner = POR
 		add_core_of = POR
 		buildings = {
@@ -23,3 +20,8 @@ state={
 		8536 8544 8545 8550 8572 8582 8608 8627
 	}
 }
+
+	resources={
+		rubber=6
+		steel=12
+	}

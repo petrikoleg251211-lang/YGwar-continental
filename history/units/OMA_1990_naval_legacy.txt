@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "Royal Navy of Oman"
+		naval_base = 7296
+		task_force = {
+			name = "Royal Navy of Oman"
+			location = 7296
+			ship = { name = "SNV Dhofar" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = OMA } } }
+			ship = { name = "SNV Al Sharqiyah" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = OMA } } }
+			ship = { name = "SNV Al Batnah" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = OMA } } }
+			ship = { name = "SNV Mussandam" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = OMA } } }
+		}
+	}
+}

@@ -1,8 +1,9 @@
 state={
 	id=720
 	name="STATE_720"
-	manpower=15598
+	manpower=10000
 	state_category=wasteland
+	impassable = yes
 	history={
 		owner = LBA
 		add_core_of = LBA

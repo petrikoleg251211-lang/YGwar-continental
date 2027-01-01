@@ -1,17 +1,14 @@
 state={
 	id=7
 	name="STATE_7"
-	manpower=176556
+	manpower=357745
 	state_category=large_town
-	resources={
-		tungsten=16
-		steel=6
-		chromium=10
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = KOS
+		add_core_of = SER
+		add_claim_by = ALB
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
@@ -23,3 +20,9 @@ state={
 		5933 5942 5944 5946 5948 5949 5951 5956 5959 5961 5963 5964 5966 5967 5969 5973 5980 5997 5999 6006
 	}
 }
+
+	resources={
+		tungsten=20
+		steel=8
+		chromium=12
+	}

@@ -1,0 +1,33 @@
+# MRT_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Mauritanian Desert Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Mauritanian Infantry Brigade"
+		location = 7054
+		division_template = "Mauritanian Desert Brigade"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2. Mauritanian Infantry Brigade"
+		location = 7055
+		division_template = "Mauritanian Desert Brigade"
+		start_experience_factor = 0.20
+		start_equipment_factor = 1.0
+	}
+}

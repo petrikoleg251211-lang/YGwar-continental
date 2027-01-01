@@ -1,7 +1,7 @@
 state={
 	id=47
 	name="STATE_47"
-	manpower=50270
+	manpower=101859
 	state_category=large_town
 	history={
 		owner = YUG
@@ -9,7 +9,6 @@ state={
 		add_core_of = BOS
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
 			air_base = 3
 		}
 		victory_points = { 1072 3 }

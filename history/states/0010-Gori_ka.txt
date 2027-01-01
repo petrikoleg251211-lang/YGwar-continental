@@ -1,18 +1,14 @@
 state={
 	id=10
 	name="STATE_10"
-	manpower=68456
+	manpower=138708
 	state_category=town
-	resources={
-		steel=12
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = SVN
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
 		}
 		victory_points = { 12890 3 }
 	}
@@ -20,3 +16,8 @@ state={
 		12882 12890 12910 12913 12928 12939 12968 12973 12981
 	}
 }
+
+	resources={
+		tungsten=6
+		steel=16
+	}

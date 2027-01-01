@@ -1,7 +1,7 @@
 state={
 	id=675
 	name="STATE_675"
-	manpower=369479
+	manpower=684624
 	state_category=city
 	history={
 		owner = ITA
@@ -10,6 +10,7 @@ state={
 			infrastructure = 3
 			industrial_complex = 2
 			arms_factory = 1
+			dockyard = 1
 			air_base = 3
 			5682 = {
 				naval_base = 1

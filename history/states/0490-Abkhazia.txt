@@ -1,12 +1,13 @@
 state={
 	id=490
 	name="STATE_490"
-	manpower=119560
+	manpower=222718
 	state_category=town
 	history={
 		owner = SOV
 		add_core_of = SOV
 		add_core_of = GEO
+		add_core_of = ABK
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

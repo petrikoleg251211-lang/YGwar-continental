@@ -1,17 +1,14 @@
 state={
 	id=396
 	name="STATE_396"
-	manpower=59324
-	state_category=wasteland
-	resources={
-		steel=10
-		chromium=24
-	}
-	history={
+	manpower=164343
+	state_category=rural
+history={
 		owner = FIN
 		add_core_of = FIN
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 			2762 = {
 				naval_base = 1
 			}
@@ -22,3 +19,8 @@ state={
 		2743 2762 2789 2791 2794 2796 2798 2804 2805 2806 2807 2809 2818 2820
 	}
 }
+
+	resources={
+		steel=12
+		chromium=28
+	}

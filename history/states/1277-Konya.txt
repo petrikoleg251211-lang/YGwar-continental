@@ -1,18 +1,15 @@
 state={
 	id=1277
 	name="STATE_1277"
-	manpower=1186892
+	manpower=1626577
 	state_category=metropolis
-	resources={
-		aluminium=18
-	}
-	history={
+history={
 		owner = TUR
 		add_core_of = TUR
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 1
+			arms_factory = 1
 			air_base = 4
 		}
 		victory_points = { 13451 15 }
@@ -21,3 +18,7 @@ state={
 		13451 13557 13579 13592 13594 13596 13651 13699 13746 13764 13770 13776 13811 13824 13836 13846 13853 13895 13944 13949 13999 14033 14044 14053
 	}
 }
+
+	resources={
+		aluminium=22
+	}

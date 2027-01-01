@@ -1,7 +1,7 @@
 state={
 	id=971
 	name="STATE_971"
-	manpower=1795561
+	manpower=3344794
 	state_category=metropolis
 	history={
 		owner = SOV
@@ -11,7 +11,7 @@ state={
 			infrastructure = 4
 			industrial_complex = 3
 			arms_factory = 2
-			dockyard = 1
+			dockyard = 2
 			air_base = 4
 			9349 = {
 				naval_base = 3

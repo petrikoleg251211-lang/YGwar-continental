@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "Belgian Navy"
+		naval_base = 748
+		task_force = {
+			name = "Belgian Navy"
+			location = 748
+			ship = { name = "BNS Wielingen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BEL } } }
+			ship = { name = "BNS Westdiep" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BEL } } }
+			ship = { name = "BNS Wandelaar" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BEL } } }
+			ship = { name = "BNS Westhinder" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BEL } } }
+		}
+	}
+}

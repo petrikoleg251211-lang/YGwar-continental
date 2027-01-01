@@ -1,15 +1,21 @@
 state={
 	id=284
 	name="STATE_284"
-	manpower=3032488
+	manpower=7903582
 	state_category=metropolis
+	resources={
+		oil=28
+		aluminium=12
+		tungsten=18
+		steel=14
+	}
 	history={
 		owner = CHI
 		add_core_of = CHI
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 5
+			arms_factory = 3
 			air_base = 4
 		}
 		victory_points = { 1354 10 }

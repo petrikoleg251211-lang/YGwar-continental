@@ -1,16 +1,14 @@
 state={
 	id=12
 	name="STATE_12"
-	manpower=110534
+	manpower=223968
 	state_category=town
-	resources={
-		aluminium=12
-	}
-	history={
+history={
 		owner = YUG
 		add_core_of = YUG
 		add_core_of = BOS
 		add_core_of = RSB
+		add_claim_by = SER
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -21,3 +19,7 @@ state={
 		9159 9160 9161 9163 9172 9173 9189 9193 9198 9202 9204 9207 9212 9222 9229 9232 9247 9254 9257 9258 9259 9260 9261 9269 9280 9289
 	}
 }
+
+	resources={
+		aluminium=14
+	}

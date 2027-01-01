@@ -1,13 +1,9 @@
 state={
 	id=789
 	name="STATE_789"
-	manpower=50877
+	manpower=138267
 	state_category=pastoral
-	resources={
-		aluminium=18
-		steel=12
-	}
-	history={
+history={
 		owner = NOR
 		add_core_of = NOR
 		buildings = {
@@ -22,3 +18,8 @@ state={
 		7184 7204 7208 7224 7236 7240 7247 7259 7268 7285 7286
 	}
 }
+
+	resources={
+		aluminium=22
+		steel=16
+	}

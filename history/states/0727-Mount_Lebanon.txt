@@ -1,7 +1,7 @@
 state={
 	id=727
 	name="STATE_727"
-	manpower=1062957
+	manpower=1219214
 	state_category=metropolis
 	history={
 		owner = LEB
@@ -9,7 +9,7 @@ state={
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 3
-			arms_factory = 2
+			arms_factory = 1
 			dockyard = 1
 			air_base = 4
 			6275 = {

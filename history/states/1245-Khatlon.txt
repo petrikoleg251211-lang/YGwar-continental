@@ -1,7 +1,7 @@
 state={
 	id=1245
 	name="STATE_1245"
-	manpower=1365761
+	manpower=2544157
 	state_category=large_city
 	history={
 		owner = SOV
@@ -9,7 +9,7 @@ state={
 		add_core_of = TAJ
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
 			arms_factory = 1
 			air_base = 4
 		}

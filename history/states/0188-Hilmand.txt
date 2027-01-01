@@ -1,15 +1,13 @@
 state={
 	id=188
 	name="STATE_188"
-	manpower=508092
+	manpower=481975
 	state_category=city
 	history={
 		owner = AFG
 		add_core_of = AFG
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 2
-			arms_factory = 1
 			air_base = 3
 		}
 		victory_points = { 24 1 }

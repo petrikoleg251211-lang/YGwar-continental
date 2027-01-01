@@ -1,0 +1,345 @@
+# YGwar - IRQ 1990-1999 Continental Major Focus Tree
+focus_tree = {
+	id = IRQ_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = IRQ }
+	}
+	default = no
+
+	focus = {
+		id = IRQ_victory_after_eight_years
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 140
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = IRQ_sword_of_the_arabs
+		icon = GFX_goal_generic_territory_or_war
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_victory_after_eight_years }
+		mutually_exclusive = { focus = IRQ_diplomatic_reconstruction }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = IRQ_pan_arab_defiance
+			add_war_support = 0.12
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = IRQ_diplomatic_reconstruction
+		icon = GFX_goal_generic_improve_relations
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_victory_after_eight_years }
+		mutually_exclusive = { focus = IRQ_sword_of_the_arabs }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = IRQ_diplomatic_rehabilitation
+			add_stability = 0.10
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = IRQ_kuwait_ultimatum
+		icon = GFX_goal_generic_demand_territory
+		x = 1
+		y = 2
+		cost = 6
+		prerequisite = { focus = IRQ_sword_of_the_arabs }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_war_support = 0.10
+			add_manpower = 40000
+			if = { limit = { country_exists = KUW NOT = { has_war_with = KUW } } create_wargoal = { type = annex_everything target = KUW } }
+		}
+	}
+
+	focus = {
+		id = IRQ_fortify_euphrates_line
+		icon = GFX_goal_generic_fortify_city
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = IRQ_sword_of_the_arabs focus = IRQ_diplomatic_reconstruction }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 35000
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = IRQ_arab_cooperation_council
+		icon = GFX_goal_generic_alliance
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = IRQ_diplomatic_reconstruction }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = JOR modifier = large_increase }
+			add_opinion_modifier = { target = EGY modifier = large_increase }
+			add_opinion_modifier = { target = YEM modifier = large_increase }
+			add_political_power = 90
+		}
+	}
+
+	focus = {
+		id = IRQ_mesopotamian_hegemony
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = IRQ_fortify_euphrates_line }
+		prerequisite = { focus = IRQ_kuwait_ultimatum focus = IRQ_arab_cooperation_council }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = IRQ_regional_intelligence_net
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 75
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = IRQ_iran_border_detente
+		icon = GFX_goal_generic_improve_relations
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = IRQ_regional_intelligence_net }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = PER modifier = large_increase }
+			add_stability = 0.06
+			add_political_power = 70
+		}
+	}
+
+	focus = {
+		id = IRQ_sanctions_busting_routes
+		icon = GFX_goal_generic_trade
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = IRQ_regional_intelligence_net }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = IRQ_sanctions_busting_economy
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = IRQ_belgrade_baghdad_arms_link
+		icon = GFX_goal_generic_military_deal
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = IRQ_iran_border_detente }
+		prerequisite = { focus = IRQ_sanctions_busting_routes }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = YUG modifier = large_increase }
+			add_tech_bonus = { name = irq_yug_b bonus = 0.5 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = IRQ_oil_reconstruction_program
+		icon = GFX_goal_generic_oil_refinery
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = irq_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = IRQ_basra_port_rebuilding
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_oil_reconstruction_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = IRQ } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = IRQ_military_industrial_commission
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_oil_reconstruction_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = IRQ } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = IRQ_tigris_euphrates_grid
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_oil_reconstruction_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = IRQ } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = IRQ } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = IRQ_baghdad_technical_institutes
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = IRQ_basra_port_rebuilding }
+		prerequisite = { focus = IRQ_military_industrial_commission }
+		prerequisite = { focus = IRQ_tigris_euphrates_grid }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = irq_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = IRQ_expand_republican_guard
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_ideas = IRQ_republican_guard_elite
+			add_tech_bonus = { name = irq_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = IRQ_asad_babil_armor_program
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_expand_republican_guard }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = irq_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = IRQ_kari_air_defense_network
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_expand_republican_guard }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			add_tech_bonus = { name = irq_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = IRQ_al_hussein_missile_corps
+		icon = GFX_goal_generic_army_artillery2
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = IRQ_expand_republican_guard }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = IRQ_al_hussein_missile_force
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = IRQ_desert_warfare_command
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = IRQ_asad_babil_armor_program }
+		prerequisite = { focus = IRQ_kari_air_defense_network }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_manpower = 40000
+		}
+	}
+
+	focus = {
+		id = IRQ_electronic_countermeasures
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = IRQ_kari_air_defense_network }
+		prerequisite = { focus = IRQ_al_hussein_missile_corps }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = irq_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = IRQ_mesopotamian_war_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = IRQ_desert_warfare_command }
+		prerequisite = { focus = IRQ_electronic_countermeasures }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 50
+			air_experience = 35
+			add_war_support = 0.08
+		}
+	}
+
+}

@@ -1,0 +1,22 @@
+state={
+	id=140
+	name="STATE_140"
+	manpower=283480
+	state_category=large_town
+	resources={
+		steel=16
+	}
+	history={
+		owner = HUN
+		add_core_of = HUN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 4834 3 }
+	}
+	provinces={
+		4721 4750 4825 4834 4846 4878 4891 4913 4916 4931 4937 4961 4967
+	}
+}

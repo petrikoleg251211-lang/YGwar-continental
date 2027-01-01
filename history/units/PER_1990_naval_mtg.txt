@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Islamic Republic of Iran Navy"
+		naval_base = 7697
+		task_force = {
+			name = "Islamic Republic of Iran Navy"
+			location = 7697
+			ship = { name = "IRIS Alvand" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = PER version_name = "1990 Frigate Class" } } }
+			ship = { name = "IRIS Alborz" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = PER version_name = "1990 Frigate Class" } } }
+			ship = { name = "IRIS Sabalan" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = PER version_name = "1990 Frigate Class" } } }
+			ship = { name = "IRIS Damavand" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = PER version_name = "1990 Frigate Class" } } }
+			ship = { name = "IRIS Babr" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = PER version_name = "1990 Frigate Class" } } }
+			ship = { name = "IRIS Taregh" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = PER version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

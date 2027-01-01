@@ -1,0 +1,20 @@
+units = {
+	fleet = {
+		name = "Jugoslavenska Ratna Mornarica (JRM)"
+		naval_base = 12884
+		task_force = {
+			name = "Адріатична ракетна флотилія"
+			location = 12884
+			ship = { name = "VPBR-33 Kotor" definition = yug_surface_unit equipment = { yug_kotor_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "VPBR-34 Pula" definition = yug_surface_unit equipment = { yug_kotor_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "RTOP-401 Rade Končar" definition = yug_surface_unit equipment = { yug_koncar_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "RTOP-402 Vlado Ćetković" definition = yug_surface_unit equipment = { yug_koncar_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "RTOP-404 Hasan Zahirović" definition = yug_surface_unit equipment = { yug_koncar_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "RTOP-405 Jordan Nikolov" definition = yug_surface_unit equipment = { yug_koncar_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "P-821 Heroj" definition = yug_sub_unit equipment = { yug_heroj_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "P-822 Junak" definition = yug_sub_unit equipment = { yug_heroj_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "P-831 Sava" definition = yug_sub_unit equipment = { yug_heroj_equipment = { amount = 1 owner = YUG } } }
+			ship = { name = "P-832 Drava" definition = yug_sub_unit equipment = { yug_heroj_equipment = { amount = 1 owner = YUG } } }
+		}
+	}
+}

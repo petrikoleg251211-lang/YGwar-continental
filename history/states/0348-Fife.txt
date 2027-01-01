@@ -1,0 +1,28 @@
+state={
+	id=348
+	name="STATE_348"
+	manpower=993430
+	state_category=large_city
+	resources={
+		oil=68
+	}
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			2342 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2311 15 }
+		victory_points = { 2342 5 }
+	}
+	provinces={
+		2311 2342 2360 2440 2444 2455 2456 2466 2489 2497 2541 2548 2598
+	}
+}

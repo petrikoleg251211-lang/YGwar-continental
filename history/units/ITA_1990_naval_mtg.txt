@@ -1,0 +1,33 @@
+units = {
+	fleet = {
+		name = "Marina Militare Italiana"
+		naval_base = 5252
+		task_force = {
+			name = "Marina Militare Italiana"
+			location = 5252
+			ship = { name = "ITS Giuseppe Garibaldi" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = ITA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "ITS Vittorio Veneto" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = ITA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "ITS Andrea Doria" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = ITA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "ITS Audace" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Ardito" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Maestrale" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Grecale" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Libeccio" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Scirocco" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Aliseo" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Euro" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Espero" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Zeffiro" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Lupo" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Sagittario" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ITA version_name = "1990 Frigate Class" } } }
+			ship = { name = "ITS Nazario Sauro" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Carlo Fecia di Cossato" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Leonardo da Vinci" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Guglielmo Marconi" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Salvatore Pelosi" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Giuliano Prini" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Enrico Toti" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ITS Attilio Bagnolini" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ITA version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

@@ -1,0 +1,210 @@
+# ITA_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Italian Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Italian Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Italian Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Italian Infantry Division"
+		location = 5248
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Italian Infantry Division"
+		location = 5251
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Italian Infantry Division"
+		location = 5250
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Italian Infantry Division"
+		location = 5249
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Italian Infantry Division"
+		location = 5682
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Italian Infantry Division"
+		location = 5681
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Italian Infantry Division"
+		location = 5259
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Italian Infantry Division"
+		location = 5258
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Italian Infantry Division"
+		location = 5257
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Italian Infantry Division"
+		location = 5256
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Italian Infantry Division"
+		location = 5255
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Italian Infantry Division"
+		location = 5254
+		division_template = "Italian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Italian Motorized Division"
+		location = 5253
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Italian Motorized Division"
+		location = 5252
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Italian Motorized Division"
+		location = 5688
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Italian Motorized Division"
+		location = 5685
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Italian Motorized Division"
+		location = 5684
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Italian Motorized Division"
+		location = 5683
+		division_template = "Italian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Italian Mountain Brigade"
+		location = 5663
+		division_template = "Italian Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Italian Mountain Brigade"
+		location = 5662
+		division_template = "Italian Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Italian Mountain Brigade"
+		location = 5320
+		division_template = "Italian Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Italian Mountain Brigade"
+		location = 5319
+		division_template = "Italian Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

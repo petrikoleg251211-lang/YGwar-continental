@@ -1,0 +1,25 @@
+state={
+	id=357
+	name="STATE_357"
+	manpower=649663
+	state_category=large_city
+	resources={
+		rubber=12
+		steel=48
+	}
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 2313 10 }
+		victory_points = { 2535 5 }
+	}
+	provinces={
+		2313 2380 2398 2420 2535 2549 2572 2589
+	}
+}

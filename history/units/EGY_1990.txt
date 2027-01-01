@@ -1,0 +1,224 @@
+# EGY_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Egyptian Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Egyptian Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Egyptian Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Egyptian Infantry Division"
+		location = 2225
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Egyptian Infantry Division"
+		location = 2127
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Egyptian Infantry Division"
+		location = 2126
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Egyptian Infantry Division"
+		location = 2128
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Egyptian Infantry Division"
+		location = 2304
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Egyptian Infantry Division"
+		location = 2142
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Egyptian Infantry Division"
+		location = 2139
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Egyptian Infantry Division"
+		location = 2134
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Egyptian Infantry Division"
+		location = 2133
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Egyptian Infantry Division"
+		location = 2132
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Egyptian Infantry Division"
+		location = 2131
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Egyptian Infantry Division"
+		location = 2130
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "13. Egyptian Infantry Division"
+		location = 2284
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "14. Egyptian Infantry Division"
+		location = 2273
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "15. Egyptian Infantry Division"
+		location = 2223
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "16. Egyptian Infantry Division"
+		location = 2222
+		division_template = "Egyptian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Egyptian Motorized Division"
+		location = 2151
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Egyptian Motorized Division"
+		location = 2150
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Egyptian Motorized Division"
+		location = 2149
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Egyptian Motorized Division"
+		location = 2148
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Egyptian Motorized Division"
+		location = 2147
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Egyptian Motorized Division"
+		location = 2146
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Egyptian Motorized Division"
+		location = 2145
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Egyptian Motorized Division"
+		location = 2144
+		division_template = "Egyptian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+}

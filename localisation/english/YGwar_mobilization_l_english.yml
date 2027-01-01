@@ -1,0 +1,11 @@
+﻿l_english:
+ YGwar_yug_mobilization_cat:0 "Mobilization, TO & Armed Depots"
+ YGwar_yug_mobilization_cat_desc:0 "Call up Territorial Defense brigades, Special Police MUP detachments, volunteer paramilitaries, and open federal reserve depots."
+ YGwar_mob_call_to_brigades:0 "Mobilize Territorial Defense Brigade (TO)"
+ YGwar_mob_call_to_brigades_desc:0 "Activate local Territorial Defense reservists armed with Zastava M70 rifles."
+ YGwar_mob_special_police:0 "Form Special Police Detachment (MUP)"
+ YGwar_mob_special_police_desc:0 "Deploy heavily armed Special Police units mounted on BOV armored carriers."
+ YGwar_mob_volunteer_paramilitaries:0 "Raise Volunteer Paramilitary Unit"
+ YGwar_mob_volunteer_paramilitaries_desc:0 "Allow nationalist volunteer detachments to deploy to the front line at a cost to domestic stability."
+ YGwar_mob_open_jna_depots:0 "Open Strategic JNA Reserve Depots"
+ YGwar_mob_open_jna_depots_desc:0 "Break open strategic Cold War reserve stockpiles of rifles, T-55 tanks, artillery, and AT weapons."

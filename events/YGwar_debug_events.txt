@@ -1,0 +1,202 @@
+# YGwar - diagnostics (temporary): reports compliance/resistance, then resets them to 100/0 on every owned state.
+add_namespace = YGwarD
+
+country_event = {
+	id = YGwarD.1
+	title = YGwarD.t
+	desc = YGwarD.d
+	picture = GFX_report_event_unrest_in_city
+	fire_only_once = yes
+	trigger = { tag = YUG }
+	mean_time_to_happen = { days = 1 }
+	immediate = {
+		if = { limit = { 6 = { is_core_of = ROOT } } set_country_flag = YGwarD_s6core }
+		if = { limit = { 6 = { is_owned_by = ROOT } } set_country_flag = YGwarD_s6own }
+		if = { limit = { 6 = { is_controlled_by = ROOT } } set_country_flag = YGwarD_s6ctl }
+		if = { limit = { 6 = { is_owned_and_controlled_by = ROOT } } set_country_flag = YGwarD_s6full }
+		if = { limit = { 6 = { compliance > 0 } } set_country_flag = YGwarD_s6comp0 }
+		if = { limit = { 6 = { compliance > 69 } } set_country_flag = YGwarD_s6comp70 }
+		if = { limit = { 6 = { resistance > 0 } } set_country_flag = YGwarD_s6res }
+		if = { limit = { 121 = { compliance > 0 } } set_country_flag = YGwarD_s121comp }
+		if = { limit = { any_owned_state = { NOT = { is_core_of = ROOT } } } set_country_flag = YGwarD_nonc }
+		every_owned_state = {
+			set_compliance = 100
+			set_resistance = 0
+		}
+	}
+	option = {
+		name = YGwarD.s6core_y
+		trigger = { has_country_flag = YGwarD_s6core }
+	}
+	option = {
+		name = YGwarD.s6core_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6core } }
+	}
+	option = {
+		name = YGwarD.s6own_y
+		trigger = { has_country_flag = YGwarD_s6own }
+	}
+	option = {
+		name = YGwarD.s6own_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6own } }
+	}
+	option = {
+		name = YGwarD.s6ctl_y
+		trigger = { has_country_flag = YGwarD_s6ctl }
+	}
+	option = {
+		name = YGwarD.s6ctl_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6ctl } }
+	}
+	option = {
+		name = YGwarD.s6full_y
+		trigger = { has_country_flag = YGwarD_s6full }
+	}
+	option = {
+		name = YGwarD.s6full_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6full } }
+	}
+	option = {
+		name = YGwarD.s6comp0_y
+		trigger = { has_country_flag = YGwarD_s6comp0 }
+	}
+	option = {
+		name = YGwarD.s6comp0_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6comp0 } }
+	}
+	option = {
+		name = YGwarD.s6comp70_y
+		trigger = { has_country_flag = YGwarD_s6comp70 }
+	}
+	option = {
+		name = YGwarD.s6comp70_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6comp70 } }
+	}
+	option = {
+		name = YGwarD.s6res_y
+		trigger = { has_country_flag = YGwarD_s6res }
+	}
+	option = {
+		name = YGwarD.s6res_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6res } }
+	}
+	option = {
+		name = YGwarD.s121comp_y
+		trigger = { has_country_flag = YGwarD_s121comp }
+	}
+	option = {
+		name = YGwarD.s121comp_n
+		trigger = { NOT = { has_country_flag = YGwarD_s121comp } }
+	}
+	option = {
+		name = YGwarD.nonc_y
+		trigger = { has_country_flag = YGwarD_nonc }
+	}
+	option = {
+		name = YGwarD.nonc_n
+		trigger = { NOT = { has_country_flag = YGwarD_nonc } }
+	}
+	option = {
+		name = YGwarD.close
+	}
+}
+
+country_event = {
+	id = YGwarD.2
+	title = YGwarD.t
+	desc = YGwarD.d
+	picture = GFX_report_event_unrest_in_city
+	fire_only_once = yes
+	trigger = { tag = ALB }
+	mean_time_to_happen = { days = 1 }
+	immediate = {
+		if = { limit = { 6 = { is_core_of = ROOT } } set_country_flag = YGwarD_s6core }
+		if = { limit = { 6 = { is_owned_by = ROOT } } set_country_flag = YGwarD_s6own }
+		if = { limit = { 6 = { is_controlled_by = ROOT } } set_country_flag = YGwarD_s6ctl }
+		if = { limit = { 6 = { is_owned_and_controlled_by = ROOT } } set_country_flag = YGwarD_s6full }
+		if = { limit = { 6 = { compliance > 0 } } set_country_flag = YGwarD_s6comp0 }
+		if = { limit = { 6 = { compliance > 69 } } set_country_flag = YGwarD_s6comp70 }
+		if = { limit = { 6 = { resistance > 0 } } set_country_flag = YGwarD_s6res }
+		if = { limit = { 121 = { compliance > 0 } } set_country_flag = YGwarD_s121comp }
+		if = { limit = { any_owned_state = { NOT = { is_core_of = ROOT } } } set_country_flag = YGwarD_nonc }
+		every_owned_state = {
+			set_compliance = 100
+			set_resistance = 0
+		}
+	}
+	option = {
+		name = YGwarD.s6core_y
+		trigger = { has_country_flag = YGwarD_s6core }
+	}
+	option = {
+		name = YGwarD.s6core_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6core } }
+	}
+	option = {
+		name = YGwarD.s6own_y
+		trigger = { has_country_flag = YGwarD_s6own }
+	}
+	option = {
+		name = YGwarD.s6own_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6own } }
+	}
+	option = {
+		name = YGwarD.s6ctl_y
+		trigger = { has_country_flag = YGwarD_s6ctl }
+	}
+	option = {
+		name = YGwarD.s6ctl_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6ctl } }
+	}
+	option = {
+		name = YGwarD.s6full_y
+		trigger = { has_country_flag = YGwarD_s6full }
+	}
+	option = {
+		name = YGwarD.s6full_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6full } }
+	}
+	option = {
+		name = YGwarD.s6comp0_y
+		trigger = { has_country_flag = YGwarD_s6comp0 }
+	}
+	option = {
+		name = YGwarD.s6comp0_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6comp0 } }
+	}
+	option = {
+		name = YGwarD.s6comp70_y
+		trigger = { has_country_flag = YGwarD_s6comp70 }
+	}
+	option = {
+		name = YGwarD.s6comp70_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6comp70 } }
+	}
+	option = {
+		name = YGwarD.s6res_y
+		trigger = { has_country_flag = YGwarD_s6res }
+	}
+	option = {
+		name = YGwarD.s6res_n
+		trigger = { NOT = { has_country_flag = YGwarD_s6res } }
+	}
+	option = {
+		name = YGwarD.s121comp_y
+		trigger = { has_country_flag = YGwarD_s121comp }
+	}
+	option = {
+		name = YGwarD.s121comp_n
+		trigger = { NOT = { has_country_flag = YGwarD_s121comp } }
+	}
+	option = {
+		name = YGwarD.nonc_y
+		trigger = { has_country_flag = YGwarD_nonc }
+	}
+	option = {
+		name = YGwarD.nonc_n
+		trigger = { NOT = { has_country_flag = YGwarD_nonc } }
+	}
+	option = {
+		name = YGwarD.close
+	}
+}

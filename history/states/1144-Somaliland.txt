@@ -1,0 +1,21 @@
+state={
+	id=1144
+	name="STATE_1144"
+	manpower=129945
+	state_category=town
+	history={
+		owner = SOM
+		add_core_of = SOM
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			12300 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 12300 1 }
+	}
+	provinces={
+		12300 12303 12305 12307
+	}
+}

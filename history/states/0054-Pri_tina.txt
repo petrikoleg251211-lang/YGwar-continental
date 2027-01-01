@@ -1,0 +1,21 @@
+state={
+	id=54
+	name="STATE_54"
+	manpower=326641
+	state_category=large_city
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = KOS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 5931 10 }
+	}
+	provinces={
+		5931 5936 5937 5938 5941 5943 5950 5954 5955 5958 5968 5970 5972 5974 5981 5982 5985 5988 5989 5992 5993 6001 6003 6007
+	}
+}

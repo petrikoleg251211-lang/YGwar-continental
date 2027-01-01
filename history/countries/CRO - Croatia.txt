@@ -1,0 +1,66 @@
+capital = 95
+# Croatia (CRO) - заготовка. Стан на момент створення: 0 states, тег не існує в грі (dormant),
+# доки не буде реалізований механізм відколу від YUG (release_nation через фокуси).
+# TODO: capital = <state_id> - призначити після того, як буде готова прив'язка
+# реальних міст/муніципалітетів до state ID на цій карті.
+set_research_slots = 2
+set_stability = 0.50
+set_war_support = 0.25
+set_politics = {
+    ruling_party = democratic
+    last_election = "1990.1.1"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 50
+    neutrality = 25
+    fascism = 15
+    communism = 10
+}
+add_ideas = {
+    partial_mobilization
+    export_focus
+    extensive_conscription
+}
+
+recruit_character = CRO_YGwar_leader
+
+# --- YGWAR_CONTINENTAL_ROSTER_START ---
+
+recruit_character = CRO_janko_bobetko
+recruit_character = CRO_anton_tus
+recruit_character = CRO_martin_spegelj
+recruit_character = CRO_ante_gotovina
+recruit_character = CRO_petar_stipetic
+recruit_character = CRO_mladen_markac
+recruit_character = CRO_blago_zadro
+recruit_character = CRO_rahim_ademi
+recruit_character = CRO_mirko_norac
+recruit_character = CRO_sveto_letica
+
+# --- YGWAR_1990_TECH_START ---
+set_technology = {
+	ygwar_inf_1990 = 1
+	ygwar_at_1990 = 1
+	ygwar_mbt_1990 = 1
+	ygwar_ifv_1990 = 1
+	ygwar_arty_1990 = 1
+	ygwar_air_1990 = 1
+	ygwar_air_mig29_1990 = 1
+	ygwar_nav_koncar_1990 = 1
+	ygwar_nav_kotor_1990 = 1
+	ygwar_nav_heroj_1990 = 1
+	ygwar_comp_1990 = 1
+	ygwar_ind_1990 = 1
+}
+# --- YGWAR_1990_TECH_END ---
+
+# --- YGWAR_ALL97_STAFF_START ---
+recruit_character = CRO_staff_army_chief
+recruit_character = CRO_staff_air_chief
+recruit_character = CRO_staff_navy_chief
+recruit_character = CRO_staff_econ_min
+recruit_character = CRO_staff_diplo_min
+recruit_character = CRO_staff_theorist
+# --- YGWAR_ALL97_STAFF_END ---

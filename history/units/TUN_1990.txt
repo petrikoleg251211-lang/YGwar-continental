@@ -1,0 +1,84 @@
+# TUN_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Tunisian Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Tunisian Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Tunisian Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Tunisian Infantry Division"
+		location = 13355
+		division_template = "Tunisian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Tunisian Infantry Division"
+		location = 13356
+		division_template = "Tunisian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Tunisian Infantry Division"
+		location = 13426
+		division_template = "Tunisian Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Tunisian Motorized Division"
+		location = 13373
+		division_template = "Tunisian Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+}

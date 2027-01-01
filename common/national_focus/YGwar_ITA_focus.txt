@@ -1,0 +1,328 @@
+# YGwar - ITA 1990-1999 National Focus Tree
+focus_tree = {
+	id = ITA_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = ITA }
+	}
+	default = no
+
+	focus = {
+		id = ITA_crossroads_first_republic
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 140
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ITA_second_republic_reforms
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_crossroads_first_republic }
+		mutually_exclusive = { focus = ITA_mare_nostrum_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ITA_second_republic_renewal
+			add_opinion_modifier = { target = GER modifier = large_increase }
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = ITA_mare_nostrum_revival
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_crossroads_first_republic }
+		mutually_exclusive = { focus = ITA_second_republic_reforms }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ITA_mare_nostrum_assertive
+			add_war_support = 0.12
+			navy_experience = 30
+		}
+	}
+
+	focus = {
+		id = ITA_central_european_initiative
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = ITA_second_republic_reforms }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = AUS modifier = large_increase }
+			add_opinion_modifier = { target = HUN modifier = large_increase }
+			add_opinion_modifier = { target = SVN modifier = large_increase }
+			add_political_power = 80
+		}
+	}
+
+	focus = {
+		id = ITA_adriatic_coast_guard_wall
+		icon = GFX_goal_generic_fortify_city
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = ITA_second_republic_reforms focus = ITA_mare_nostrum_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ITA_adriatic_frontline_shield
+			air_experience = 25
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = ITA_operazione_alba_albania
+		icon = GFX_goal_generic_amphibious_assault
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = ITA_mare_nostrum_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 30
+			add_war_support = 0.08
+			if = { limit = { country_exists = ALB } give_guarantee = ALB }
+		}
+	}
+
+	focus = {
+		id = ITA_mediterranean_anchor_2000
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = ITA_adriatic_coast_guard_wall }
+		prerequisite = { focus = ITA_central_european_initiative focus = ITA_operazione_alba_albania }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = ITA_aviano_deny_flight_hub
+		icon = GFX_goal_generic_air_doctrine
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			random_owned_controlled_state = { limit = { is_core_of = ITA } add_building_construction = { type = air_base level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ITA_brioni_mediation_accord
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = ITA_aviano_deny_flight_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 90
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ITA_operation_sharp_guard
+		icon = GFX_goal_generic_navy_cruiser
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = ITA_aviano_deny_flight_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = ITA_libya_energy_diplomacy
+		icon = GFX_goal_generic_oil_refinery
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = ITA_brioni_mediation_accord }
+		prerequisite = { focus = ITA_operation_sharp_guard }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = LBA modifier = medium_increase }
+			add_opinion_modifier = { target = ALG modifier = medium_increase }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = ITA_northern_industrial_triangle
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ita_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = ITA_finmeccanica_oto_melara
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_northern_industrial_triangle }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ITA } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ITA_high_speed_autostrada
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_northern_industrial_triangle }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ITA } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ITA } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ITA_fincantieri_shipyards
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_northern_industrial_triangle }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ITA is_coastal = yes } add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ITA_alenia_avionics_research
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = ITA_finmeccanica_oto_melara }
+		prerequisite = { focus = ITA_high_speed_autostrada }
+		prerequisite = { focus = ITA_fincantieri_shipyards }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ita_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ITA_new_defense_model_90s
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = ita_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = ITA_c1_ariete_centauro
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_new_defense_model_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ita_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = ITA_aeronautica_tornado_amx
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_new_defense_model_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = ita_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = ITA_marina_garibaldi_durand
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = ITA_new_defense_model_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 40
+			add_tech_bonus = { name = ita_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = ITA_folgore_san_marco_elite
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = ITA_c1_ariete_centauro }
+		prerequisite = { focus = ITA_aeronautica_tornado_amx }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ITA_modern_forze_armate_90s
+			add_manpower = 25000
+		}
+	}
+
+	focus = {
+		id = ITA_joint_adriatic_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		x = 20
+		y = 2
+		cost = 8
+		prerequisite = { focus = ITA_aeronautica_tornado_amx }
+		prerequisite = { focus = ITA_marina_garibaldi_durand }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			air_experience = 35
+			navy_experience = 35
+		}
+	}
+
+}

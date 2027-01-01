@@ -1,0 +1,22 @@
+state={
+	id=50
+	name="STATE_50"
+	manpower=156544
+	state_category=city
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = RSB
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 9145 10 }
+	}
+	provinces={
+		9145 9162 9167 9168 9170 9177 9183 9206 9213 9225 9236 9239 9250 9253
+	}
+}

@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Libyan Navy"
+		naval_base = 6083
+		task_force = {
+			name = "Libyan Navy"
+			location = 6083
+			ship = { name = "Al Hani" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Al Qirdabiya" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Dat Assawari" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Al Badr" definition = submarine equipment = { submarine_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Al Fateh" definition = submarine equipment = { submarine_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Al Ahad" definition = submarine equipment = { submarine_1 = { amount = 1 owner = LBA } } }
+			ship = { name = "Al Mitraka" definition = submarine equipment = { submarine_1 = { amount = 1 owner = LBA } } }
+		}
+	}
+}

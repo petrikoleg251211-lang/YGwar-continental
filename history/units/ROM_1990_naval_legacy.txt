@@ -1,0 +1,15 @@
+units = {
+	fleet = {
+		name = "Romanian Naval Forces"
+		naval_base = 8906
+		task_force = {
+			name = "Romanian Naval Forces"
+			location = 8906
+			ship = { name = "Mărășești" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ROM } } }
+			ship = { name = "Amiral Petre Bărbuneanu" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ROM } } }
+			ship = { name = "Contraamiral Eustațiu Sebastian" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ROM } } }
+			ship = { name = "Tetal-II" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ROM } } }
+			ship = { name = "Delfinul" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ROM } } }
+		}
+	}
+}

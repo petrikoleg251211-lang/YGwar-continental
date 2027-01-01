@@ -1,0 +1,15 @@
+units = {
+	fleet = {
+		name = "Algerian National Navy"
+		naval_base = 136
+		task_force = {
+			name = "Algerian National Navy"
+			location = 136
+			ship = { name = "Mourad Rais" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ALG } } }
+			ship = { name = "Rais Kellich" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ALG } } }
+			ship = { name = "Rais Korfo" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ALG } } }
+			ship = { name = "Rais Hadj Mubarek" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ALG } } }
+			ship = { name = "El Hadj Slimane" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ALG } } }
+		}
+	}
+}

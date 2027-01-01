@@ -1,0 +1,294 @@
+# IRQ_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Iraqi Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Iraqi Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Iraqi Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Iraqi Infantry Division"
+		location = 5051
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Iraqi Infantry Division"
+		location = 5050
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Iraqi Infantry Division"
+		location = 5057
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Iraqi Infantry Division"
+		location = 5056
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Iraqi Infantry Division"
+		location = 5055
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Iraqi Infantry Division"
+		location = 5053
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Iraqi Infantry Division"
+		location = 5052
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Iraqi Infantry Division"
+		location = 5067
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Iraqi Infantry Division"
+		location = 5064
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Iraqi Infantry Division"
+		location = 5063
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Iraqi Infantry Division"
+		location = 5062
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Iraqi Infantry Division"
+		location = 5061
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "13. Iraqi Infantry Division"
+		location = 5059
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "14. Iraqi Infantry Division"
+		location = 5058
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "15. Iraqi Infantry Division"
+		location = 5054
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "16. Iraqi Infantry Division"
+		location = 5076
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "17. Iraqi Infantry Division"
+		location = 5072
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "18. Iraqi Infantry Division"
+		location = 5070
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "19. Iraqi Infantry Division"
+		location = 5069
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "20. Iraqi Infantry Division"
+		location = 5068
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "21. Iraqi Infantry Division"
+		location = 5066
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "22. Iraqi Infantry Division"
+		location = 5065
+		division_template = "Iraqi Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Iraqi Motorized Division"
+		location = 5060
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Iraqi Motorized Division"
+		location = 5085
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Iraqi Motorized Division"
+		location = 5098
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Iraqi Motorized Division"
+		location = 5109
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Iraqi Motorized Division"
+		location = 5126
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Iraqi Motorized Division"
+		location = 5130
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Iraqi Motorized Division"
+		location = 5138
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Iraqi Motorized Division"
+		location = 5142
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Iraqi Motorized Division"
+		location = 5150
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Iraqi Motorized Division"
+		location = 5151
+		division_template = "Iraqi Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Iraqi Mountain Brigade"
+		location = 5153
+		division_template = "Iraqi Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Iraqi Mountain Brigade"
+		location = 5164
+		division_template = "Iraqi Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

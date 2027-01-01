@@ -1,0 +1,21 @@
+state={
+	id=333
+	name="STATE_333"
+	manpower=3214018
+	state_category=megalopolis
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 5
+		}
+		victory_points = { 2225 25 }
+		victory_points = { 2138 5 }
+	}
+	provinces={
+		2138 2162 2177 2185 2225 2242 2247 2299
+	}
+}

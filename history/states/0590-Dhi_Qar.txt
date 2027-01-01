@@ -1,0 +1,21 @@
+state={
+	id=590
+	name="STATE_590"
+	manpower=879892
+	state_category=large_city
+	history={
+		owner = IRQ
+		add_core_of = IRQ
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 5058 10 }
+		victory_points = { 5070 5 }
+	}
+	provinces={
+		5058 5070 5082 5122 5134 5147 5152 5154 5169 5192 5225
+	}
+}

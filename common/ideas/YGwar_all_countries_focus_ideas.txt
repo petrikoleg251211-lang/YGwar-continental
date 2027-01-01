@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		YGW_gen_democratic_spirit = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.12 research_speed_factor = 0.05 democratic_drift = 0.04 } }
+		YGW_gen_stability_spirit = { picture = generic_pp_unity_bonus modifier = { stability_factor = 0.08 political_power_gain = 0.10 } }
+		YGW_gen_assertive_spirit = { picture = generic_morale_bonus modifier = { war_support_factor = 0.10 justify_war_goal_time = -0.25 army_attack_factor = 0.05 } }
+		YGW_gen_industrial_boom = { picture = generic_production_bonus modifier = { production_speed_buildings_factor = 0.10 local_resources_factor = 0.10 } }
+		YGW_gen_modern_military = { picture = generic_army_war_college modifier = { army_org_factor = 0.08 planning_speed = 0.10 } }
+		SPR_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		SPR_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		SWE_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		SWE_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		CZE_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		CZE_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		PER_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		PER_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		SAU_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		SAU_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		SYR_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		SYR_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		LBA_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		LBA_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+		BLR_spirit_a = { picture = generic_democratic_drift_bonus modifier = { political_power_gain = 0.15 research_speed_factor = 0.06 trade_opinion_factor = 0.18 } }
+		BLR_spirit_b = { picture = generic_morale_bonus modifier = { war_support_factor = 0.12 industrial_capacity_factory = 0.10 conscription = 0.015 } }
+	}
+}

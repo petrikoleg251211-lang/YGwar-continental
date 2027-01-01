@@ -1,0 +1,19 @@
+state={
+	id=298
+	name="STATE_298"
+	manpower=231121
+	state_category=large_town
+	history={
+		owner = CZE
+		add_core_of = CZE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 1759 1 }
+	}
+	provinces={
+		1759 1769 1784 1801 1813 1838 1841 1865
+	}
+}

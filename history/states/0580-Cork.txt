@@ -1,0 +1,23 @@
+state={
+	id=580
+	name="STATE_580"
+	manpower=203836
+	state_category=city
+	history={
+		owner = IRE
+		add_core_of = IRE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			4987 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 4987 10 }
+	}
+	provinces={
+		4987 5011 5014 5027 5031 5033 5037
+	}
+}

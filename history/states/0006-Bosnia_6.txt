@@ -1,0 +1,21 @@
+state={
+	id=6
+	name="STATE_6"
+	manpower=120105
+	state_category=large_town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = RSB
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 9290 3 }
+	}
+	provinces={
+		4661 4662 9157 9158 9166 9186 9188 9200 9223 9224 9283 9284 9290
+	}
+}

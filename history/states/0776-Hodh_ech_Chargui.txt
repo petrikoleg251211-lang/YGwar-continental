@@ -1,0 +1,19 @@
+state={
+	id=776
+	name="STATE_776"
+	manpower=272663
+	state_category=large_town
+	history={
+		owner = MRT
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 7056 5 }
+	}
+	provinces={
+		7056 7057 7059 7069 7076 7079 7082 7083 7091 7099
+	}
+}

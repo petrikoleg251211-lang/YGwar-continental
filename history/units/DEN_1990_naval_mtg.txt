@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Søværnet"
+		naval_base = 2093
+		task_force = {
+			name = "Søværnet"
+			location = 2093
+			ship = { name = "HDMS Niels Juel" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DEN version_name = "1990 Frigate Class" } } }
+			ship = { name = "HDMS Olfert Fischer" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DEN version_name = "1990 Frigate Class" } } }
+			ship = { name = "HDMS Peter Tordenskiold" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DEN version_name = "1990 Frigate Class" } } }
+			ship = { name = "HDMS Thetis" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DEN version_name = "1990 Frigate Class" } } }
+			ship = { name = "HDMS Tumleren" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = DEN version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HDMS Sælen" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = DEN version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HDMS Springeren" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = DEN version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

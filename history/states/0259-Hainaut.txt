@@ -1,0 +1,20 @@
+state={
+	id=259
+	name="STATE_259"
+	manpower=704134
+	state_category=city
+	history={
+		owner = BEL
+		add_core_of = BEL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 736 10 }
+	}
+	provinces={
+		736 741 745 747 754 775 788 792 795 803 805
+	}
+}

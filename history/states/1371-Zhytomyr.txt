@@ -1,0 +1,21 @@
+state={
+	id=1371
+	name="STATE_1371"
+	manpower=652577
+	state_category=large_city
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = UKR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 14123 10 }
+	}
+	provinces={
+		14123 14156 14173 14179 14246 14249 14318 14319 14381 14413 14449 14473 14518 14521 14568 14580 14584 14622 14644 14658 14676 14719 14720
+	}
+}

@@ -1,0 +1,32 @@
+units = {
+	fleet = {
+		name = "Türk Deniz Kuvvetleri"
+		naval_base = 14054
+		task_force = {
+			name = "Türk Deniz Kuvvetleri"
+			location = 14054
+			ship = { name = "TCG Yavuz" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Turgutreis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Fatih" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Yıldırım" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Berk" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Peyk" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Yücetepe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Savaştepe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Kılıç Ali Paşa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Piyalepaşa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Alçıtepe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Anıttepe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Atılay" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Saldıray" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Batıray" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Yıldıray" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Doğanay" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Dolunay" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Preveze" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Sakarya" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Burakreis" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+			ship = { name = "TCG Muratreis" definition = submarine equipment = { submarine_1 = { amount = 1 owner = TUR } } }
+		}
+	}
+}

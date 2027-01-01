@@ -1,0 +1,474 @@
+add_namespace = YGwarWar
+
+############################################################
+# 1. SLOVENIA: JUNE 25, 1991 — TEN-DAY WAR & BRIONI ACCORD
+############################################################
+country_event = {
+	id = YGwarWar.1
+	title = YGwarWar.1.t
+	desc = YGwarWar.1.d
+	picture = GFX_news_event_ygwar_balkans
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1991.6.24
+		NOT = { country_exists = SVN }
+		NOT = { has_country_flag = YGwar_federation_stabilized }
+	}
+	mean_time_to_happen = { days = 2 }
+
+	# Historical: Ten-Day War (JNA intervenes to hold border posts)
+	option = {
+		name = YGwarWar.1.a
+		ai_chance = { factor = 90 }
+		set_country_flag = YGwar_dissolution_started
+		YGwar_secede_SVN_all = yes
+		SVN = { YGwar_spawn_republic_forces = yes }
+		declare_war_on = { target = SVN type = annex_everything }
+		set_global_flag = ygwar_slovenian_war_active
+		news_event = { id = YGwarWar.2 days = 1 }
+	}
+
+	# Alt-history: Recognize Slovenia peacefully
+	option = {
+		name = YGwarWar.1.b
+		ai_chance = { factor = 10 }
+		set_country_flag = YGwar_dissolution_started
+		YGwar_secede_SVN_all = yes
+		SVN = { YGwar_spawn_republic_forces = yes }
+		add_stability = 0.04
+		news_event = { id = YGwarWar.2 days = 1 }
+	}
+}
+
+news_event = {
+	id = YGwarWar.2
+	title = YGwarWar.2.t
+	desc = YGwarWar.2.d
+	picture = GFX_news_event_ygwar_balkans
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.2.a }
+}
+
+# July 7, 1991 — The Brioni Agreement
+country_event = {
+	id = YGwarWar.3
+	title = YGwarWar.3.t
+	desc = YGwarWar.3.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1991.7.6
+		has_war_with = SVN
+	}
+	mean_time_to_happen = { days = 3 }
+
+	# Historical: Sign Brioni Agreement & withdraw JNA from Slovenia
+	option = {
+		name = YGwarWar.3.a
+		ai_chance = { factor = 90 }
+		white_peace = SVN
+		set_global_flag = ygwar_brioni_signed
+		add_political_power = 40
+		news_event = { id = YGwarWar.4 days = 1 }
+	}
+
+	# Alt-history: Reject Brioni & push full JNA offensive into Ljubljana
+	option = {
+		name = YGwarWar.3.b
+		ai_chance = { factor = 10 }
+		add_war_support = 0.06
+		add_stability = -0.05
+		add_named_threat = { threat = 5 name = YGwarWar_brioni_rejected }
+	}
+}
+
+news_event = {
+	id = YGwarWar.4
+	title = YGwarWar.4.t
+	desc = YGwarWar.4.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.4.a }
+}
+
+############################################################
+# 2. CROATIA: 1991-1995 — RSK, VANCE PLAN, OPERATION STORM
+############################################################
+country_event = {
+	id = YGwarWar.5
+	title = YGwarWar.5.t
+	desc = YGwarWar.5.d
+	picture = GFX_news_event_ygwar_adriatic
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1991.6.28
+		NOT = { country_exists = CRO }
+		NOT = { has_country_flag = YGwar_federation_stabilized }
+	}
+	mean_time_to_happen = { days = 3 }
+
+	# Historical: Croatia secedes, RSK breaks away in Krajina, war erupts
+	option = {
+		name = YGwarWar.5.a
+		ai_chance = { factor = 92 }
+		set_country_flag = YGwar_dissolution_started
+		YGwar_secede_CRO_core = yes
+		YGwar_secede_RSK_all = yes
+		CRO = { YGwar_spawn_republic_forces = yes }
+		RSK = { YGwar_spawn_republic_forces = yes }
+		declare_war_on = { target = CRO type = annex_everything }
+		RSK = { declare_war_on = { target = CRO type = annex_everything } }
+		set_global_flag = ygwar_croatian_war_active
+		news_event = { id = YGwarWar.6 days = 1 }
+	}
+
+	# Alt-history: Negotiated peaceful Croatian independence
+	option = {
+		name = YGwarWar.5.b
+		ai_chance = { factor = 8 }
+		set_country_flag = YGwar_dissolution_started
+		YGwar_secede_CRO_all = yes
+		CRO = { YGwar_spawn_republic_forces = yes }
+		add_stability = 0.04
+		news_event = { id = YGwarWar.6 days = 1 }
+	}
+}
+
+news_event = {
+	id = YGwarWar.6
+	title = YGwarWar.6.t
+	desc = YGwarWar.6.d
+	picture = GFX_news_event_ygwar_adriatic
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.6.a }
+}
+
+# January 2, 1992 — The Vance Plan (Sarajevo Ceasefire & UNPROFOR)
+country_event = {
+	id = YGwarWar.7
+	title = YGwarWar.7.t
+	desc = YGwarWar.7.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = CRO
+		date > 1992.1.2
+		OR = { has_war_with = YUG has_war_with = RSK }
+	}
+	mean_time_to_happen = { days = 4 }
+
+	# Historical: Accept Vance Plan ceasefire, JNA withdraws, RSK frozen under UNPA
+	option = {
+		name = YGwarWar.7.a
+		ai_chance = { factor = 90 }
+		if = { limit = { has_war_with = YUG } white_peace = YUG }
+		if = { limit = { has_war_with = RSK } white_peace = RSK }
+		set_global_flag = ygwar_vance_plan_signed
+		add_stability = 0.06
+		add_political_power = 60
+	}
+
+	# Alt-history: Refuse ceasefire and keep fighting
+	option = {
+		name = YGwarWar.7.b
+		ai_chance = { factor = 10 }
+		add_war_support = 0.08
+		add_stability = -0.04
+	}
+}
+
+# August 4, 1995 — Operation Storm (Oluja)
+country_event = {
+	id = YGwarWar.8
+	title = YGwarWar.8.t
+	desc = YGwarWar.8.d
+	picture = GFX_news_event_ygwar_balkans
+	fire_only_once = yes
+	trigger = {
+		tag = CRO
+		date > 1995.8.3
+		country_exists = RSK
+		NOT = { has_war_with = RSK }
+	}
+	mean_time_to_happen = { days = 2 }
+
+	# Historical: Launch Operation Storm against RSK
+	option = {
+		name = YGwarWar.8.a
+		ai_chance = { factor = 95 }
+		add_equipment_to_stockpile = { type = yug_m70_equipment amount = 6000 producer = CRO }
+		add_equipment_to_stockpile = { type = yug_m84_equipment amount = 60 producer = CRO }
+		declare_war_on = { target = RSK type = annex_everything }
+		set_global_flag = ygwar_operation_storm_launched
+		news_event = { id = YGwarWar.9 days = 1 }
+	}
+
+	# Alt-history: Pursue Z-4 Plan Autonomy Agreement
+	option = {
+		name = YGwarWar.8.b
+		ai_chance = { factor = 5 }
+		add_political_power = 80
+		add_stability = 0.05
+		puppet = RSK
+	}
+}
+
+news_event = {
+	id = YGwarWar.9
+	title = YGwarWar.9.t
+	desc = YGwarWar.9.d
+	picture = GFX_news_event_ygwar_balkans
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.9.a }
+}
+
+############################################################
+# 3. MACEDONIA: SEPTEMBER 8, 1991 — PEACEFUL INDEPENDENCE
+############################################################
+country_event = {
+	id = YGwarWar.10
+	title = YGwarWar.10.t
+	desc = YGwarWar.10.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1991.9.7
+		NOT = { country_exists = MAC }
+		NOT = { has_country_flag = YGwar_federation_stabilized }
+	}
+	mean_time_to_happen = { days = 3 }
+
+	# Historical: Peaceful withdrawal of JNA & Macedonian independence
+	option = {
+		name = YGwarWar.10.a
+		ai_chance = { factor = 92 }
+		YGwar_secede_MAC_all = yes
+		MAC = { YGwar_spawn_republic_forces = yes }
+		add_political_power = 30
+		set_global_flag = ygwar_macedonia_peaceful
+	}
+
+	# Alt-history: Refuse withdrawal and open a southern front
+	option = {
+		name = YGwarWar.10.b
+		ai_chance = { factor = 8 }
+		YGwar_secede_MAC_all = yes
+		MAC = { YGwar_spawn_republic_forces = yes }
+		declare_war_on = { target = MAC type = annex_everything }
+		add_stability = -0.05
+	}
+}
+
+############################################################
+# 4. BOSNIA: 1992-1995 — RSB, HRZ, WASHINGTON & DAYTON
+############################################################
+country_event = {
+	id = YGwarWar.11
+	title = YGwarWar.11.t
+	desc = YGwarWar.11.d
+	picture = GFX_news_event_ygwar_balkans
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1992.3.2
+		NOT = { country_exists = BOS }
+		NOT = { has_country_flag = YGwar_federation_stabilized }
+	}
+	mean_time_to_happen = { days = 3 }
+
+	# Historical: Bosnia declares independence; RSB & HRZ emerge; Bosnian War begins
+	option = {
+		name = YGwarWar.11.a
+		ai_chance = { factor = 92 }
+		YGwar_secede_BOS_core = yes
+		YGwar_secede_RSB_all = yes
+		YGwar_secede_HRZ_all = yes
+		BOS = { YGwar_spawn_republic_forces = yes }
+		RSB = { YGwar_spawn_republic_forces = yes }
+		HRZ = { YGwar_spawn_republic_forces = yes }
+		RSB = { declare_war_on = { target = BOS type = annex_everything } }
+		set_global_flag = ygwar_bosnian_war_active
+		news_event = { id = YGwarWar.12 days = 1 }
+	}
+
+	# Alt-history: Lisbon Cutileiro Cantonization Peace Plan
+	option = {
+		name = YGwarWar.11.b
+		ai_chance = { factor = 8 }
+		YGwar_secede_BOS_all = yes
+		BOS = { YGwar_spawn_republic_forces = yes }
+		add_stability = 0.05
+		news_event = { id = YGwarWar.12 days = 1 }
+	}
+}
+
+news_event = {
+	id = YGwarWar.12
+	title = YGwarWar.12.t
+	desc = YGwarWar.12.d
+	picture = GFX_news_event_ygwar_balkans
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.12.a }
+}
+
+# March 18, 1994 — Washington Agreement (Federation of BiH: BOS + HRZ peace/union)
+country_event = {
+	id = YGwarWar.13
+	title = YGwarWar.13.t
+	desc = YGwarWar.13.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = BOS
+		date > 1994.3.18
+		country_exists = HRZ
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarWar.13.a
+		ai_chance = { factor = 90 }
+		if = { limit = { has_war_with = HRZ } white_peace = HRZ }
+		annex_country = { target = HRZ transfer_troops = yes }
+		add_stability = 0.06
+		set_global_flag = ygwar_washington_accord
+	}
+	option = {
+		name = YGwarWar.13.b
+		ai_chance = { factor = 10 }
+		add_war_support = 0.05
+	}
+}
+
+# November 21, 1995 — The Dayton Peace Agreement
+country_event = {
+	id = YGwarWar.14
+	title = YGwarWar.14.t
+	desc = YGwarWar.14.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = BOS
+		date > 1995.11.20
+		OR = { has_war_with = RSB has_war_with = YUG has_war_with = SER }
+	}
+	mean_time_to_happen = { days = 4 }
+
+	# Historical: Sign Dayton Accords ending the Bosnian War
+	option = {
+		name = YGwarWar.14.a
+		ai_chance = { factor = 90 }
+		if = { limit = { has_war_with = RSB } white_peace = RSB }
+		if = { limit = { has_war_with = YUG } white_peace = YUG }
+		if = { limit = { has_war_with = SER } white_peace = SER }
+		set_global_flag = ygwar_dayton_signed
+		add_stability = 0.12
+		news_event = { id = YGwarWar.15 days = 1 }
+	}
+
+	# Alt-history: Reject Dayton and continue fighting for total victory
+	option = {
+		name = YGwarWar.14.b
+		ai_chance = { factor = 10 }
+		add_war_support = 0.08
+		add_stability = -0.06
+	}
+}
+
+news_event = {
+	id = YGwarWar.15
+	title = YGwarWar.15.t
+	desc = YGwarWar.15.d
+	picture = GFX_news_event_ygwar_berlin
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.15.a }
+}
+
+############################################################
+# 5. KOSOVO: 1998-1999 — KLA UPRISING & KUMANOVO ACCORD
+############################################################
+country_event = {
+	id = YGwarWar.16
+	title = YGwarWar.16.t
+	desc = YGwarWar.16.d
+	picture = GFX_news_event_ygwar_kosovo
+	fire_only_once = yes
+	trigger = {
+		OR = { tag = YUG tag = SER }
+		date > 1998.3.5
+		NOT = { country_exists = KOS }
+		NOT = { has_country_flag = YGwar_federation_stabilized }
+	}
+	mean_time_to_happen = { days = 5 }
+
+	# Historical: KLA uprising escalates into Kosovo War
+	option = {
+		name = YGwarWar.16.a
+		ai_chance = { factor = 90 }
+		YGwar_secede_KOS_all = yes
+		KOS = { YGwar_spawn_republic_forces = yes }
+		declare_war_on = { target = KOS type = annex_everything }
+		set_global_flag = ygwar_kosovo_war_active
+		news_event = { id = YGwarWar.17 days = 1 }
+	}
+
+	# Alt-history: Restore broad Kosovo autonomy peacefully
+	option = {
+		name = YGwarWar.16.b
+		ai_chance = { factor = 10 }
+		YGwar_secede_KOS_all = yes
+		puppet = KOS
+		add_stability = 0.04
+		add_political_power = -80
+	}
+}
+
+news_event = {
+	id = YGwarWar.17
+	title = YGwarWar.17.t
+	desc = YGwarWar.17.d
+	picture = GFX_news_event_ygwar_kosovo
+	major = yes
+	is_triggered_only = yes
+	option = { name = YGwarWar.17.a }
+}
+
+# June 9, 1999 — Kumanovo Military Technical Agreement (UNMIK / KFOR)
+country_event = {
+	id = YGwarWar.18
+	title = YGwarWar.18.t
+	desc = YGwarWar.18.d
+	picture = GFX_news_event_ygwar_kosovo
+	fire_only_once = yes
+	trigger = {
+		OR = { tag = YUG tag = SER }
+		date > 1999.6.9
+		has_war_with = KOS
+	}
+	mean_time_to_happen = { days = 4 }
+
+	option = {
+		name = YGwarWar.18.a
+		ai_chance = { factor = 88 }
+		white_peace = KOS
+		if = { limit = { has_war_with = ENG } white_peace = ENG }
+		set_global_flag = ygwar_kumanovo_signed
+		add_stability = 0.06
+	}
+	option = {
+		name = YGwarWar.18.b
+		ai_chance = { factor = 12 }
+		add_war_support = 0.10
+		add_stability = -0.08
+	}
+}

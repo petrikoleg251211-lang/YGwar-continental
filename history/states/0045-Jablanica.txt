@@ -1,0 +1,21 @@
+state={
+	id=45
+	name="STATE_45"
+	manpower=127675
+	state_category=city
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 11885 5 }
+	}
+	provinces={
+		11885 11932 11940 11967 12055 12076 12083 12112 12117 12153 12166
+	}
+}

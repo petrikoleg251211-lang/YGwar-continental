@@ -1,0 +1,20 @@
+state={
+	id=803
+	name="STATE_803"
+	manpower=51587
+	state_category=pastoral
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 1
+			7202 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7202 1 }
+	}
+	provinces={
+		7202 7206 7211 7227 7244 7260 7287
+	}
+}

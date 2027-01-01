@@ -1,0 +1,87 @@
+bookmarks = {
+	bookmark = {
+		name = "YGWAR_BOOKMARK_1990_NAME"
+		desc = "YGWAR_BOOKMARK_1990_DESC"
+		date = 1990.1.1.12
+		picture = "GFX_select_date_1990"
+		default_country = "YUG"
+		default = yes
+
+		"YUG" = {
+			history = "YGWAR_BOOKMARK_YUG_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		"SOV" = {
+			history = "YGWAR_BOOKMARK_SOV_DESC"
+			ideology = communism
+			ideas = { }
+		}
+		"GER" = {
+			history = "YGWAR_BOOKMARK_GER_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"FRA" = {
+			history = "YGWAR_BOOKMARK_FRA_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"ENG" = {
+			history = "YGWAR_BOOKMARK_ENG_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"TUR" = {
+			history = "YGWAR_BOOKMARK_TUR_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"IRQ" = {
+			history = "YGWAR_BOOKMARK_IRQ_DESC"
+			ideology = fascism
+			ideas = { }
+		}
+
+		"BUL" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_BUL_DESC"
+			ideology = communism
+			ideas = { }
+		}
+		"ROM" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_ROM_DESC"
+			ideology = neutrality
+			ideas = { }
+		}
+		"GRE" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_GRE_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"HUN" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_HUN_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+		"ALB" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_ALB_DESC"
+			ideology = communism
+			ideas = { }
+		}
+		"ITA" = {
+			minor = yes
+			history = "YGWAR_BOOKMARK_ITA_DESC"
+			ideology = democratic
+			ideas = { }
+		}
+
+		effect = {
+			randomize_weather = 22345
+		}
+	}
+}

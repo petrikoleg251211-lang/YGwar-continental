@@ -1,0 +1,54 @@
+# YGwar Stage 4 — Federation Unity (0-100) Tier Modifiers
+ideas = {
+	country = {
+		YUG_unity_stable = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = 0.10
+			}
+		}
+		YUG_unity_strained = {
+			picture = generic_disjointed_gov
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.05
+			}
+		}
+		YUG_unity_crisis = {
+			picture = generic_disjointed_gov
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.15
+				industrial_capacity_factory = -0.10
+				conscription_factor = -0.15
+			}
+		}
+		YUG_unity_collapse = {
+			picture = generic_disjointed_gov
+			modifier = {
+				stability_factor = -0.28
+				political_power_gain = -0.30
+				army_org_factor = -0.18
+				conscription_factor = -0.35
+				surrender_limit = -0.10
+			}
+		}
+		YUG_forceful_suppression_doctrine = {
+			picture = generic_morale_bonus
+			modifier = {
+				war_support_factor = 0.12
+				army_attack_factor = 0.06
+				stability_factor = -0.06
+			}
+		}
+		YUG_self_determination_doctrine = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				stability_factor = 0.08
+				political_power_gain = 0.12
+				democratic_drift = 0.04
+			}
+		}
+	}
+}

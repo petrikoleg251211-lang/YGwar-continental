@@ -1,0 +1,72 @@
+strategic_region={
+	id=30
+	name="STRATEGICREGION_30"
+	provinces={ 12800 12801 12802 12803 12804 12805 12806 12807 12808 12809 12810 12811 }
+	weather={
+		period={
+			between={ 0.0 27.1 }
+			temperature={ 8.4 19.3 }
+			no_phenomenon=0.773
+			rain_light=0.212
+			rain_heavy=0.015
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.2 30.4 }
+			temperature={ 10.0 21.4 }
+			no_phenomenon=0.904
+			rain_light=0.096
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 30.7 }
+			temperature={ 15.7 25.9 }
+			no_phenomenon=0.980
+			rain_light=0.020
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.10 }
+			temperature={ 13.5 25.2 }
+			no_phenomenon=0.883
+			rain_light=0.117
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ 9.5 20.2 }
+			no_phenomenon=0.715
+			rain_light=0.251
+			rain_heavy=0.034
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

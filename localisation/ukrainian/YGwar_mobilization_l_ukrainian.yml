@@ -1,0 +1,11 @@
+﻿l_ukrainian:
+ YGwar_yug_mobilization_cat:0 "Мобілізація, ТО та склади озброєнь"
+ YGwar_yug_mobilization_cat_desc:0 "Призов бригад територіальної оборони, загонів спецполіції МВС, добровольчих формувань і розконсервація складів ЮНА."
+ YGwar_mob_call_to_brigades:0 "Мобілізувати бригаду Територіальної оборони (ТО)"
+ YGwar_mob_call_to_brigades_desc:0 "Підняти резервістів ТО, озброєних автоматами Zastava M70."
+ YGwar_mob_special_police:0 "Сформувати загін спеціальної поліції (МВС)"
+ YGwar_mob_special_police_desc:0 "Розгорнути оперативний загін спецполіції на бронетранспортерах BOV."
+ YGwar_mob_volunteer_paramilitaries:0 "Сформувати воєнізований загін добровольців"
+ YGwar_mob_volunteer_paramilitaries_desc:0 "Залучити воєнізовані добровольчі формування на фронт ціною зниження стабільності."
+ YGwar_mob_open_jna_depots:0 "Відкрити стратегічні склади ЮНА"
+ YGwar_mob_open_jna_depots_desc:0 "Розконсервувати резервні запаси автоматів, танків T-55, САУ 2С1 і ПТРК."

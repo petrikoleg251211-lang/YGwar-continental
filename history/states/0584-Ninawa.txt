@@ -1,0 +1,20 @@
+state={
+	id=584
+	name="STATE_584"
+	manpower=1049476
+	state_category=metropolis
+	history={
+		owner = IRQ
+		add_core_of = IRQ
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 5051 25 }
+	}
+	provinces={
+		5051 5085 5098 5109 5126 5130 5138 5142 5150 5151 5153 5164 5166 5178 5183 5189 5204 5211 5214
+	}
+}

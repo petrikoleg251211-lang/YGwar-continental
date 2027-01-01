@@ -1,0 +1,126 @@
+# SWI_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Swiss Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Swiss Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Swiss Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Swiss Infantry Division"
+		location = 13142
+		division_template = "Swiss Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Swiss Infantry Division"
+		location = 13141
+		division_template = "Swiss Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Swiss Infantry Division"
+		location = 13149
+		division_template = "Swiss Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Swiss Infantry Division"
+		location = 13147
+		division_template = "Swiss Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Swiss Motorized Division"
+		location = 13146
+		division_template = "Swiss Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Swiss Mountain Brigade"
+		location = 13144
+		division_template = "Swiss Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Swiss Mountain Brigade"
+		location = 13143
+		division_template = "Swiss Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Swiss Mountain Brigade"
+		location = 13159
+		division_template = "Swiss Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Swiss Mountain Brigade"
+		location = 13156
+		division_template = "Swiss Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Swiss Mountain Brigade"
+		location = 13145
+		division_template = "Swiss Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

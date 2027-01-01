@@ -1,0 +1,15 @@
+units = {
+	fleet = {
+		name = "Romanian Naval Forces"
+		naval_base = 8906
+		task_force = {
+			name = "Romanian Naval Forces"
+			location = 8906
+			ship = { name = "Mărășești" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "1990 Frigate Class" } } }
+			ship = { name = "Amiral Petre Bărbuneanu" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "1990 Frigate Class" } } }
+			ship = { name = "Contraamiral Eustațiu Sebastian" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "1990 Frigate Class" } } }
+			ship = { name = "Tetal-II" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ROM version_name = "1990 Frigate Class" } } }
+			ship = { name = "Delfinul" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ROM version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

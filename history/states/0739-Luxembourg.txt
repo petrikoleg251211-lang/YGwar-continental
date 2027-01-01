@@ -1,0 +1,22 @@
+state={
+	id=739
+	name="STATE_739"
+	manpower=210972
+	state_category=large_town
+	resources={
+		steel=16
+	}
+	history={
+		owner = LUX
+		add_core_of = LUX
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 6355 5 }
+	}
+	provinces={
+		6355 6356 6357 6358 6359
+	}
+}

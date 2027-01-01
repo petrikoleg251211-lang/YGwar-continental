@@ -1,0 +1,20 @@
+state={
+	id=244
+	name="STATE_244"
+	manpower=674709
+	state_category=city
+	history={
+		owner = AUS
+		add_core_of = AUS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 549 10 }
+	}
+	provinces={
+		549 556 561 572 573 593 598 603 604 609 611 613 622 623 634 652 654
+	}
+}

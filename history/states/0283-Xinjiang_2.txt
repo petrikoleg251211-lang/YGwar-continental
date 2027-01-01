@@ -1,0 +1,19 @@
+state={
+	id=283
+	name="STATE_283"
+	manpower=408934
+	state_category=large_town
+	history={
+		owner = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 1380 1 }
+	}
+	provinces={
+		1365 1366 1370 1374 1380 1383 1390 1393 1395
+	}
+}

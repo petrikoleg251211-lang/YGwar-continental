@@ -1,0 +1,20 @@
+state={
+	id=247
+	name="STATE_247"
+	manpower=301048
+	state_category=city
+	history={
+		owner = AUS
+		add_core_of = AUS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 552 5 }
+	}
+	provinces={
+		552 553 574 578 584 639 644 648
+	}
+}

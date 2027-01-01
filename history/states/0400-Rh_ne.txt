@@ -1,0 +1,24 @@
+state={
+	id=400
+	name="STATE_400"
+	manpower=758785
+	state_category=large_city
+	resources={
+		aluminium=14
+		rubber=14
+	}
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 2830 10 }
+	}
+	provinces={
+		2830 2955 2974 3058 3164 3177 3444 3531
+	}
+}

@@ -1,0 +1,27 @@
+state={
+	id=697
+	name="STATE_697"
+	manpower=1104115
+	state_category=large_city
+	resources={
+		oil=78
+	}
+	history={
+		owner = KUW
+		add_core_of = KUW
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			6010 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 6010 15 }
+	}
+	provinces={
+		6010 6011 6014 6016
+	}
+}

@@ -1,0 +1,23 @@
+state={
+	id=649
+	name="STATE_649"
+	manpower=698528
+	state_category=city
+	history={
+		owner = ITA
+		add_core_of = ITA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			5302 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 5302 5 }
+	}
+	provinces={
+		5302 5312 5316 5426 5457 5488 5525 5566 5591 5606 5613 5627 5632
+	}
+}

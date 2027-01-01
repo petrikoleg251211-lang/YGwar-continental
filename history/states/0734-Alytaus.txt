@@ -1,0 +1,19 @@
+state={
+	id=734
+	name="STATE_734"
+	manpower=92180
+	state_category=town
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = LIT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 6297 1 }
+	}
+	provinces={
+		6297 6314 6328 6344 6353
+	}
+}

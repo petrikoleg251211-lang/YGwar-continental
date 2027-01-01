@@ -1,0 +1,119 @@
+# FIN_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Finnish Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Finnish Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Finnish Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Finnish Infantry Division"
+		location = 2729
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Finnish Infantry Division"
+		location = 2732
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Finnish Infantry Division"
+		location = 2731
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Finnish Infantry Division"
+		location = 2730
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Finnish Infantry Division"
+		location = 2797
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Finnish Infantry Division"
+		location = 2743
+		division_template = "Finnish Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Finnish Motorized Division"
+		location = 2742
+		division_template = "Finnish Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Finnish Motorized Division"
+		location = 2740
+		division_template = "Finnish Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Finnish Mountain Brigade"
+		location = 2739
+		division_template = "Finnish Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

@@ -1,0 +1,20 @@
+state={
+	id=2
+	name="STATE_2"
+	manpower=200912
+	state_category=large_town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MAC
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 6372 3 }
+	}
+	provinces={
+		6364 6365 6368 6372 6376 6379 6380 6393 6395 6401 6410 6414 6415 6416 6417 6418 6420 6423 6427 6428 6436 6438 6439 6441 6442 6444 6448 6454 6457 6460 6466 6468 6473 6474 6477 6483 6484 6487 6489 6491 6492 6495 6502 6504
+	}
+}

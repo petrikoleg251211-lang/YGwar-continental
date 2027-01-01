@@ -1,0 +1,47 @@
+music_station = "YGwar_radio"
+
+music = {
+	song = "maintheme"
+	chance = {
+		factor = 1
+	}
+}
+
+music = {
+	song = "ygwar_adriatic_fog"
+	chance = {
+		factor = 2
+		modifier = { factor = 0.25 has_war = yes }
+	}
+}
+
+music = {
+	song = "ygwar_belgrade_twilight"
+	chance = {
+		factor = 2
+	}
+}
+
+music = {
+	song = "ygwar_sarajevo_siege"
+	chance = {
+		factor = 1
+		modifier = { factor = 3 has_war = yes }
+	}
+}
+
+music = {
+	song = "ygwar_operation_storm"
+	chance = {
+		factor = 0.5
+		modifier = { factor = 4 has_war = yes }
+	}
+}
+
+music = {
+	song = "ygwar_gulf_horizon"
+	chance = {
+		factor = 1
+		modifier = { factor = 3 has_war = yes }
+	}
+}

@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Israeli Sea Corps"
+		naval_base = 7381
+		task_force = {
+			name = "Israeli Sea Corps"
+			location = 7381
+			ship = { name = "INS Reshef" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Aliya" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Geula" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Romach" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Gal" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Tanin" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ISR } } }
+			ship = { name = "INS Rahav" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ISR } } }
+		}
+	}
+}

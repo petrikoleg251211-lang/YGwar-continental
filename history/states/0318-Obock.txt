@@ -1,0 +1,20 @@
+state={
+	id=318
+	name="STATE_318"
+	manpower=17774
+	state_category=pastoral
+	history={
+		owner = DJI
+		add_core_of = DJI
+		buildings = {
+			infrastructure = 1
+			2116 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2116 1 }
+	}
+	provinces={
+		2116
+	}
+}

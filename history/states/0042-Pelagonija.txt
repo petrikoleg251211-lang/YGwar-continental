@@ -1,0 +1,26 @@
+state={
+	id=42
+	name="STATE_42"
+	manpower=471465
+	state_category=city
+	resources={
+		steel=8
+		chromium=14
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MAC
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 6367 3 }
+		victory_points = { 6519 5 }
+	}
+	provinces={
+		6363 6367 6370 6374 6375 6377 6386 6389 6390 6396 6400 6403 6404 6430 6431 6437 6445 6451 6456 6467 6471 6475 6476 6479 6481 6485 6500 6509 6519
+	}
+}

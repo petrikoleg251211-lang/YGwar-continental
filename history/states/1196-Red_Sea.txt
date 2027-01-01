@@ -1,0 +1,24 @@
+state={
+	id=1196
+	name="STATE_1196"
+	manpower=856124
+	state_category=large_city
+	history={
+		owner = SUD
+		add_core_of = SUD
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			12813 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 12813 10 }
+	}
+	provinces={
+		12813 12821 12822 12823 12827 12831 12854 12861 12862 12864 12870 12871 12878
+	}
+}

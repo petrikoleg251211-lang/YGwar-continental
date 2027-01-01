@@ -1,0 +1,24 @@
+units = {
+	fleet = {
+		name = "Koninklijke Marine"
+		naval_base = 4604
+		task_force = {
+			name = "Koninklijke Marine"
+			location = 4604
+			ship = { name = "HNLMS Tromp" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS De Ruyter" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Kortenaer" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Callenburgh" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Van Kinsbergen" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Banckert" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Piet Heyn" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Abraham Crijnssen" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Philips van Almonde" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Jacob van Heemskerck" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = HOL version_name = "1990 Frigate Class" } } }
+			ship = { name = "HNLMS Walrus" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = HOL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HNLMS Zeeleeuw" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = HOL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HNLMS Zwaardvis" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = HOL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HNLMS Tijgerhaai" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = HOL version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

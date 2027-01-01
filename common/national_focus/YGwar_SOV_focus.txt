@@ -1,0 +1,362 @@
+# YGwar - SOV 1990-1999 Continental Major Focus Tree
+focus_tree = {
+	id = SOV_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = SOV }
+	}
+	default = no
+
+	focus = {
+		id = SOV_crossroads_of_1990
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = SOV_new_union_treaty
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_crossroads_of_1990 }
+		mutually_exclusive = { focus = SOV_gkchp_emergency_committee focus = SOV_sovereign_russia_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = SOV_perestroika_reforms_spirit
+			add_stability = 0.08
+			add_popularity = { ideology = democratic popularity = 0.15 }
+		}
+	}
+
+	focus = {
+		id = SOV_gkchp_emergency_committee
+		icon = GFX_goal_support_communism
+		x = 3
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_crossroads_of_1990 }
+		mutually_exclusive = { focus = SOV_new_union_treaty focus = SOV_sovereign_russia_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = SOV_gkchp_emergency_spirit
+			add_popularity = { ideology = communism popularity = 0.20 }
+			add_war_support = 0.10
+		}
+	}
+
+	focus = {
+		id = SOV_sovereign_russia_course
+		icon = GFX_goal_generic_neutrality_focus
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_crossroads_of_1990 }
+		mutually_exclusive = { focus = SOV_new_union_treaty focus = SOV_gkchp_emergency_committee }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = SOV_russian_sovereignty_spirit
+			add_popularity = { ideology = democratic popularity = 0.25 }
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = SOV_helsinki_detente
+		icon = GFX_goal_generic_improve_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_new_union_treaty }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = large_increase }
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = SOV_iron_discipline_in_republics
+		icon = GFX_goal_generic_demand_territory
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_gkchp_emergency_committee }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_manpower = 150000
+			army_experience = 35
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = SOV_cis_security_pact
+		icon = GFX_goal_generic_alliance
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_sovereign_russia_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.06
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = SOV_eurasian_superpower_2000
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = SOV_helsinki_detente focus = SOV_iron_discipline_in_republics focus = SOV_cis_security_pact }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = SOV_balkan_watch
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 75
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = SOV_support_belgrade_diplomacy
+		icon = GFX_goal_generic_military_deal
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = SOV_balkan_watch }
+		mutually_exclusive = { focus = SOV_un_contact_group_mediation }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = YUG modifier = large_increase }
+			add_opinion_modifier = { target = SER modifier = large_increase }
+			add_war_support = 0.08
+			if = { limit = { country_exists = YUG } give_guarantee = YUG }
+		}
+	}
+
+	focus = {
+		id = SOV_un_contact_group_mediation
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = SOV_balkan_watch }
+		mutually_exclusive = { focus = SOV_support_belgrade_diplomacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			add_opinion_modifier = { target = ENG modifier = medium_increase }
+		}
+	}
+
+	focus = {
+		id = SOV_pristina_rapid_deployment
+		icon = GFX_goal_generic_special_forces
+		x = 8
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_support_belgrade_diplomacy focus = SOV_un_contact_group_mediation }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_war_support = 0.06
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = SOV_industrial_stabilization_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = sov_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = SOV_volga_ural_energy_complex
+		icon = GFX_goal_generic_oil_refinery
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_industrial_stabilization_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = SOV_gazprom_energy_giant
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = SOV_uralvagonzavod_retooling
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_industrial_stabilization_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = SOV_trans_eurasian_railways
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_industrial_stabilization_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = SOV_zelenograd_electronics_drive
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_volga_ural_energy_complex }
+		prerequisite = { focus = SOV_uralvagonzavod_retooling }
+		prerequisite = { focus = SOV_trans_eurasian_railways }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = sov_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = SOV_1990s_military_reform
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = sov_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = SOV_t90_bmp3_program
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_1990s_military_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = sov_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = SOV_su27_s300_air_shield
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_1990s_military_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = sov_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = SOV_black_sea_northern_fleets
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = SOV_1990s_military_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 40
+			add_tech_bonus = { name = sov_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = SOV_spetsnaz_vdv_modernization
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_t90_bmp3_program }
+		prerequisite = { focus = SOV_su27_s300_air_shield }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = SOV_modernized_red_army_90s
+			add_manpower = 50000
+		}
+	}
+
+	focus = {
+		id = SOV_electronic_warfare_doctrine
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = SOV_su27_s300_air_shield }
+		prerequisite = { focus = SOV_black_sea_northern_fleets }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = sov_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = SOV_doctrine_2000
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = SOV_spetsnaz_vdv_modernization }
+		prerequisite = { focus = SOV_electronic_warfare_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 50
+			air_experience = 35
+			navy_experience = 35
+		}
+	}
+
+}

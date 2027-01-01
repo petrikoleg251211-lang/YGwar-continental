@@ -1,0 +1,20 @@
+state={
+	id=289
+	name="STATE_289"
+	manpower=262432
+	state_category=city
+	history={
+		owner = CZE
+		add_core_of = CZE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 1744 5 }
+	}
+	provinces={
+		1744 1787 1826 1828 1845 1846
+	}
+}

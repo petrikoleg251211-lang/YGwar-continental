@@ -1,0 +1,22 @@
+state={
+	id=698
+	name="STATE_698"
+	manpower=205275
+	state_category=large_town
+	history={
+		owner = KUW
+		add_core_of = KUW
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			6012 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6012 1 }
+	}
+	provinces={
+		6012 6013 6015
+	}
+}

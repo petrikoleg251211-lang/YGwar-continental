@@ -1,0 +1,21 @@
+state={
+	id=862
+	name="STATE_862"
+	manpower=1684415
+	state_category=metropolis
+	history={
+		owner = POL
+		add_core_of = POL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 8075 15 }
+		victory_points = { 8088 5 }
+	}
+	provinces={
+		8075 8088 8098 8121 8148 8167 8175 8180 8183 8184 8213 8217 8218 8268 8275 8338 8382 8384 8396 8404 8463 8472 8473 8475 8504 8511
+	}
+}

@@ -1,0 +1,23 @@
+state={
+	id=1207
+	name="STATE_1207"
+	manpower=102523
+	state_category=city
+	history={
+		owner = SWE
+		add_core_of = SWE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			13101 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 13010 5 }
+	}
+	provinces={
+		13010 13046 13101
+	}
+}

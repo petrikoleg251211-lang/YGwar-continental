@@ -1,0 +1,26 @@
+state={
+	id=965
+	name="STATE_965"
+	manpower=652964
+	state_category=large_city
+	resources={
+		oil=64
+		rubber=22
+	}
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 9319 10 }
+		victory_points = { 9358 5 }
+	}
+	provinces={
+		9319 9358 9384 9425 9550 9594 9784 9823 10135 10486 11140 11194 11235 11494 11549 11594
+	}
+}

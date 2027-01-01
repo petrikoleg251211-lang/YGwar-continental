@@ -1,0 +1,20 @@
+state={
+	id=1253
+	name="STATE_1253"
+	manpower=347134
+	state_category=city
+	history={
+		owner = TUN
+		add_core_of = TUN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 13357 5 }
+	}
+	provinces={
+		13357 13424 13425 13429 13434 13437
+	}
+}

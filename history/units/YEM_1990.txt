@@ -1,0 +1,112 @@
+# YEM_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Yemeni Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Yemeni Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Yemeni Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Yemeni Infantry Division"
+		location = 14938
+		division_template = "Yemeni Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Yemeni Infantry Division"
+		location = 14937
+		division_template = "Yemeni Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Yemeni Infantry Division"
+		location = 14936
+		division_template = "Yemeni Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Yemeni Infantry Division"
+		location = 14941
+		division_template = "Yemeni Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Yemeni Infantry Division"
+		location = 14943
+		division_template = "Yemeni Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Yemeni Motorized Division"
+		location = 14940
+		division_template = "Yemeni Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Yemeni Mountain Brigade"
+		location = 14939
+		division_template = "Yemeni Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Yemeni Mountain Brigade"
+		location = 14954
+		division_template = "Yemeni Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

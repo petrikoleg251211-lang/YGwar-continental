@@ -1,0 +1,25 @@
+state={
+	id=1397
+	name="STATE_1397"
+	manpower=6400296
+	state_category=metropolis
+	history={
+		owner = YEM
+		add_core_of = YEM
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			14967 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 14938 15 }
+		victory_points = { 14939 5 }
+	}
+	provinces={
+		14938 14939 14942 14952 14953 14958 14967 14970 14972 14973 14974 14978 14986
+	}
+}

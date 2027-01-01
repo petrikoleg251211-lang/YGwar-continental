@@ -1,0 +1,17 @@
+state={
+	id=398
+	name="STATE_398"
+	manpower=24177
+	state_category=pastoral
+	history={
+		owner = FIN
+		add_core_of = FIN
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 2781 1 }
+	}
+	provinces={
+		2781 2793 2795 2801 2810
+	}
+}

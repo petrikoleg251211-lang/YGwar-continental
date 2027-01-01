@@ -1,0 +1,21 @@
+state={
+	id=755
+	name="STATE_755"
+	manpower=724096
+	state_category=large_city
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = MOL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 6760 15 }
+	}
+	provinces={
+		6760 6764 6766 6768 6769 6774 6775 6778 6780 6782 6786 6791 6798 6803 6804 6805 6808 6812
+	}
+}

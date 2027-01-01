@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "Bulgarian Navy"
+		naval_base = 1098
+		task_force = {
+			name = "Bulgarian Navy"
+			location = 1098
+			ship = { name = "Smeli" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = BUL version_name = "1990 Frigate Class" } } }
+			ship = { name = "Druzki" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = BUL version_name = "1990 Frigate Class" } } }
+			ship = { name = "Slava" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = BUL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "Nadezhda" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = BUL version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

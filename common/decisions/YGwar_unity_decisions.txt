@@ -1,0 +1,104 @@
+# YGwar Stage 4 — Federation Unity (0-100) Strategic Branches & Controls
+YGwar_federal_category = {
+	YUG_branch_forceful_suppression = {
+		icon = decision_generic_military_pressure
+		priority = 20
+		visible = {
+			tag = YUG
+			NOT = { has_country_flag = YGwar_branch_force }
+			NOT = { has_country_flag = YGwar_branch_self_det }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 8 }
+		complete_effect = {
+			set_country_flag = YGwar_branch_force
+			add_ideas = YUG_forceful_suppression_doctrine
+			add_to_variable = { militia_loyalty = 15 }
+			clamp_variable = { var = militia_loyalty min = 0 max = 100 }
+			add_to_variable = { federation_cohesion = -12 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		}
+	}
+
+	YUG_branch_self_determination = {
+		icon = decision_generic_political_pressure
+		priority = 19
+		visible = {
+			tag = YUG
+			NOT = { has_country_flag = YGwar_branch_force }
+			NOT = { has_country_flag = YGwar_branch_self_det }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 2 }
+		complete_effect = {
+			set_country_flag = YGwar_branch_self_det
+			add_ideas = YUG_self_determination_doctrine
+			add_to_variable = { federation_cohesion = 14 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+			add_stability = 0.05
+		}
+	}
+
+	YUG_disarm_republic_to_depots = {
+		icon = generic_prepare_civil_war
+		priority = 15
+		visible = { tag = YUG has_country_flag = YGwar_branch_force }
+		cost = 45
+		days_re_enable = 120
+		ai_will_do = { factor = 6 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = yug_m70_equipment amount = 3500 producer = YUG }
+			add_to_variable = { federation_cohesion = -8 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+			add_war_support = 0.04
+		}
+	}
+
+	YUG_suppress_protest_rallies = {
+		icon = generic_army_support
+		priority = 14
+		visible = { tag = YUG has_country_flag = YGwar_branch_force }
+		cost = 35
+		days_re_enable = 90
+		ai_will_do = { factor = 4 }
+		complete_effect = {
+			add_stability = 0.04
+			add_to_variable = { militia_loyalty = 8 }
+			clamp_variable = { var = militia_loyalty min = 0 max = 100 }
+			add_to_variable = { federation_cohesion = -6 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		}
+	}
+
+	YUG_asymmetric_confederation_summit = {
+		icon = decision_generic_political_pressure
+		priority = 15
+		visible = { tag = YUG has_country_flag = YGwar_branch_self_det }
+		cost = 60
+		days_re_enable = 120
+		ai_will_do = { factor = 6 }
+		complete_effect = {
+			add_to_variable = { federation_cohesion = 10 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+			add_stability = 0.04
+			add_political_power = 30
+		}
+	}
+
+	YUG_republic_economic_autonomy = {
+		icon = decision_generic_construct_civilian
+		priority = 14
+		visible = { tag = YUG has_country_flag = YGwar_branch_self_det }
+		cost = 50
+		days_re_enable = 120
+		ai_will_do = { factor = 5 }
+		complete_effect = {
+			add_to_variable = { federation_cohesion = 8 }
+			clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+			add_to_variable = { YGwar_inflation = -6 }
+			clamp_variable = { var = YGwar_inflation min = 0 max = 100 }
+		}
+	}
+}

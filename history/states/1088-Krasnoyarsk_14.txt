@@ -1,0 +1,18 @@
+state={
+	id=1088
+	name="STATE_1088"
+	manpower=5000
+	state_category=wasteland
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 11031 1 }
+	}
+	provinces={
+		10389 10501 10534 10549 10557 10617 10657 10765 10783 10785 10809 10979 11031 11059 11077
+	}
+}

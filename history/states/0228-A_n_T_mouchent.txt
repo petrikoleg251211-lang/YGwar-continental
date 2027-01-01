@@ -1,0 +1,22 @@
+state={
+	id=228
+	name="STATE_228"
+	manpower=235086
+	state_category=large_town
+	history={
+		owner = ALG
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			498 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 179 5 }
+	}
+	provinces={
+		179 286 498 523
+	}
+}

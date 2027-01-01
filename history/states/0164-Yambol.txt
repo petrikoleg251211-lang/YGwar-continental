@@ -1,0 +1,18 @@
+state={
+	id=164
+	name="STATE_164"
+	manpower=157933
+	state_category=town
+	history={
+		owner = BUL
+		add_core_of = BUL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 1108 5 }
+	}
+	provinces={
+		1108 1140 1146 1169 1173 1204 1212 1252 1278 1319 1322 1328
+	}
+}

@@ -1,0 +1,721 @@
+# SOV_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Soviet Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Soviet Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Soviet Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Soviet Infantry Division"
+		location = 14107
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Soviet Infantry Division"
+		location = 9295
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Soviet Infantry Division"
+		location = 9294
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Soviet Infantry Division"
+		location = 14733
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Soviet Infantry Division"
+		location = 14732
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Soviet Infantry Division"
+		location = 14731
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Soviet Infantry Division"
+		location = 14113
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Soviet Infantry Division"
+		location = 14112
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Soviet Infantry Division"
+		location = 14111
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Soviet Infantry Division"
+		location = 14110
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Soviet Infantry Division"
+		location = 14109
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Soviet Infantry Division"
+		location = 14108
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "13. Soviet Infantry Division"
+		location = 13324
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "14. Soviet Infantry Division"
+		location = 13305
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "15. Soviet Infantry Division"
+		location = 9313
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "16. Soviet Infantry Division"
+		location = 9312
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "17. Soviet Infantry Division"
+		location = 9311
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "18. Soviet Infantry Division"
+		location = 9309
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "19. Soviet Infantry Division"
+		location = 9308
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "20. Soviet Infantry Division"
+		location = 9307
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "21. Soviet Infantry Division"
+		location = 9306
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "22. Soviet Infantry Division"
+		location = 9305
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "23. Soviet Infantry Division"
+		location = 9304
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "24. Soviet Infantry Division"
+		location = 9303
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "25. Soviet Infantry Division"
+		location = 9302
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "26. Soviet Infantry Division"
+		location = 9301
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "27. Soviet Infantry Division"
+		location = 9300
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "28. Soviet Infantry Division"
+		location = 9299
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "29. Soviet Infantry Division"
+		location = 9298
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "30. Soviet Infantry Division"
+		location = 9297
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "31. Soviet Infantry Division"
+		location = 9296
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "32. Soviet Infantry Division"
+		location = 6760
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "33. Soviet Infantry Division"
+		location = 6038
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "34. Soviet Infantry Division"
+		location = 6017
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "35. Soviet Infantry Division"
+		location = 5737
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "36. Soviet Infantry Division"
+		location = 5736
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "37. Soviet Infantry Division"
+		location = 5735
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "38. Soviet Infantry Division"
+		location = 3560
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "39. Soviet Infantry Division"
+		location = 815
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "40. Soviet Infantry Division"
+		location = 527
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "41. Soviet Infantry Division"
+		location = 14738
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "42. Soviet Infantry Division"
+		location = 14737
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "43. Soviet Infantry Division"
+		location = 14736
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "44. Soviet Infantry Division"
+		location = 14735
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "45. Soviet Infantry Division"
+		location = 14734
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "46. Soviet Infantry Division"
+		location = 14134
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "47. Soviet Infantry Division"
+		location = 14133
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "48. Soviet Infantry Division"
+		location = 14132
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "49. Soviet Infantry Division"
+		location = 14130
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "50. Soviet Infantry Division"
+		location = 14128
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "51. Soviet Infantry Division"
+		location = 14127
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "52. Soviet Infantry Division"
+		location = 14125
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "53. Soviet Infantry Division"
+		location = 14124
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "54. Soviet Infantry Division"
+		location = 14123
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "55. Soviet Infantry Division"
+		location = 14122
+		division_template = "Soviet Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Soviet Motorized Division"
+		location = 14121
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Soviet Motorized Division"
+		location = 14120
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Soviet Motorized Division"
+		location = 14119
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Soviet Motorized Division"
+		location = 14118
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Soviet Motorized Division"
+		location = 14117
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Soviet Motorized Division"
+		location = 14115
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Soviet Motorized Division"
+		location = 14114
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Soviet Motorized Division"
+		location = 13326
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Soviet Motorized Division"
+		location = 13325
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Soviet Motorized Division"
+		location = 13308
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Soviet Motorized Division"
+		location = 13306
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Soviet Motorized Division"
+		location = 11677
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "13. Soviet Motorized Division"
+		location = 11670
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "14. Soviet Motorized Division"
+		location = 9365
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "15. Soviet Motorized Division"
+		location = 9364
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "16. Soviet Motorized Division"
+		location = 9361
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "17. Soviet Motorized Division"
+		location = 9357
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "18. Soviet Motorized Division"
+		location = 9354
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "19. Soviet Motorized Division"
+		location = 9351
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "20. Soviet Motorized Division"
+		location = 9350
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "21. Soviet Motorized Division"
+		location = 9348
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "22. Soviet Motorized Division"
+		location = 9347
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "23. Soviet Motorized Division"
+		location = 9345
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "24. Soviet Motorized Division"
+		location = 9344
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "25. Soviet Motorized Division"
+		location = 9343
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "26. Soviet Motorized Division"
+		location = 9342
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "27. Soviet Motorized Division"
+		location = 9341
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "28. Soviet Motorized Division"
+		location = 9339
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "29. Soviet Motorized Division"
+		location = 9338
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "30. Soviet Motorized Division"
+		location = 9337
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "31. Soviet Motorized Division"
+		location = 9336
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "32. Soviet Motorized Division"
+		location = 9335
+		division_template = "Soviet Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Soviet Mountain Brigade"
+		location = 9334
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Soviet Mountain Brigade"
+		location = 9333
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Soviet Mountain Brigade"
+		location = 9332
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Soviet Mountain Brigade"
+		location = 9331
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Soviet Mountain Brigade"
+		location = 9329
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Soviet Mountain Brigade"
+		location = 9328
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Soviet Mountain Brigade"
+		location = 9327
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Soviet Mountain Brigade"
+		location = 9326
+		division_template = "Soviet Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

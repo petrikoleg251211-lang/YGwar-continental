@@ -1,0 +1,4 @@
+graphical_culture = middle_eastern_gfx
+graphical_culture_2d = middle_eastern_2d
+color = rgb { 175 135 95 }
+color_ui = rgb { 175 135 95 }

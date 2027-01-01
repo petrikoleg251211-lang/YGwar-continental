@@ -1,0 +1,23 @@
+state={
+	id=206
+	name="STATE_206"
+	manpower=517244
+	state_category=city
+	history={
+		owner = ALG
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			252 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 151 5 }
+	}
+	provinces={
+		151 174 230 252 326 337 431 513
+	}
+}

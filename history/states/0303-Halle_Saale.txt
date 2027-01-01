@@ -1,0 +1,25 @@
+state={
+	id=303
+	name="STATE_303"
+	manpower=912379
+	state_category=city
+	resources={
+		rubber=16
+		steel=12
+	}
+	history={
+		owner = DDR
+		add_core_of = DDR
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 1871 10 }
+	}
+	provinces={
+		1871 1881 1899 1903 1906 1908 1912 1913 1918 1919 1920 1924 1926 1933 1942 1943 1944 1946 1955 1966 1987 1988 2023 2024 2027
+	}
+}

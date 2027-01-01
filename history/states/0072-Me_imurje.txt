@@ -1,0 +1,20 @@
+state={
+	id=72
+	name="STATE_72"
+	manpower=179184
+	state_category=large_town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 1414 3 }
+	}
+	provinces={
+		1401 1414 1461 1488 1493 1495 1499 1539 1542 1552 1561 1586 1602 1607 1643 1675 1689 1690 1694 1696 1712
+	}
+}

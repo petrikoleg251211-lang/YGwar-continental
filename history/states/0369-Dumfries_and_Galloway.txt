@@ -1,0 +1,24 @@
+state={
+	id=369
+	name="STATE_369"
+	manpower=1041914
+	state_category=large_city
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			2638 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2638 10 }
+	}
+	provinces={
+		2414 2418 2467 2468 2469 2484 2505 2596 2603 2625 2638 2640 2641 2642 2643 2646 2647 2648 2649
+	}
+}

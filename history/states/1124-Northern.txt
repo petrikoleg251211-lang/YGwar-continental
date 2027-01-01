@@ -1,0 +1,20 @@
+state={
+	id=1124
+	name="STATE_1124"
+	manpower=1545699
+	state_category=large_city
+	history={
+		owner = SEN
+		add_core_of = SEN
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 11793 5 }
+	}
+	provinces={
+		11793 11798 11810 11824 11831 11844 11852 11855 11869 11872 11877
+	}
+}

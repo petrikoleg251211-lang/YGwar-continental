@@ -1,0 +1,32 @@
+units = {
+	fleet = {
+		name = "Türk Deniz Kuvvetleri"
+		naval_base = 14054
+		task_force = {
+			name = "Türk Deniz Kuvvetleri"
+			location = 14054
+			ship = { name = "TCG Yavuz" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Turgutreis" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Fatih" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Yıldırım" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Berk" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Peyk" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Yücetepe" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Savaştepe" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Kılıç Ali Paşa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Piyalepaşa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Alçıtepe" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Anıttepe" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "1990 Frigate Class" } } }
+			ship = { name = "TCG Atılay" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Saldıray" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Batıray" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Yıldıray" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Doğanay" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Dolunay" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Preveze" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Sakarya" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Burakreis" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "TCG Muratreis" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = TUR version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

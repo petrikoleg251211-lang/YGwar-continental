@@ -1,0 +1,23 @@
+state={
+	id=257
+	name="STATE_257"
+	manpower=754242
+	state_category=large_city
+	resources={
+		rubber=12
+	}
+	history={
+		owner = BEL
+		add_core_of = BEL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 734 10 }
+	}
+	provinces={
+		734 744 757 760 763 769 773 774 790 800 801 809 810 811
+	}
+}

@@ -1,0 +1,22 @@
+state={
+	id=495
+	name="STATE_495"
+	manpower=78433
+	state_category=town
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = GEO
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			3577 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 3577 1 }
+	}
+	provinces={
+		3577 3597 3608
+	}
+}

@@ -1,0 +1,23 @@
+state={
+	id=56
+	name="STATE_56"
+	manpower=50688
+	state_category=large_town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			1463 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1463 5 }
+	}
+	provinces={
+		1443 1463 1504 1506
+	}
+}

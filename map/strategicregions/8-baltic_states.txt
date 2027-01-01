@@ -1,0 +1,72 @@
+strategic_region={
+	id=8
+	name="STRATEGICREGION_8"
+	provinces={ 2684 2685 2686 2687 2688 2689 2690 2691 2692 2693 2694 2695 2696 2697 2698 2699 2700 2701 2702 2703 2704 2705 2706 2707 2708 2709 2710 2711 2712 6038 6039 6040 6041 6042 6043 6044 6045 6046 6047 6048 6049 6050 6051 6052 6053 6054 6055 6056 6057 6058 6059 6060 6061 6062 6063 6064 6065 6066 6067 6068 6069 6070 6071 6072 6073 6074 6075 6076 6077 6078 6079 6080 6081 6292 6293 6294 6295 6296 6297 6298 6299 6300 6301 6302 6303 6304 6305 6306 6307 6308 6309 6310 6311 6312 6313 6314 6315 6316 6317 6318 6319 6320 6321 6322 6323 6324 6325 6326 6327 6328 6329 6330 6331 6332 6333 6334 6335 6336 6337 6338 6339 6340 6341 6342 6343 6344 6345 6346 6347 6348 6349 6350 6351 6352 6353 6354 17805 }
+	weather={
+		period={
+			between={ 0.0 27.1 }
+			temperature={ -9.1 0.2 }
+			no_phenomenon=0.479
+			rain_light=0.162
+			rain_heavy=0.000
+			snow=0.359
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.100
+		}
+		period={
+			between={ 0.2 30.4 }
+			temperature={ -4.3 15.1 }
+			no_phenomenon=0.812
+			rain_light=0.186
+			rain_heavy=0.002
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.074
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 30.7 }
+			temperature={ 11.6 20.5 }
+			no_phenomenon=0.593
+			rain_light=0.333
+			rain_heavy=0.074
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.10 }
+			temperature={ -2.0 15.1 }
+			no_phenomenon=0.651
+			rain_light=0.294
+			rain_heavy=0.055
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.118
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ -7.2 1.7 }
+			no_phenomenon=0.472
+			rain_light=0.241
+			rain_heavy=0.029
+			snow=0.258
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.100
+		}
+	}
+}

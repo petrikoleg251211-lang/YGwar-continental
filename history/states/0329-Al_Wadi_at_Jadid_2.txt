@@ -1,0 +1,17 @@
+state={
+	id=329
+	name="STATE_329"
+	manpower=5000
+	state_category=wasteland
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 2195 1 }
+	}
+	provinces={
+		2182 2184 2192 2195 2197 2198 2200 2231 2235 2243 2278 2282 2287
+	}
+}

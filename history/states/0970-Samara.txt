@@ -1,0 +1,27 @@
+state={
+	id=970
+	name="STATE_970"
+	manpower=1364333
+	state_category=metropolis
+	resources={
+		oil=28
+		rubber=18
+	}
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 9301 15 }
+		victory_points = { 9310 5 }
+		victory_points = { 9370 5 }
+	}
+	provinces={
+		9301 9310 9370 9448 9506 9599 9735 9828 9912 10042 10098 10124 10208 10213 10233 10328 10341 10504 10684 10861 11145
+	}
+}

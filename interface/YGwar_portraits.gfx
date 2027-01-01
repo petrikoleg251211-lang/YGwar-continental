@@ -1,0 +1,1403 @@
+# YGwar — 100% REAL Historical Portraits (Wikimedia Commons, Balkan Signal '91 Graded)
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_real_ABK_leader_1991"
+		texturefile = "gfx/leaders/YGwar/real_ABK_leader_1991.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AFG_mohammad_najibullah"
+		texturefile = "gfx/leaders/YGwar/real_AFG_mohammad_najibullah.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AFG_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_AFG_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AFG_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_AFG_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ALB_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_ALB_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ALG_chadli_bendjedid"
+		texturefile = "gfx/leaders/YGwar/real_ALG_chadli_bendjedid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ALG_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_ALG_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ALG_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_ALG_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ARM_levon_ter_petrosyan"
+		texturefile = "gfx/leaders/YGwar/real_ARM_levon_ter_petrosyan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ARM_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_ARM_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ARM_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_ARM_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ARM_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_ARM_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ARM_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_ARM_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AUS_franz_vranitzky"
+		texturefile = "gfx/leaders/YGwar/real_AUS_franz_vranitzky.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AUS_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_AUS_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AUS_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_AUS_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AUS_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_AUS_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AUS_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_AUS_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AZR_ayaz_mutallibov"
+		texturefile = "gfx/leaders/YGwar/real_AZR_ayaz_mutallibov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_AZR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_AZR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BEL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_BEL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BEL_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_BEL_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BEL_wilfried_martens"
+		texturefile = "gfx/leaders/YGwar/real_BEL_wilfried_martens.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BHR_isa_bin_salman"
+		texturefile = "gfx/leaders/YGwar/real_BHR_isa_bin_salman.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BLR_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_BLR_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BLR_stanislav_shushkevich"
+		texturefile = "gfx/leaders/YGwar/real_BLR_stanislav_shushkevich.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_BOS_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_naser_oric"
+		texturefile = "gfx/leaders/YGwar/real_BOS_naser_oric.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_BOS_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_BOS_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_BOS_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BOS_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_BOS_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BUL_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_BUL_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BUL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_BUL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_BUL_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_BUL_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHA_hissene_habre"
+		texturefile = "gfx/leaders/YGwar/real_CHA_hissene_habre.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHA_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHA_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHA_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_CHA_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHA_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHA_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHA_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_CHA_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHE_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHE_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHE_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHE_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_CHE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHI_jiang_zemin"
+		texturefile = "gfx/leaders/YGwar/real_CHI_jiang_zemin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHI_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHI_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHI_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_CHI_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CHI_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_CHI_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_CRO_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_ante_gotovina"
+		texturefile = "gfx/leaders/YGwar/real_CRO_ante_gotovina.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_blago_zadro"
+		texturefile = "gfx/leaders/YGwar/real_CRO_blago_zadro.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_martin_spegelj"
+		texturefile = "gfx/leaders/YGwar/real_CRO_martin_spegelj.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_mladen_markac"
+		texturefile = "gfx/leaders/YGwar/real_CRO_mladen_markac.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_petar_stipetic"
+		texturefile = "gfx/leaders/YGwar/real_CRO_petar_stipetic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_rahim_ademi"
+		texturefile = "gfx/leaders/YGwar/real_CRO_rahim_ademi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CRO_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_CRO_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CYP_george_vassiliou"
+		texturefile = "gfx/leaders/YGwar/real_CYP_george_vassiliou.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CZE_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_CZE_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CZE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_CZE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CZE_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_CZE_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_CZE_vaclav_havel"
+		texturefile = "gfx/leaders/YGwar/real_CZE_vaclav_havel.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DDR_hans_modrow"
+		texturefile = "gfx/leaders/YGwar/real_DDR_hans_modrow.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DDR_horst_stechbarth"
+		texturefile = "gfx/leaders/YGwar/real_DDR_horst_stechbarth.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DDR_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_DDR_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DDR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_DDR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DDR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_DDR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DEN_poul_schluter"
+		texturefile = "gfx/leaders/YGwar/real_DEN_poul_schluter.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DEN_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_DEN_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DEN_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_DEN_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DEN_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_DEN_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DJI_hassan_gouled_aptidon"
+		texturefile = "gfx/leaders/YGwar/real_DJI_hassan_gouled_aptidon.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_DJI_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_DJI_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_EGY_hosni_mubarak"
+		texturefile = "gfx/leaders/YGwar/real_EGY_hosni_mubarak.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_EGY_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_EGY_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_EGY_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_EGY_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ENG_margaret_thatcher"
+		texturefile = "gfx/leaders/YGwar/real_ENG_margaret_thatcher.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ENG_michael_rose"
+		texturefile = "gfx/leaders/YGwar/real_ENG_michael_rose.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ENG_mike_jackson"
+		texturefile = "gfx/leaders/YGwar/real_ENG_mike_jackson.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ENG_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_ENG_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ERI_isaias_afwerki"
+		texturefile = "gfx/leaders/YGwar/real_ERI_isaias_afwerki.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_EST_arnold_ruutel"
+		texturefile = "gfx/leaders/YGwar/real_EST_arnold_ruutel.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_EST_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_EST_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ETH_mengistu_haile_mariam"
+		texturefile = "gfx/leaders/YGwar/real_ETH_mengistu_haile_mariam.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FIN_mauno_koivisto"
+		texturefile = "gfx/leaders/YGwar/real_FIN_mauno_koivisto.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FIN_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_FIN_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FIN_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_FIN_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FIN_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_FIN_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_bernard_janvier"
+		texturefile = "gfx/leaders/YGwar/real_FRA_bernard_janvier.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_francois_mitterrand"
+		texturefile = "gfx/leaders/YGwar/real_FRA_francois_mitterrand.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_philippe_morillon"
+		texturefile = "gfx/leaders/YGwar/real_FRA_philippe_morillon.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_FRA_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_FRA_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_FRA_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_FRA_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_FRA_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GEO_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_GEO_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GEO_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_GEO_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GEO_zviad_gamsakhurdia"
+		texturefile = "gfx/leaders/YGwar/real_GEO_zviad_gamsakhurdia.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_helmut_kohl"
+		texturefile = "gfx/leaders/YGwar/real_GER_helmut_kohl.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_henning_von_ondarza"
+		texturefile = "gfx/leaders/YGwar/real_GER_henning_von_ondarza.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_GER_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_GER_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_GER_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_GER_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GER_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_GER_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GRE_konstantinos_mitsotakis"
+		texturefile = "gfx/leaders/YGwar/real_GRE_konstantinos_mitsotakis.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GRE_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_GRE_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GRE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_GRE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_GRL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_GRL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HOL_arie_van_der_vlis"
+		texturefile = "gfx/leaders/YGwar/real_HOL_arie_van_der_vlis.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HOL_ruud_lubbers"
+		texturefile = "gfx/leaders/YGwar/real_HOL_ruud_lubbers.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HOL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_HOL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HOL_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_HOL_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HRZ_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_HRZ_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HRZ_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_HRZ_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HRZ_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_HRZ_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HRZ_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_HRZ_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HRZ_tihomir_blaskic"
+		texturefile = "gfx/leaders/YGwar/real_HRZ_tihomir_blaskic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HUN_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_HUN_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_HUN_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_HUN_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ICE_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_ICE_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ICE_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_ICE_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ICE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_ICE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ICE_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_ICE_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ICE_steingrimur_hermannsson"
+		texturefile = "gfx/leaders/YGwar/real_ICE_steingrimur_hermannsson.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRE_charles_haughey"
+		texturefile = "gfx/leaders/YGwar/real_IRE_charles_haughey.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_IRE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRQ_hussein_rashid"
+		texturefile = "gfx/leaders/YGwar/real_IRQ_hussein_rashid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRQ_izzat_ibrahim_al_douri"
+		texturefile = "gfx/leaders/YGwar/real_IRQ_izzat_ibrahim_al_douri.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRQ_maher_abd_al_rashid"
+		texturefile = "gfx/leaders/YGwar/real_IRQ_maher_abd_al_rashid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRQ_saddam_hussein"
+		texturefile = "gfx/leaders/YGwar/real_IRQ_saddam_hussein.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_IRQ_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_IRQ_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_amnon_lipkin_shahak"
+		texturefile = "gfx/leaders/YGwar/real_ISR_amnon_lipkin_shahak.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_ISR_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_ISR_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_ISR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_yitzhak_mordechai"
+		texturefile = "gfx/leaders/YGwar/real_ISR_yitzhak_mordechai.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ISR_yitzhak_shamir"
+		texturefile = "gfx/leaders/YGwar/real_ISR_yitzhak_shamir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ITA_giulio_andreotti"
+		texturefile = "gfx/leaders/YGwar/real_ITA_giulio_andreotti.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ITA_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_ITA_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ITA_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_ITA_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_JOR_king_hussein"
+		texturefile = "gfx/leaders/YGwar/real_JOR_king_hussein.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_JOR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_JOR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KAZ_nursultan_nazarbayev"
+		texturefile = "gfx/leaders/YGwar/real_KAZ_nursultan_nazarbayev.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KAZ_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_KAZ_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KAZ_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_KAZ_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KAZ_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_KAZ_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KOS_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_KOS_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KOS_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_KOS_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KOS_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_KOS_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KOS_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_KOS_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KOS_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_KOS_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KUW_jaber_al_ahmad"
+		texturefile = "gfx/leaders/YGwar/real_KUW_jaber_al_ahmad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KUW_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_KUW_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KUW_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_KUW_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KYR_askar_akayev"
+		texturefile = "gfx/leaders/YGwar/real_KYR_askar_akayev.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KYR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_KYR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KYR_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_KYR_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_KYR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_KYR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LAT_anatolijs_gorbunovs"
+		texturefile = "gfx/leaders/YGwar/real_LAT_anatolijs_gorbunovs.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LAT_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_LAT_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LAT_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_LAT_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LBA_muammar_gaddafi"
+		texturefile = "gfx/leaders/YGwar/real_LBA_muammar_gaddafi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LBA_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_LBA_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LEB_elias_hrawi"
+		texturefile = "gfx/leaders/YGwar/real_LEB_elias_hrawi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LEB_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_LEB_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LIT_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_LIT_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LIT_vytautas_landsbergis"
+		texturefile = "gfx/leaders/YGwar/real_LIT_vytautas_landsbergis.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LUX_jacques_santer"
+		texturefile = "gfx/leaders/YGwar/real_LUX_jacques_santer.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LUX_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_LUX_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LUX_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_LUX_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_LUX_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_LUX_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MAC_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_MAC_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MAC_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_MAC_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MLI_moussa_traore"
+		texturefile = "gfx/leaders/YGwar/real_MLI_moussa_traore.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MLI_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_MLI_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MLT_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_MLT_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MNT_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_MNT_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MNT_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_MNT_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MNT_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_MNT_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOL_mircea_snegur"
+		texturefile = "gfx/leaders/YGwar/real_MOL_mircea_snegur.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_hosni_benslimane"
+		texturefile = "gfx/leaders/YGwar/real_MOR_hosni_benslimane.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_king_hassan_ii"
+		texturefile = "gfx/leaders/YGwar/real_MOR_king_hassan_ii.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_MOR_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_MOR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_MOR_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MOR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_MOR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MRT_maaouya_ould_taya"
+		texturefile = "gfx/leaders/YGwar/real_MRT_maaouya_ould_taya.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MRT_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_MRT_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_MRT_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_MRT_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NCY_rauf_denktas"
+		texturefile = "gfx/leaders/YGwar/real_NCY_rauf_denktas.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NCY_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_NCY_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NCY_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_NCY_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NGK_leader_1991"
+		texturefile = "gfx/leaders/YGwar/real_NGK_leader_1991.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NGK_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_NGK_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NGK_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_NGK_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NGK_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_NGK_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NGR_ali_saibou"
+		texturefile = "gfx/leaders/YGwar/real_NGR_ali_saibou.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NOR_arne_solli"
+		texturefile = "gfx/leaders/YGwar/real_NOR_arne_solli.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NOR_jan_p_syse"
+		texturefile = "gfx/leaders/YGwar/real_NOR_jan_p_syse.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NOR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_NOR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_NOR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_NOR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_OMA_qaboos_bin_said"
+		texturefile = "gfx/leaders/YGwar/real_OMA_qaboos_bin_said.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_OMA_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_OMA_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAK_asif_nawaz"
+		texturefile = "gfx/leaders/YGwar/real_PAK_asif_nawaz.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAK_benazir_bhutto"
+		texturefile = "gfx/leaders/YGwar/real_PAK_benazir_bhutto.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAK_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_PAK_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAL_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_PAL_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_PAL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PAL_yasser_arafat"
+		texturefile = "gfx/leaders/YGwar/real_PAL_yasser_arafat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_akbar_hashemi_rafsanjani"
+		texturefile = "gfx/leaders/YGwar/real_PER_akbar_hashemi_rafsanjani.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_ali_sayyad_shirazi"
+		texturefile = "gfx/leaders/YGwar/real_PER_ali_sayyad_shirazi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_PER_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_PER_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_PER_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_PER_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PER_yahya_rahim_safavi"
+		texturefile = "gfx/leaders/YGwar/real_PER_yahya_rahim_safavi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_PMR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_PMR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POL_jozef_uzycki"
+		texturefile = "gfx/leaders/YGwar/real_POL_jozef_uzycki.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POL_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_POL_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POL_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_POL_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POL_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_POL_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POL_wojciech_jaruzelski"
+		texturefile = "gfx/leaders/YGwar/real_POL_wojciech_jaruzelski.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POR_anibal_cavaco_silva"
+		texturefile = "gfx/leaders/YGwar/real_POR_anibal_cavaco_silva.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_POR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_POR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_QAT_khalifa_bin_hamad"
+		texturefile = "gfx/leaders/YGwar/real_QAT_khalifa_bin_hamad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_QAT_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_QAT_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_QAT_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_QAT_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ROM_ion_iliescu"
+		texturefile = "gfx/leaders/YGwar/real_ROM_ion_iliescu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ROM_nicolae_militaru"
+		texturefile = "gfx/leaders/YGwar/real_ROM_nicolae_militaru.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ROM_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_ROM_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_ROM_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_ROM_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSB_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_RSB_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSB_radislav_krstic"
+		texturefile = "gfx/leaders/YGwar/real_RSB_radislav_krstic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSB_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_RSB_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSB_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_RSB_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSB_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_RSB_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSK_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_RSK_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSK_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_RSK_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSK_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_RSK_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RSK_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_RSK_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RUS_boris_yeltsin"
+		texturefile = "gfx/leaders/YGwar/real_RUS_boris_yeltsin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RUS_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_RUS_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RUS_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_RUS_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_RUS_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_RUS_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SAU_khalid_bin_sultan"
+		texturefile = "gfx/leaders/YGwar/real_SAU_khalid_bin_sultan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SAU_king_fahd"
+		texturefile = "gfx/leaders/YGwar/real_SAU_king_fahd.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SAU_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_SAU_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SEN_abdou_diouf"
+		texturefile = "gfx/leaders/YGwar/real_SEN_abdou_diouf.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_SER_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_bozidar_delic"
+		texturefile = "gfx/leaders/YGwar/real_SER_bozidar_delic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_nebojsa_pavkovic"
+		texturefile = "gfx/leaders/YGwar/real_SER_nebojsa_pavkovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_SER_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SER_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SER_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SER_vladimir_lazarevic"
+		texturefile = "gfx/leaders/YGwar/real_SER_vladimir_lazarevic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SLO_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_SLO_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SLO_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SLO_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SLO_vladimir_meciar"
+		texturefile = "gfx/leaders/YGwar/real_SLO_vladimir_meciar.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOM_siad_barre"
+		texturefile = "gfx/leaders/YGwar/real_SOM_siad_barre.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOM_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_SOM_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOM_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SOM_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOS_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SOS_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_alexander_lebed"
+		texturefile = "gfx/leaders/YGwar/real_SOV_alexander_lebed.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_boris_gromov"
+		texturefile = "gfx/leaders/YGwar/real_SOV_boris_gromov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_dmitry_yazov"
+		texturefile = "gfx/leaders/YGwar/real_SOV_dmitry_yazov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_mikhail_gorbachev"
+		texturefile = "gfx/leaders/YGwar/real_SOV_mikhail_gorbachev.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SOV_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_valentin_varennikov"
+		texturefile = "gfx/leaders/YGwar/real_SOV_valentin_varennikov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SOV_viktor_samsonov"
+		texturefile = "gfx/leaders/YGwar/real_SOV_viktor_samsonov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SPR_felipe_gonzalez"
+		texturefile = "gfx/leaders/YGwar/real_SPR_felipe_gonzalez.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SPR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SPR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SPR_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_SPR_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SPR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SPR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SUD_omar_al_bashir"
+		texturefile = "gfx/leaders/YGwar/real_SUD_omar_al_bashir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SVN_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_SVN_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SVN_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_SVN_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SVN_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SVN_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SVN_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_SVN_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWE_ingvar_carlsson"
+		texturefile = "gfx/leaders/YGwar/real_SWE_ingvar_carlsson.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWE_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_SWE_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWE_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_SWE_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWE_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SWE_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWE_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_SWE_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWI_arnold_koller"
+		texturefile = "gfx/leaders/YGwar/real_SWI_arnold_koller.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWI_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SWI_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWI_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_SWI_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWI_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_SWI_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SWI_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SWI_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SYR_ali_aslan"
+		texturefile = "gfx/leaders/YGwar/real_SYR_ali_aslan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SYR_hafez_al_assad"
+		texturefile = "gfx/leaders/YGwar/real_SYR_hafez_al_assad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SYR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_SYR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_SYR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_SYR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TAJ_rakhmon_nabiyev"
+		texturefile = "gfx/leaders/YGwar/real_TAJ_rakhmon_nabiyev.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TAJ_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_TAJ_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TMS_saparmurat_niyazov"
+		texturefile = "gfx/leaders/YGwar/real_TMS_saparmurat_niyazov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUN_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_TUN_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUN_zine_el_abidine_ben_ali"
+		texturefile = "gfx/leaders/YGwar/real_TUN_zine_el_abidine_ben_ali.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUR_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_TUR_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_TUR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_TUR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_TUR_turgut_ozal"
+		texturefile = "gfx/leaders/YGwar/real_TUR_turgut_ozal.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UAE_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_UAE_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UAE_zayed_bin_sultan"
+		texturefile = "gfx/leaders/YGwar/real_UAE_zayed_bin_sultan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_kostiantyn_morozov"
+		texturefile = "gfx/leaders/YGwar/real_UKR_kostiantyn_morozov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_leonid_kravchuk"
+		texturefile = "gfx/leaders/YGwar/real_UKR_leonid_kravchuk.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_navy_chief"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_navy_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UKR_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_UKR_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UZB_islam_karimov"
+		texturefile = "gfx/leaders/YGwar/real_UZB_islam_karimov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_UZB_staff_air_chief"
+		texturefile = "gfx/leaders/YGwar/real_UZB_staff_air_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_VOJ_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_VOJ_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_VOJ_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_VOJ_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_WES_mohamed_abdelaziz"
+		texturefile = "gfx/leaders/YGwar/real_WES_mohamed_abdelaziz.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_WES_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_WES_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YEM_ali_abdullah_saleh"
+		texturefile = "gfx/leaders/YGwar/real_YEM_ali_abdullah_saleh.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_YGwar_leader"
+		texturefile = "gfx/leaders/YGwar/real_YUG_YGwar_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_ana_kovac"
+		texturefile = "gfx/leaders/YGwar/real_YUG_ana_kovac.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_andrija_raseta"
+		texturefile = "gfx/leaders/YGwar/real_YUG_andrija_raseta.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_blagoje_adzic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_blagoje_adzic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_dragan_vukic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_dragan_vukic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_dragoljub_ojdanic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_dragoljub_ojdanic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_jelena_ilic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_jelena_ilic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_milos_radic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_milos_radic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_mirko_stankovic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_mirko_stankovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_staff_army_chief"
+		texturefile = "gfx/leaders/YGwar/real_YUG_staff_army_chief.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_staff_diplo_min"
+		texturefile = "gfx/leaders/YGwar/real_YUG_staff_diplo_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_staff_econ_min"
+		texturefile = "gfx/leaders/YGwar/real_YUG_staff_econ_min.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_staff_theorist"
+		texturefile = "gfx/leaders/YGwar/real_YUG_staff_theorist.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_stevan_jovanov"
+		texturefile = "gfx/leaders/YGwar/real_YUG_stevan_jovanov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_vladimir_trifunovic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_vladimir_trifunovic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_YUG_zivota_panic"
+		texturefile = "gfx/leaders/YGwar/real_YUG_zivota_panic.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_air_marshal"
+		texturefile = "gfx/leaders/YGwar/real_archival_air_marshal.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_balkan_army"
+		texturefile = "gfx/leaders/YGwar/real_archival_balkan_army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_civilian_90s"
+		texturefile = "gfx/leaders/YGwar/real_archival_civilian_90s.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_eastern_army"
+		texturefile = "gfx/leaders/YGwar/real_archival_eastern_army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_mena_army"
+		texturefile = "gfx/leaders/YGwar/real_archival_mena_army.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_naval_admiral"
+		texturefile = "gfx/leaders/YGwar/real_archival_naval_admiral.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_real_archival_western_army"
+		texturefile = "gfx/leaders/YGwar/real_archival_western_army.dds"
+	}
+}

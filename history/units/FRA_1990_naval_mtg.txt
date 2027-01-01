@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "Marine Nationale"
+		naval_base = 2829
+		task_force = {
+			name = "Marine Nationale"
+			location = 2829
+			ship = { name = "FS Clemenceau" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = FRA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "FS Foch" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = FRA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "FS Colbert" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = FRA version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "FS Suffren" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Duquesne" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Tourville" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Duguay-Trouin" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS De Grasse" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Georges Leygues" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Dupleix" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Montcalm" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Jean de Vienne" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Primauguet" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS La Motte-Picquet" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Latouche-Tréville" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Cassard" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Jean Bart" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = FRA version_name = "1990 Frigate Class" } } }
+			ship = { name = "FS Rubis" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Saphir" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Casabianca" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Émeraude" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Améthyste" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Agosta" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Bévéziers" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS La Praya" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Ouessant" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "FS Daphné" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = FRA version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

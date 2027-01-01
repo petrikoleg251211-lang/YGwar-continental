@@ -1,0 +1,6 @@
+YGwar_economy_category = {
+	icon = decision_category_generic
+	priority = 70
+	allowed = { always = yes }
+	visible = { has_country_flag = YGwarW_started }
+}

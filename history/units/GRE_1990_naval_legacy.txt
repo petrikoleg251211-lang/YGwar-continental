@@ -1,0 +1,28 @@
+units = {
+	fleet = {
+		name = "Hellenic Navy"
+		naval_base = 4141
+		task_force = {
+			name = "Hellenic Navy"
+			location = 4141
+			ship = { name = "HS Elli" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Limnos" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Themistoklis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Miaoulis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Kanaris" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Kountouriotis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Sachtouris" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Tompazis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Apostolis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Kriezis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Glavkos" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Nirefs" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Triton" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Protefs" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Poseidon" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Amfitriti" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Okeanos" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+			ship = { name = "HS Pontos" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GRE } } }
+		}
+	}
+}

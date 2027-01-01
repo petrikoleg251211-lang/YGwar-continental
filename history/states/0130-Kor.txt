@@ -1,0 +1,19 @@
+state={
+	id=130
+	name="STATE_130"
+	manpower=147953
+	state_category=large_town
+	history={
+		owner = ALB
+		add_core_of = ALB
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 79 3 }
+	}
+	provinces={
+		79 81 105 107 131
+	}
+}

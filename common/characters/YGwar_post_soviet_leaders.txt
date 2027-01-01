@@ -1,0 +1,62 @@
+characters = {
+	PMR_leader_1991 = {
+		name = PMR_leader_1991
+		portraits = {
+			civilian = { large = "GFX_portrait_real_archival_civilian_90s" }
+			army = { large = "GFX_portrait_real_archival_civilian_90s" }
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "2020.1.1"
+			id = -1
+		}
+	}
+	NGK_leader_1991 = {
+		name = NGK_leader_1991
+		portraits = {
+			civilian = { large = "GFX_portrait_real_NGK_leader_1991" }
+			army = { large = "GFX_portrait_real_NGK_leader_1991" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2020.1.1"
+			id = -1
+		}
+	}
+	ABK_leader_1991 = {
+		name = ABK_leader_1991
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ABK_leader_1991" }
+			army = { large = "GFX_portrait_real_ABK_leader_1991" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2020.1.1"
+			id = -1
+		}
+	}
+	SOS_leader_1991 = {
+		name = SOS_leader_1991
+		portraits = {
+			civilian = { large = "GFX_portrait_real_archival_civilian_90s" }
+			army = { large = "GFX_portrait_real_archival_civilian_90s" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2020.1.1"
+			id = -1
+		}
+	}
+	CHE_leader_1991 = {
+		name = CHE_leader_1991
+		portraits = {
+			civilian = { large = "GFX_portrait_real_archival_civilian_90s" }
+			army = { large = "GFX_portrait_real_archival_civilian_90s" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2020.1.1"
+			id = -1
+		}
+	}
+}

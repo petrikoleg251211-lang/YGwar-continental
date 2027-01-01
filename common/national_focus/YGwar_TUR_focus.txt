@@ -1,0 +1,345 @@
+# YGwar - TUR 1990-1999 Continental Major Focus Tree
+focus_tree = {
+	id = TUR_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = TUR }
+	}
+	default = no
+
+	focus = {
+		id = TUR_ozal_strategic_vision
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 140
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = TUR_nato_southern_pillar
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_ozal_strategic_vision }
+		mutually_exclusive = { focus = TUR_neo_ottoman_horizon }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = TUR_nato_southern_bulwark
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+			add_opinion_modifier = { target = GER modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = TUR_neo_ottoman_horizon
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_ozal_strategic_vision }
+		mutually_exclusive = { focus = TUR_nato_southern_pillar }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = TUR_neo_ottoman_vision
+			add_war_support = 0.12
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = TUR_turkic_world_council
+		icon = GFX_goal_generic_improve_relations
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_nato_southern_pillar focus = TUR_neo_ottoman_horizon }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = TUR_turkic_world_bridge
+			add_opinion_modifier = { target = AZR modifier = large_increase }
+			add_opinion_modifier = { target = KAZ modifier = large_increase }
+			add_political_power = 80
+		}
+	}
+
+	focus = {
+		id = TUR_eu_customs_union
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_nato_southern_pillar }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 100
+			add_tech_bonus = { name = tur_eu_ind bonus = 0.5 uses = 2 category = ygwar_ind_cat }
+		}
+	}
+
+	focus = {
+		id = TUR_blue_homeland_doctrine
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_neo_ottoman_horizon }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 40
+			add_war_support = 0.08
+			if = { limit = { country_exists = NCY } give_guarantee = NCY }
+		}
+	}
+
+	focus = {
+		id = TUR_crossroads_great_power
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = TUR_turkic_world_council }
+		prerequisite = { focus = TUR_eu_customs_union focus = TUR_blue_homeland_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = TUR_balkan_and_gulf_watch
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = TUR_bosnian_solidarity_corridor
+		icon = GFX_goal_generic_military_deal
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = TUR_balkan_and_gulf_watch }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = BOS modifier = large_increase }
+			add_opinion_modifier = { target = ALB modifier = large_increase }
+			if = { limit = { country_exists = BOS } give_guarantee = BOS }
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = TUR_gulf_pipeline_blockade
+		icon = GFX_goal_generic_trade
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = TUR_balkan_and_gulf_watch }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 90
+			air_experience = 25
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = TUR_caucasus_energy_corridor
+		icon = GFX_goal_generic_oil_refinery
+		x = 8
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_bosnian_solidarity_corridor }
+		prerequisite = { focus = TUR_gulf_pipeline_blockade }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = TUR } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = TUR_anatolian_tigers_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = TUR_ozal_economic_miracle
+			add_tech_bonus = { name = tur_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+		}
+	}
+
+	focus = {
+		id = TUR_gap_southeast_dams
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_anatolian_tigers_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = TUR } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = TUR } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = TUR_tai_aselsan_defense_base
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_anatolian_tigers_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = TUR } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = TUR_bosphorus_maritime_hub
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_anatolian_tigers_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = TUR is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = TUR_aselsan_electronics_drive
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_gap_southeast_dams }
+		prerequisite = { focus = TUR_tai_aselsan_defense_base }
+		prerequisite = { focus = TUR_bosphorus_maritime_hub }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = tur_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = TUR_tsk_force_2000
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = tur_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = TUR_m60_acv15_armored_corps
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_tsk_force_2000 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = tur_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = TUR_peace_onyx_f16_wings
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_tsk_force_2000 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = tur_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = TUR_yavuz_barbaros_frigates
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = TUR_tsk_force_2000 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = tur_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = TUR_mountain_commando_corps
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_m60_acv15_armored_corps }
+		prerequisite = { focus = TUR_peace_onyx_f16_wings }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = TUR_aselsan_modern_tsk
+			add_manpower = 40000
+		}
+	}
+
+	focus = {
+		id = TUR_integrated_anatolian_radars
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = TUR_peace_onyx_f16_wings }
+		prerequisite = { focus = TUR_yavuz_barbaros_frigates }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = tur_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = TUR_joint_mediterranean_command
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = TUR_mountain_commando_corps }
+		prerequisite = { focus = TUR_integrated_anatolian_radars }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 45
+			air_experience = 40
+			navy_experience = 35
+		}
+	}
+
+}

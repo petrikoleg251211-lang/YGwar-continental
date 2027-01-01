@@ -1,0 +1,20 @@
+state={
+	id=500
+	name="STATE_500"
+	manpower=1438983
+	state_category=large_city
+	history={
+		owner = GER
+		add_core_of = GER
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 3618 10 }
+	}
+	provinces={
+		3618 3669 3700 3704 3757 3776 3794 3816 3820 3877 3898 3909 3923 3930 3940 3954 4003 4046 4070 4074 4097 4113
+	}
+}

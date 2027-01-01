@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_news_event_ygwar_balkans"
+		texturefile = "gfx/event_pictures/news_event_ygwar_balkans.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ygwar_berlin"
+		texturefile = "gfx/event_pictures/news_event_ygwar_berlin.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ygwar_adriatic"
+		texturefile = "gfx/event_pictures/news_event_ygwar_adriatic.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ygwar_gulf"
+		texturefile = "gfx/event_pictures/news_event_ygwar_gulf.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ygwar_kremlin"
+		texturefile = "gfx/event_pictures/news_event_ygwar_kremlin.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ygwar_kosovo"
+		texturefile = "gfx/event_pictures/news_event_ygwar_kosovo.dds"
+	}
+}

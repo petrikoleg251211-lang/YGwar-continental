@@ -1,0 +1,69 @@
+YGwar_economy_category = {
+
+	YGwarW_price_controls = {
+		icon = decision_generic_political_pressure
+		priority = 5
+		allowed = { always = yes }
+		visible = { has_country_flag = YGwarW_started }
+		available = {
+			check_variable = { YGwar_inflation > 14 }
+		}
+		cost = 40
+		days_re_enable = 45
+		complete_effect = {
+			add_to_variable = { YGwar_inflation = -7 } clamp_variable = { var = YGwar_inflation min = 0 max = 100 }
+			add_stability = -0.01
+		}
+	}
+
+	YGwarW_austerity = {
+		icon = decision_generic_political_pressure
+		priority = 5
+		allowed = { always = yes }
+		visible = { has_country_flag = YGwarW_started }
+		available = {
+			check_variable = { YGwar_inflation > 24 }
+		}
+		cost = 60
+		days_re_enable = 90
+		complete_effect = {
+			add_to_variable = { YGwar_inflation = -10 } clamp_variable = { var = YGwar_inflation min = 0 max = 100 }
+			add_stability = -0.03
+		}
+	}
+
+	YGwarW_print_money = {
+		icon = decision_generic_military_pressure
+		priority = 5
+		allowed = { always = yes }
+		visible = { has_country_flag = YGwarW_started }
+		available = {
+			check_variable = { YGwar_inflation < 95 }
+		}
+		days_re_enable = 60
+		complete_effect = {
+			add_to_variable = { YGwar_inflation = 10 } clamp_variable = { var = YGwar_inflation min = 0 max = 100 }
+			add_war_support = 0.02
+			add_stability = 0.02
+		}
+	}
+
+	YGwarW_currency_reform = {
+		icon = decision_generic_political_pressure
+		priority = 5
+		allowed = { always = yes }
+		visible = { has_country_flag = YGwarW_started }
+		available = {
+			check_variable = { YGwar_inflation > 39 }
+			NOT = { has_country_flag = YGwarW_reform_done }
+		}
+		cost = 150
+		complete_effect = {
+			set_variable = { YGwar_inflation = 12 }
+			set_country_flag = YGwarW_reform_done
+			add_stability = 0.05
+			add_political_power = 25
+		}
+	}
+
+}

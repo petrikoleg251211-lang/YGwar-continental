@@ -1,0 +1,23 @@
+state={
+	id=260
+	name="STATE_260"
+	manpower=479933
+	state_category=city
+	resources={
+		steel=28
+	}
+	history={
+		owner = BEL
+		add_core_of = BEL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 737 5 }
+	}
+	provinces={
+		737 751 753 798 812
+	}
+}

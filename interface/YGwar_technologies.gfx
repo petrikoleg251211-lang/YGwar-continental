@@ -1,0 +1,88 @@
+spriteTypes = {
+	spriteType = { name = "GFX_ygwar_techtree_bg" texturefile = "gfx/interface/techtree/ygwar_techtree_bg.dds" }
+	spriteType = { name = "GFX_ygwar_infantry_folder_tab" texturefile = "gfx/interface/techtree/ygwar_infantry_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_armor_folder_tab" texturefile = "gfx/interface/techtree/ygwar_armor_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_artillery_folder_tab" texturefile = "gfx/interface/techtree/ygwar_artillery_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_air_folder_tab" texturefile = "gfx/interface/techtree/ygwar_air_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_navy_folder_tab" texturefile = "gfx/interface/techtree/ygwar_navy_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_electronics_folder_tab" texturefile = "gfx/interface/techtree/ygwar_electronics_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_industry_folder_tab" texturefile = "gfx/interface/techtree/ygwar_industry_folder_tab.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_ygwar_inf_1990_medium" texturefile = "gfx/interface/technologies/ygwar_inf_1990.dds" }
+	spriteType = { name = "GFX_ygwar_inf_1992_medium" texturefile = "gfx/interface/technologies/ygwar_inf_1992.dds" }
+	spriteType = { name = "GFX_ygwar_inf_1995_medium" texturefile = "gfx/interface/technologies/ygwar_inf_1995.dds" }
+	spriteType = { name = "GFX_ygwar_inf_1998_medium" texturefile = "gfx/interface/technologies/ygwar_inf_1998.dds" }
+	spriteType = { name = "GFX_ygwar_at_1990_medium" texturefile = "gfx/interface/technologies/ygwar_at_1990.dds" }
+	spriteType = { name = "GFX_ygwar_at_1994_medium" texturefile = "gfx/interface/technologies/ygwar_at_1994.dds" }
+	spriteType = { name = "GFX_ygwar_aa_1995_medium" texturefile = "gfx/interface/technologies/ygwar_aa_1995.dds" }
+	spriteType = { name = "GFX_ygwar_sf_1991_medium" texturefile = "gfx/interface/technologies/ygwar_sf_1991.dds" }
+	spriteType = { name = "GFX_ygwar_to_doc_1993_medium" texturefile = "gfx/interface/technologies/ygwar_to_doc_1993.dds" }
+	spriteType = { name = "GFX_ygwar_nvg_1996_medium" texturefile = "gfx/interface/technologies/ygwar_nvg_1996.dds" }
+	spriteType = { name = "GFX_ygwar_inf_2000_medium" texturefile = "gfx/interface/technologies/ygwar_inf_2000.dds" }
+	spriteType = { name = "GFX_ygwar_mbt_1990_medium" texturefile = "gfx/interface/technologies/ygwar_mbt_1990.dds" }
+	spriteType = { name = "GFX_ygwar_mbt_1994_medium" texturefile = "gfx/interface/technologies/ygwar_mbt_1994.dds" }
+	spriteType = { name = "GFX_ygwar_mbt_1998_medium" texturefile = "gfx/interface/technologies/ygwar_mbt_1998.dds" }
+	spriteType = { name = "GFX_ygwar_ifv_1990_medium" texturefile = "gfx/interface/technologies/ygwar_ifv_1990.dds" }
+	spriteType = { name = "GFX_ygwar_ifv_1993_medium" texturefile = "gfx/interface/technologies/ygwar_ifv_1993.dds" }
+	spriteType = { name = "GFX_ygwar_ifv_1996_medium" texturefile = "gfx/interface/technologies/ygwar_ifv_1996.dds" }
+	spriteType = { name = "GFX_ygwar_era_1995_medium" texturefile = "gfx/interface/technologies/ygwar_era_1995.dds" }
+	spriteType = { name = "GFX_ygwar_arty_1990_medium" texturefile = "gfx/interface/technologies/ygwar_arty_1990.dds" }
+	spriteType = { name = "GFX_ygwar_arty_1993_medium" texturefile = "gfx/interface/technologies/ygwar_arty_1993.dds" }
+	spriteType = { name = "GFX_ygwar_arty_1995_medium" texturefile = "gfx/interface/technologies/ygwar_arty_1995.dds" }
+	spriteType = { name = "GFX_ygwar_arty_1999_medium" texturefile = "gfx/interface/technologies/ygwar_arty_1999.dds" }
+	spriteType = { name = "GFX_ygwar_mlrs_1991_medium" texturefile = "gfx/interface/technologies/ygwar_mlrs_1991.dds" }
+	spriteType = { name = "GFX_ygwar_mlrs_1996_medium" texturefile = "gfx/interface/technologies/ygwar_mlrs_1996.dds" }
+	spriteType = { name = "GFX_ygwar_air_1990_medium" texturefile = "gfx/interface/technologies/ygwar_air_1990.dds" }
+	spriteType = { name = "GFX_ygwar_air_mig29_1990_medium" texturefile = "gfx/interface/technologies/ygwar_air_mig29_1990.dds" }
+	spriteType = { name = "GFX_ygwar_air_orao_1996_medium" texturefile = "gfx/interface/technologies/ygwar_air_orao_1996.dds" }
+	spriteType = { name = "GFX_ygwar_air_mig29_1997_medium" texturefile = "gfx/interface/technologies/ygwar_air_mig29_1997.dds" }
+	spriteType = { name = "GFX_ygwar_sam_1992_medium" texturefile = "gfx/interface/technologies/ygwar_sam_1992.dds" }
+	spriteType = { name = "GFX_ygwar_sam_1998_medium" texturefile = "gfx/interface/technologies/ygwar_sam_1998.dds" }
+	spriteType = { name = "GFX_ygwar_nav_koncar_1990_medium" texturefile = "gfx/interface/technologies/ygwar_nav_koncar_1990.dds" }
+	spriteType = { name = "GFX_ygwar_nav_kotor_1990_medium" texturefile = "gfx/interface/technologies/ygwar_nav_kotor_1990.dds" }
+	spriteType = { name = "GFX_ygwar_nav_kralj_1995_medium" texturefile = "gfx/interface/technologies/ygwar_nav_kralj_1995.dds" }
+	spriteType = { name = "GFX_ygwar_nav_heroj_1990_medium" texturefile = "gfx/interface/technologies/ygwar_nav_heroj_1990.dds" }
+	spriteType = { name = "GFX_ygwar_nav_sava_1994_medium" texturefile = "gfx/interface/technologies/ygwar_nav_sava_1994.dds" }
+	spriteType = { name = "GFX_ygwar_nav_coastal_1996_medium" texturefile = "gfx/interface/technologies/ygwar_nav_coastal_1996.dds" }
+	spriteType = { name = "GFX_ygwar_comp_1990_medium" texturefile = "gfx/interface/technologies/ygwar_comp_1990.dds" }
+	spriteType = { name = "GFX_ygwar_comp_1993_medium" texturefile = "gfx/interface/technologies/ygwar_comp_1993.dds" }
+	spriteType = { name = "GFX_ygwar_comp_1997_medium" texturefile = "gfx/interface/technologies/ygwar_comp_1997.dds" }
+	spriteType = { name = "GFX_ygwar_radar_1991_medium" texturefile = "gfx/interface/technologies/ygwar_radar_1991.dds" }
+	spriteType = { name = "GFX_ygwar_ew_1995_medium" texturefile = "gfx/interface/technologies/ygwar_ew_1995.dds" }
+	spriteType = { name = "GFX_ygwar_uav_1998_medium" texturefile = "gfx/interface/technologies/ygwar_uav_1998.dds" }
+	spriteType = { name = "GFX_ygwar_ind_1990_medium" texturefile = "gfx/interface/technologies/ygwar_ind_1990.dds" }
+	spriteType = { name = "GFX_ygwar_ind_1993_medium" texturefile = "gfx/interface/technologies/ygwar_ind_1993.dds" }
+	spriteType = { name = "GFX_ygwar_ind_1997_medium" texturefile = "gfx/interface/technologies/ygwar_ind_1997.dds" }
+	spriteType = { name = "GFX_ygwar_constr_1991_medium" texturefile = "gfx/interface/technologies/ygwar_constr_1991.dds" }
+	spriteType = { name = "GFX_ygwar_synth_1994_medium" texturefile = "gfx/interface/technologies/ygwar_synth_1994.dds" }
+	spriteType = { name = "GFX_ygwar_ind_2000_medium" texturefile = "gfx/interface/technologies/ygwar_ind_2000.dds" }
+	spriteType = { name = "GFX_yug_m70_equipment_medium" texturefile = "gfx/interface/technologies/yug_m70_equipment.dds" }
+	spriteType = { name = "GFX_yug_m76_equipment_medium" texturefile = "gfx/interface/technologies/yug_m76_equipment.dds" }
+	spriteType = { name = "GFX_yug_m90_equipment_medium" texturefile = "gfx/interface/technologies/yug_m90_equipment.dds" }
+	spriteType = { name = "GFX_yug_m21_equipment_medium" texturefile = "gfx/interface/technologies/yug_m21_equipment.dds" }
+	spriteType = { name = "GFX_yug_osa_equipment_medium" texturefile = "gfx/interface/technologies/yug_osa_equipment.dds" }
+	spriteType = { name = "GFX_yug_fagot_equipment_medium" texturefile = "gfx/interface/technologies/yug_fagot_equipment.dds" }
+	spriteType = { name = "GFX_yug_strela_equipment_medium" texturefile = "gfx/interface/technologies/yug_strela_equipment.dds" }
+	spriteType = { name = "GFX_yug_igla_equipment_medium" texturefile = "gfx/interface/technologies/yug_igla_equipment.dds" }
+	spriteType = { name = "GFX_yug_2s1_equipment_medium" texturefile = "gfx/interface/technologies/yug_2s1_equipment.dds" }
+	spriteType = { name = "GFX_yug_nora_equipment_medium" texturefile = "gfx/interface/technologies/yug_nora_equipment.dds" }
+	spriteType = { name = "GFX_yug_oganj_equipment_medium" texturefile = "gfx/interface/technologies/yug_oganj_equipment.dds" }
+	spriteType = { name = "GFX_yug_orkan_equipment_medium" texturefile = "gfx/interface/technologies/yug_orkan_equipment.dds" }
+	spriteType = { name = "GFX_yug_bov_equipment_medium" texturefile = "gfx/interface/technologies/yug_bov_equipment.dds" }
+	spriteType = { name = "GFX_yug_m80_equipment_medium" texturefile = "gfx/interface/technologies/yug_m80_equipment.dds" }
+	spriteType = { name = "GFX_yug_m80ab_equipment_medium" texturefile = "gfx/interface/technologies/yug_m80ab_equipment.dds" }
+	spriteType = { name = "GFX_yug_t55_equipment_medium" texturefile = "gfx/interface/technologies/yug_t55_equipment.dds" }
+	spriteType = { name = "GFX_yug_m84_equipment_medium" texturefile = "gfx/interface/technologies/yug_m84_equipment.dds" }
+	spriteType = { name = "GFX_yug_m84a_equipment_medium" texturefile = "gfx/interface/technologies/yug_m84a_equipment.dds" }
+	spriteType = { name = "GFX_yug_degman_equipment_medium" texturefile = "gfx/interface/technologies/yug_degman_equipment.dds" }
+	spriteType = { name = "GFX_yug_mig21_equipment_medium" texturefile = "gfx/interface/technologies/yug_mig21_equipment.dds" }
+	spriteType = { name = "GFX_yug_mig29_equipment_medium" texturefile = "gfx/interface/technologies/yug_mig29_equipment.dds" }
+	spriteType = { name = "GFX_yug_mig29sm_equipment_medium" texturefile = "gfx/interface/technologies/yug_mig29sm_equipment.dds" }
+	spriteType = { name = "GFX_yug_g4_equipment_medium" texturefile = "gfx/interface/technologies/yug_g4_equipment.dds" }
+	spriteType = { name = "GFX_yug_orao_equipment_medium" texturefile = "gfx/interface/technologies/yug_orao_equipment.dds" }
+	spriteType = { name = "GFX_yug_orao_modern_equipment_medium" texturefile = "gfx/interface/technologies/yug_orao_modern_equipment.dds" }
+	spriteType = { name = "GFX_yug_koncar_equipment_medium" texturefile = "gfx/interface/technologies/yug_koncar_equipment.dds" }
+	spriteType = { name = "GFX_yug_kotor_equipment_medium" texturefile = "gfx/interface/technologies/yug_kotor_equipment.dds" }
+	spriteType = { name = "GFX_yug_kralj_equipment_medium" texturefile = "gfx/interface/technologies/yug_kralj_equipment.dds" }
+	spriteType = { name = "GFX_yug_heroj_equipment_medium" texturefile = "gfx/interface/technologies/yug_heroj_equipment.dds" }
+	spriteType = { name = "GFX_yug_sava_equipment_medium" texturefile = "gfx/interface/technologies/yug_sava_equipment.dds" }
+}

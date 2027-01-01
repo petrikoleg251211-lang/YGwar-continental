@@ -1,0 +1,23 @@
+state={
+	id=1165
+	name="STATE_1165"
+	manpower=297044
+	state_category=city
+	history={
+		owner = SPR
+		add_core_of = SPR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			12335 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 12335 5 }
+	}
+	provinces={
+		12335 12390 12435 12595 12624 12659 12681 12686
+	}
+}

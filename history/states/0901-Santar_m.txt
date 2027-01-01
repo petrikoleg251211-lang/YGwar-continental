@@ -1,0 +1,22 @@
+state={
+	id=901
+	name="STATE_901"
+	manpower=282147
+	state_category=large_town
+	history={
+		owner = POR
+		add_core_of = POR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			8579 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 8533 1 }
+	}
+	provinces={
+		8533 8546 8560 8564 8579 8580 8583 8587 8599 8624
+	}
+}

@@ -1,0 +1,258 @@
+characters = {
+    YUG_YGwar_leader = {
+        name = YUG_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    SVN_YGwar_leader = {
+        name = SVN_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_SVN_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = conservatism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    CRO_YGwar_leader = {
+        name = CRO_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_CRO_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = conservatism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    BOS_YGwar_leader = {
+        name = BOS_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_BOS_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    SER_YGwar_leader = {
+        name = SER_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_SER_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    MNT_YGwar_leader = {
+        name = MNT_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_MNT_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    MAC_YGwar_leader = {
+        name = MAC_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_MAC_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    VOJ_YGwar_leader = {
+        name = VOJ_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_VOJ_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = despotism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    KOS_YGwar_leader = {
+        name = KOS_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_KOS_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = conservatism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    RSB_YGwar_leader = {
+        name = RSB_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_RSB_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = fascism_ideology
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    RSK_YGwar_leader = {
+        name = RSK_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_RSK_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = fascism_ideology
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    HRZ_YGwar_leader = {
+        name = HRZ_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_HRZ_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = fascism_ideology
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_dragan_vukic = {
+        name = YUG_dragan_vukic
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_dragan_vukic" }
+    	}
+        country_leader = {
+            ideology = liberalism
+            traits = { popular_figurehead }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_stevan_jovanov = {
+        name = YUG_stevan_jovanov
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_stevan_jovanov" }
+    	}
+        country_leader = {
+            ideology = despotism
+            traits = { dictator }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_milos_radic = {
+        name = YUG_milos_radic
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_milos_radic" }
+    	}
+        country_leader = {
+            ideology = marxism
+            traits = { silent_workhorse }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_ana_kovac = {
+        name = YUG_ana_kovac
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_ana_kovac" }
+    	}
+        country_leader = {
+            ideology = liberalism
+            traits = { political_dancer }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_petar_lazic = {
+        name = YUG_petar_lazic
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_staff_army_chief" }
+    	}
+        country_leader = {
+            ideology = despotism
+            traits = { dictator }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_mirko_stankovic = {
+        name = YUG_mirko_stankovic
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_mirko_stankovic" }
+    	}
+        country_leader = {
+            ideology = conservatism
+            traits = { silent_workhorse }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+
+    YUG_jelena_ilic = {
+        name = YUG_jelena_ilic
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_YUG_jelena_ilic" }
+    	}
+        country_leader = {
+            ideology = conservatism
+            traits = { political_dancer }
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    ALB_YGwar_leader = {
+        name = ALB_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_ALB_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = stalinism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    HUN_YGwar_leader = {
+        name = HUN_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_HUN_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = liberalism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+    BUL_YGwar_leader = {
+        name = BUL_YGwar_leader
+    	portraits = {
+    		civilian = { large = "GFX_portrait_real_BUL_YGwar_leader" }
+    	}
+        country_leader = {
+            ideology = marxism
+            expire = "2100.1.1"
+            id = -1
+        }
+    }
+}

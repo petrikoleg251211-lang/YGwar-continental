@@ -1,0 +1,22 @@
+state={
+	id=577
+	name="STATE_577"
+	manpower=267135
+	state_category=large_town
+	history={
+		owner = IRE
+		add_core_of = IRE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			4991 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 4991 1 }
+	}
+	provinces={
+		4991 4992 4993 4994 5002 5003 5015 5024 5029 5034 5046
+	}
+}

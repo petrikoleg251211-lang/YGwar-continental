@@ -1,0 +1,73 @@
+strategic_region={
+	id=66
+	name="STRATEGICREGION_66"
+	naval_terrain=water_deep_ocean
+	provinces={ 14998 15005 15029 15035 15038 15066 15098 15115 15117 15122 15127 15200 15203 15205 15214 15219 15290 15316 15327 15375 15391 15394 15396 15408 15417 15418 15458 15464 15468 15487 15494 15603 15632 15648 15660 15677 15704 15707 15750 15753 15756 15773 15796 15805 15846 15859 15876 15887 15902 15910 15925 15941 15946 16015 16053 16063 16101 16109 16135 16138 16144 16182 16198 16215 16221 16231 16234 16255 16285 16318 16344 16355 16379 16386 16457 16486 16523 16526 16609 16618 16630 16651 16653 16678 16729 16757 16759 16767 16788 16800 16809 16832 16849 16865 16869 16878 16896 16900 16945 16948 16973 16980 16981 16993 16998 17019 17057 17063 17087 17103 17106 17149 17153 17171 17180 17197 17203 17210 17220 17234 17235 17236 17248 17258 17270 17292 17306 17311 17312 17318 17341 17356 17385 17411 17440 17444 17450 17471 17478 17480 17491 17537 }
+	weather={
+		period={
+			between={ 0.0 27.1 }
+			temperature={ 2.3 14.8 }
+			no_phenomenon=0.626
+			rain_light=0.311
+			rain_heavy=0.063
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.124
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.2 30.4 }
+			temperature={ 8.0 22.5 }
+			no_phenomenon=0.827
+			rain_light=0.173
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 30.7 }
+			temperature={ 19.9 29.2 }
+			no_phenomenon=0.913
+			rain_light=0.040
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.047
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.10 }
+			temperature={ 11.3 26.2 }
+			no_phenomenon=0.766
+			rain_light=0.217
+			rain_heavy=0.017
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ 5.6 16.3 }
+			no_phenomenon=0.501
+			rain_light=0.395
+			rain_heavy=0.104
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.158
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

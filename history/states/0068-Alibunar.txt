@@ -1,0 +1,24 @@
+state={
+	id=68
+	name="STATE_68"
+	manpower=82842
+	state_category=large_town
+	resources={
+		oil=8
+		rubber=6
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = VOJ
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 14879 3 }
+	}
+	provinces={
+		14820 14832 14836 14879 14883 14894 14903 14910 14918
+	}
+}

@@ -1,0 +1,26 @@
+state={
+	id=986
+	name="STATE_986"
+	manpower=1715727
+	state_category=metropolis
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			9356 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 9307 15 }
+		victory_points = { 9356 5 }
+	}
+	provinces={
+		9307 9356 9460 9463 9489 9497 9499 9504 9532 9537 9551 9559 9575 9584 9595 9610 9634 9649 9693 9882 9960 9965 10026 10092 10165 10215 10286 10330 10351 10574 10864 10871 11489 11563 11580 11596
+	}
+}

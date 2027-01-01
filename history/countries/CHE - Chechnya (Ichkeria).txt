@@ -1,0 +1,36 @@
+capital = 1036
+set_research_slots = 2
+set_stability = 0.55
+set_war_support = 0.70
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1990.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 15
+	communism = 35
+	neutrality = 45
+	fascism = 5
+}
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	gw_artillery = 1
+	ygwar_inf_1990 = 1
+	ygwar_arty_1990 = 1
+	ygwar_ind_1990 = 1
+}
+recruit_character = CHE_leader_1991
+
+# --- YGWAR_ALL97_STAFF_START ---
+recruit_character = CHE_staff_army_chief
+recruit_character = CHE_staff_air_chief
+recruit_character = CHE_staff_navy_chief
+recruit_character = CHE_staff_econ_min
+recruit_character = CHE_staff_diplo_min
+recruit_character = CHE_staff_theorist
+# --- YGWAR_ALL97_STAFF_END ---

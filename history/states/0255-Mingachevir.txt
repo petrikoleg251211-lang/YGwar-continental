@@ -1,0 +1,21 @@
+state={
+	id=255
+	name="STATE_255"
+	manpower=730009
+	state_category=city
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = AZR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 660 5 }
+	}
+	provinces={
+		660 665 667 670 678 681 684 686 695 698 703 704 705 714 723 728
+	}
+}

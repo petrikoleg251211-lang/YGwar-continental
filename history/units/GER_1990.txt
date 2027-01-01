@@ -1,0 +1,238 @@
+# GER_1990 — Historical 1990 Order of Battle for YGwar Continental Map
+
+division_template = {
+	name = "Bundeswehr Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Bundeswehr Motorized Division"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Bundeswehr Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Bundeswehr Infantry Division"
+		location = 4138
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Bundeswehr Infantry Division"
+		location = 3614
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Bundeswehr Infantry Division"
+		location = 3613
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Bundeswehr Infantry Division"
+		location = 3612
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Bundeswehr Infantry Division"
+		location = 3611
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Bundeswehr Infantry Division"
+		location = 3610
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Bundeswehr Infantry Division"
+		location = 3609
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Bundeswehr Infantry Division"
+		location = 3636
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Bundeswehr Infantry Division"
+		location = 3635
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Bundeswehr Infantry Division"
+		location = 3632
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "11. Bundeswehr Infantry Division"
+		location = 3631
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "12. Bundeswehr Infantry Division"
+		location = 3630
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "13. Bundeswehr Infantry Division"
+		location = 3626
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "14. Bundeswehr Infantry Division"
+		location = 3625
+		division_template = "Bundeswehr Infantry Division"
+		start_experience_factor = 0.30
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Bundeswehr Motorized Division"
+		location = 3623
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Bundeswehr Motorized Division"
+		location = 3619
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "3. Bundeswehr Motorized Division"
+		location = 3618
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "4. Bundeswehr Motorized Division"
+		location = 3617
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "5. Bundeswehr Motorized Division"
+		location = 3808
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "6. Bundeswehr Motorized Division"
+		location = 3719
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "7. Bundeswehr Motorized Division"
+		location = 3699
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "8. Bundeswehr Motorized Division"
+		location = 3698
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "9. Bundeswehr Motorized Division"
+		location = 3693
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "10. Bundeswehr Motorized Division"
+		location = 3686
+		division_template = "Bundeswehr Motorized Division"
+		start_experience_factor = 0.35
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "1. Bundeswehr Mountain Brigade"
+		location = 3685
+		division_template = "Bundeswehr Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+	division = {
+		name = "2. Bundeswehr Mountain Brigade"
+		location = 3674
+		division_template = "Bundeswehr Mountain Brigade"
+		start_experience_factor = 0.40
+		start_equipment_factor = 0.90
+	}
+}

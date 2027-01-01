@@ -1,0 +1,35 @@
+music = {
+	name = "maintheme"
+	file = "maintheme.ogg"
+	volume = 0.72
+}
+
+music = {
+	name = "ygwar_adriatic_fog"
+	file = "ygwar_adriatic_fog.ogg"
+	volume = 0.72
+}
+
+music = {
+	name = "ygwar_belgrade_twilight"
+	file = "ygwar_belgrade_twilight.ogg"
+	volume = 0.72
+}
+
+music = {
+	name = "ygwar_sarajevo_siege"
+	file = "ygwar_sarajevo_siege.ogg"
+	volume = 0.72
+}
+
+music = {
+	name = "ygwar_operation_storm"
+	file = "ygwar_operation_storm.ogg"
+	volume = 0.72
+}
+
+music = {
+	name = "ygwar_gulf_horizon"
+	file = "ygwar_gulf_horizon.ogg"
+	volume = 0.72
+}

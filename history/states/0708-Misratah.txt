@@ -1,0 +1,26 @@
+state={
+	id=708
+	name="STATE_708"
+	manpower=238346
+	state_category=large_city
+	resources={
+		steel=10
+	}
+	history={
+		owner = LBA
+		add_core_of = LBA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			6084 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6084 10 }
+	}
+	provinces={
+		6084 6097 6167 6173 6180 6243 6265
+	}
+}

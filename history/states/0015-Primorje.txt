@@ -1,0 +1,22 @@
+state={
+	id=15
+	name="STATE_15"
+	manpower=33602
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MNT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			6755 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6755 3 }
+	}
+	provinces={
+		6696 6699 6701 6706 6736 6753 6755
+	}
+}

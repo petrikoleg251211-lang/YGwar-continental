@@ -1,0 +1,224 @@
+# YGwar - LBA_focus_tree (1990-2000)
+focus_tree = {
+	id = LBA_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = LBA }
+	}
+	default = no
+
+	focus = {
+		id = LBA_course_1990
+		icon = GFX_goal_generic_national_unity
+		x = 2
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 140
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = LBA_path_a
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_course_1990 }
+		mutually_exclusive = { focus = LBA_path_b }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = LBA_spirit_a
+			add_stability = 0.06
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = LBA_path_b
+		icon = GFX_goal_generic_territory_or_war
+		x = 3
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_course_1990 }
+		mutually_exclusive = { focus = LBA_path_a }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = LBA_spirit_b
+			add_war_support = 0.10
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = LBA_diplomacy_90s
+		icon = GFX_goal_generic_alliance
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = LBA_path_a focus = LBA_path_b }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = LBA_econ_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 7
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = LBA_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = LBA_civ_boom
+		icon = GFX_goal_generic_production2
+		x = 6
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_econ_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = LBA } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = LBA_mil_vpk
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 8
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_econ_plan }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = LBA } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = LBA_infra_energy
+		icon = GFX_goal_generic_oil_refinery
+		x = 7
+		y = 2
+		cost = 7
+		prerequisite = { focus = LBA_civ_boom }
+		prerequisite = { focus = LBA_mil_vpk }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = LBA } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_tech_bonus = { name = LBA_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+		}
+	}
+
+	focus = {
+		id = LBA_army_90s
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 12
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = LBA_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = LBA_armor_corps
+		icon = GFX_goal_generic_army_tanks
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_army_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = LBA_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = LBA_air_wings
+		icon = GFX_goal_generic_air_fighter
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_army_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = LBA_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = LBA_navy_coastal
+		icon = GFX_goal_generic_build_navy
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = LBA_army_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = LBA_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = LBA_special_ops
+		icon = GFX_goal_generic_special_forces
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = { focus = LBA_armor_corps }
+		prerequisite = { focus = LBA_air_wings }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 30
+			add_manpower = 30000
+		}
+	}
+
+	focus = {
+		id = LBA_radar_c4i
+		icon = GFX_goal_generic_radar
+		x = 14
+		y = 2
+		cost = 7
+		prerequisite = { focus = LBA_air_wings }
+		prerequisite = { focus = LBA_navy_coastal }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = LBA_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = LBA_doctrine_2000
+		icon = GFX_goal_generic_army_doctrines
+		x = 13
+		y = 3
+		cost = 8
+		prerequisite = { focus = LBA_special_ops }
+		prerequisite = { focus = LBA_radar_c4i }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			air_experience = 30
+			navy_experience = 25
+		}
+	}
+
+}

@@ -1,0 +1,23 @@
+state={
+	id=288
+	name="STATE_288"
+	manpower=597432
+	state_category=large_city
+	resources={
+		steel=34
+	}
+	history={
+		owner = CZE
+		add_core_of = CZE
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 1743 10 }
+	}
+	provinces={
+		1743 1751 1756 1757 1760 1771 1786 1788 1790 1821 1843 1849 1855 1862
+	}
+}

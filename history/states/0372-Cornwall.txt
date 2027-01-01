@@ -1,0 +1,25 @@
+state={
+	id=372
+	name="STATE_372"
+	manpower=205442
+	state_category=large_town
+	resources={
+		tungsten=12
+	}
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			2482 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2482 1 }
+	}
+	provinces={
+		2482 2507 2543 2552 2574 2608
+	}
+}

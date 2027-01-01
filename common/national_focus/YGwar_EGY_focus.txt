@@ -1,0 +1,280 @@
+# YGwar - EGY 1990-1999 National Focus Tree
+focus_tree = {
+	id = EGY_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = EGY }
+	}
+	default = no
+
+	focus = {
+		id = EGY_cairo_regional_anchor
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = EGY_gulf_coalition_diplomacy
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_cairo_regional_anchor }
+		mutually_exclusive = { focus = EGY_pan_arab_nile_power }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = EGY_cairo_arab_leadership
+			add_opinion_modifier = { target = SAU modifier = large_increase }
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = EGY_pan_arab_nile_power
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_cairo_regional_anchor }
+		mutually_exclusive = { focus = EGY_gulf_coalition_diplomacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = EGY_nile_regional_deterrence
+			add_war_support = 0.12
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = EGY_mediterranean_partnership
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = EGY_gulf_coalition_diplomacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+			add_opinion_modifier = { target = ITA modifier = large_increase }
+			add_political_power = 90
+		}
+	}
+
+	focus = {
+		id = EGY_suez_canal_authority
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = EGY_gulf_coalition_diplomacy focus = EGY_pan_arab_nile_power }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = EGY_suez_maritime_revenues
+			navy_experience = 30
+		}
+	}
+
+	focus = {
+		id = EGY_secure_upper_nile
+		icon = GFX_goal_generic_position_armies
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = EGY_pan_arab_nile_power }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 30
+			add_manpower = 60000
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = EGY_pillar_of_middle_east_2000
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = EGY_suez_canal_authority }
+		prerequisite = { focus = EGY_mediterranean_partnership focus = EGY_secure_upper_nile }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = EGY_desert_shield_expedition
+		icon = GFX_goal_generic_army_tanks
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_political_power = 70
+		}
+	}
+
+	focus = {
+		id = EGY_bosnia_peacekeeping_contingent
+		icon = GFX_goal_generic_military_deal
+		x = 8
+		y = 1
+		cost = 6
+		prerequisite = { focus = EGY_desert_shield_expedition }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 75
+			if = { limit = { country_exists = BOS } add_opinion_modifier = { target = BOS modifier = large_increase } }
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = EGY_economic_reform_ersap
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = egy_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = EGY_factory_200_abrams_plant
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_economic_reform_ersap }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = EGY } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = EGY_sinai_gulf_suez_oil
+		icon = GFX_goal_generic_oil_refinery
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_economic_reform_ersap }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = EGY } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = EGY_alexandria_red_sea_ports
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_economic_reform_ersap }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = EGY is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = EGY } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = EGY_modernize_egyptian_army
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = egy_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = EGY_m1a1_abrams_corps
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_modernize_egyptian_army }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = egy_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = EGY_eaf_f16_mirage2000
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_modernize_egyptian_army }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = egy_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = EGY_two_seas_navy
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = EGY_modernize_egyptian_army }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = egy_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = EGY_saaka_commandos_ad
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = EGY_m1a1_abrams_corps }
+		prerequisite = { focus = EGY_eaf_f16_mirage2000 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = EGY_modern_egyptian_army_90s
+			add_manpower = 40000
+		}
+	}
+
+	focus = {
+		id = EGY_integrated_radar_shield
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = EGY_eaf_f16_mirage2000 }
+		prerequisite = { focus = EGY_two_seas_navy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = egy_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+}

@@ -1,0 +1,18 @@
+state={
+	id=299
+	name="STATE_299"
+	manpower=151891
+	state_category=town
+	history={
+		owner = CZE
+		add_core_of = CZE
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 1764 1 }
+	}
+	provinces={
+		1764 1773 1793 1818 1829 1832
+	}
+}

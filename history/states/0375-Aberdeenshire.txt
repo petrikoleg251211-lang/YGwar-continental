@@ -1,0 +1,24 @@
+state={
+	id=375
+	name="STATE_375"
+	manpower=80516
+	state_category=town
+	resources={
+		oil=32
+	}
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			2581 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2581 1 }
+	}
+	provinces={
+		2306 2307 2581 2590 2612 2631
+	}
+}

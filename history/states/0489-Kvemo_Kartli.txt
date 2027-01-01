@@ -1,0 +1,25 @@
+state={
+	id=489
+	name="STATE_489"
+	manpower=904658
+	state_category=metropolis
+	resources={
+		steel=14
+		chromium=8
+	}
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = GEO
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 3560 15 }
+	}
+	provinces={
+		3560 3563 3569 3585 3591 3594 3605
+	}
+}

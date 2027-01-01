@@ -1,0 +1,19 @@
+state={
+	id=60
+	name="STATE_60"
+	manpower=62395
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SVN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 12885 3 }
+	}
+	provinces={
+		12885 12911 12918 12923 12930 12935 12949 12951 12952 12988
+	}
+}

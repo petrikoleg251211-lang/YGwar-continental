@@ -1,0 +1,23 @@
+state={
+	id=782
+	name="STATE_782"
+	manpower=175064
+	state_category=city
+	history={
+		owner = NCY
+		add_core_of = NCY
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			7106 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7106 10 }
+	}
+	provinces={
+		7106 7107 7108 7109
+	}
+}

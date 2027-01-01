@@ -1,0 +1,25 @@
+# YGwar continental strait and canal adjacency rules
+adjacency_rule = {
+	name = "BOSPHORUS_STRAIT"
+	contested = { army = no navy = no submarine = no trade = yes }
+	enemy = { army = no navy = no submarine = no trade = no }
+	friend = { army = yes navy = yes submarine = yes trade = yes }
+	neutral = { army = no navy = yes submarine = yes trade = yes }
+	icon = 0
+}
+adjacency_rule = {
+	name = "SUEZ_CANAL"
+	contested = { army = no navy = no submarine = no trade = no }
+	enemy = { army = no navy = no submarine = no trade = no }
+	friend = { army = yes navy = yes submarine = yes trade = yes }
+	neutral = { army = no navy = yes submarine = yes trade = yes }
+	icon = 0
+}
+adjacency_rule = {
+	name = "GIBRALTAR_STRAIT"
+	contested = { army = no navy = yes submarine = yes trade = yes }
+	enemy = { army = no navy = no submarine = yes trade = no }
+	friend = { army = yes navy = yes submarine = yes trade = yes }
+	neutral = { army = no navy = yes submarine = yes trade = yes }
+	icon = 0
+}

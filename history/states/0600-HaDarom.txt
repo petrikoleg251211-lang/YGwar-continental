@@ -1,0 +1,24 @@
+state={
+	id=600
+	name="STATE_600"
+	manpower=653871
+	state_category=city
+	history={
+		owner = ISR
+		add_core_of = ISR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			5231 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 5231 10 }
+		victory_points = { 5233 5 }
+	}
+	provinces={
+		5231 5233 5238 5240 5244 5245 5246
+	}
+}

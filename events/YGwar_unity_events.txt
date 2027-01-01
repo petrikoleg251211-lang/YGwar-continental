@@ -1,0 +1,139 @@
+add_namespace = YGwarU
+
+# 1. April 1990 — Multi-Party Republic Elections
+country_event = {
+	id = YGwarU.1
+	title = YGwarU.1.t
+	desc = YGwarU.1.d
+	picture = GFX_news_event_ygwar_balkans
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1990.4.22
+	}
+	mean_time_to_happen = { days = 3 }
+
+	option = {
+		name = YGwarU.1.a
+		ai_chance = { factor = 80 }
+		add_to_variable = { federation_cohesion = -14 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		set_country_flag = YGwar_branch_force
+		add_ideas = YUG_forceful_suppression_doctrine
+	}
+	option = {
+		name = YGwarU.1.b
+		ai_chance = { factor = 20 }
+		add_to_variable = { federation_cohesion = 8 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		set_country_flag = YGwar_branch_self_det
+		add_ideas = YUG_self_determination_doctrine
+		add_political_power = -60
+	}
+}
+
+# 2. Threshold <60: Mass Rallies & Strikes Across the Republics
+country_event = {
+	id = YGwarU.2
+	title = YGwarU.2.t
+	desc = YGwarU.2.d
+	picture = GFX_news_event_ygwar_balkans
+	is_triggered_only = yes
+
+	option = {
+		name = YGwarU.2.a
+		ai_chance = { factor = 75 }
+		add_stability = -0.05
+		add_to_variable = { federation_cohesion = -8 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		add_to_variable = { militia_loyalty = 6 }
+		clamp_variable = { var = militia_loyalty min = 0 max = 100 }
+	}
+	option = {
+		name = YGwarU.2.b
+		ai_chance = { factor = 25 }
+		add_political_power = -75
+		add_to_variable = { federation_cohesion = 6 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+	}
+}
+
+# 3. Threshold <45: Wave of Conscript Desertion from JNA
+country_event = {
+	id = YGwarU.3
+	title = YGwarU.3.t
+	desc = YGwarU.3.d
+	picture = GFX_news_event_ygwar_balkans
+	is_triggered_only = yes
+
+	option = {
+		name = YGwarU.3.a
+		ai_chance = { factor = 80 }
+		add_manpower = -35000
+		add_to_variable = { militia_loyalty = -12 }
+		clamp_variable = { var = militia_loyalty min = 0 max = 100 }
+		add_to_variable = { federation_cohesion = -8 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+	}
+	option = {
+		name = YGwarU.3.b
+		ai_chance = { factor = 20 }
+		add_manpower = -50000
+		add_political_power = -50
+		add_to_variable = { federation_cohesion = 5 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+	}
+}
+
+# 4. Threshold <25: Critical Collapse of Federal Authority
+country_event = {
+	id = YGwarU.4
+	title = YGwarU.4.t
+	desc = YGwarU.4.d
+	picture = GFX_news_event_ygwar_balkans
+	is_triggered_only = yes
+
+	option = {
+		name = YGwarU.4.a
+		ai_chance = { factor = 85 }
+		add_stability = -0.10
+		add_war_support = 0.10
+		set_country_flag = YGwar_unity_critical_collapse
+	}
+	option = {
+		name = YGwarU.4.b
+		ai_chance = { factor = 15 }
+		set_country_flag = YGwar_peaceful_dissolution_path
+		add_stability = 0.05
+		add_political_power = -100
+	}
+}
+
+# 5. External Diplomatic Pressure (EC Troika & Western Ultimatum)
+country_event = {
+	id = YGwarU.5
+	title = YGwarU.5.t
+	desc = YGwarU.5.d
+	picture = GFX_news_event_ygwar_berlin
+	fire_only_once = yes
+	trigger = {
+		tag = YUG
+		date > 1991.5.15
+	}
+	mean_time_to_happen = { days = 5 }
+
+	option = {
+		name = YGwarU.5.a
+		ai_chance = { factor = 80 }
+		add_to_variable = { federation_cohesion = -10 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		add_war_support = 0.06
+	}
+	option = {
+		name = YGwarU.5.b
+		ai_chance = { factor = 20 }
+		add_to_variable = { federation_cohesion = 6 }
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+		add_political_power = -60
+	}
+}

@@ -1,0 +1,29 @@
+state={
+	id=561
+	name="STATE_561"
+	manpower=1573195
+	state_category=metropolis
+	resources={
+		oil=10
+		rubber=18
+	}
+	history={
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			4563 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 4561 15 }
+		victory_points = { 4563 5 }
+	}
+	provinces={
+		4561 4563 4582 4583 4584 4596 4599 4600 4631 4637 4650 4655
+	}
+}

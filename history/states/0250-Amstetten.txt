@@ -1,0 +1,19 @@
+state={
+	id=250
+	name="STATE_250"
+	manpower=203089
+	state_category=large_town
+	history={
+		owner = AUS
+		add_core_of = AUS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 566 1 }
+	}
+	provinces={
+		566 588 633 637 638 641 645 655
+	}
+}

@@ -1,0 +1,26 @@
+state={
+	id=38
+	name="STATE_38"
+	manpower=57111
+	state_category=town
+	resources={
+		aluminium=8
+		steel=10
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MNT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			6691 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6691 3 }
+	}
+	provinces={
+		6690 6691 6702 6707 6713 6715 6719 6733 6737 6738 6744
+	}
+}

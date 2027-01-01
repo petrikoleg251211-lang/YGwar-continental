@@ -1,0 +1,73 @@
+strategic_region={
+	id=70
+	name="STRATEGICREGION_70"
+	naval_terrain=water_fjords
+	provinces={ 15008 15011 15025 15030 15044 15070 15093 15107 15148 15164 15175 15178 15189 15197 15208 15213 15217 15232 15244 15252 15261 15284 15344 15356 15366 15382 15421 15459 15473 15480 15481 15491 15503 15549 15568 15575 15576 15590 15596 15618 15639 15653 15655 15678 15682 15686 15691 15694 15725 15746 15761 15765 15772 15800 15817 15827 15829 15830 15847 15900 15909 15943 15964 15976 15995 16017 16019 16025 16042 16050 16057 16069 16078 16093 16096 16098 16113 16120 16131 16133 16146 16197 16227 16233 16241 16275 16284 16291 16330 16331 16334 16342 16378 16387 16398 16417 16459 16475 16476 16489 16494 16504 16528 16546 16556 16560 16567 16571 16579 16619 16623 16625 16639 16706 16712 16715 16760 16780 16782 16795 16806 16820 16902 16927 16982 16991 16997 17003 17014 17041 17075 17082 17084 17086 17093 17096 17108 17110 17122 17123 17131 17139 17140 17146 17156 17168 17219 17253 17254 17261 17313 17340 17386 17389 17406 17416 17422 17442 17468 17479 17489 17526 17565 }
+	weather={
+		period={
+			between={ 0.0 27.1 }
+			temperature={ -19.6 -0.9 }
+			no_phenomenon=0.439
+			rain_light=0.111
+			rain_heavy=0.000
+			snow=0.450
+			blizzard=0.134
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.100
+		}
+		period={
+			between={ 0.2 30.4 }
+			temperature={ -10.5 5.2 }
+			no_phenomenon=0.620
+			rain_light=0.106
+			rain_heavy=0.000
+			snow=0.274
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.100
+		}
+		period={
+			between={ 0.5 30.7 }
+			temperature={ -3.6 16.6 }
+			no_phenomenon=0.787
+			rain_light=0.203
+			rain_heavy=0.010
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.081
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.10 }
+			temperature={ -7.0 9.8 }
+			no_phenomenon=0.712
+			rain_light=0.198
+			rain_heavy=0.008
+			snow=0.082
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.079
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ -13.6 -1.0 }
+			no_phenomenon=0.416
+			rain_light=0.134
+			rain_heavy=0.000
+			snow=0.450
+			blizzard=0.063
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.100
+		}
+	}
+}

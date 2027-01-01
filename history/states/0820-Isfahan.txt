@@ -1,0 +1,26 @@
+state={
+	id=820
+	name="STATE_820"
+	manpower=2845295
+	state_category=metropolis
+	resources={
+		steel=24
+	}
+	history={
+		owner = PER
+		add_core_of = PER
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 7384 15 }
+		victory_points = { 7406 5 }
+		victory_points = { 7416 5 }
+		victory_points = { 7953 5 }
+	}
+	provinces={
+		7384 7406 7416 7426 7441 7461 7492 7506 7510 7546 7593 7612 7615 7623 7643 7652 7664 7671 7673 7685 7711 7764 7791 7796 7800 7813 7815 7845 7882 7903 7953 8036 8046
+	}
+}

@@ -1,0 +1,28 @@
+state={
+	id=1272
+	name="STATE_1272"
+	manpower=2357820
+	state_category=megalopolis
+	resources={
+		rubber=8
+	}
+	history={
+		owner = TUR
+		add_core_of = TUR
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 2
+			dockyard = 1
+			air_base = 5
+			13446 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 13446 25 }
+		victory_points = { 13574 5 }
+	}
+	provinces={
+		13446 13555 13559 13567 13574 13582 13591 13595 13624 13636 13642 13646 13685 13704 13728 13763 13772 13806 13827 13946 13983 14036
+	}
+}

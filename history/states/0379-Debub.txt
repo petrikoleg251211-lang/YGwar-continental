@@ -1,0 +1,25 @@
+state={
+	id=379
+	name="STATE_379"
+	manpower=1754077
+	state_category=large_city
+	history={
+		owner = ETH
+		add_core_of = ETH
+		add_core_of = ERI
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			2662 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2659 10 }
+	}
+	provinces={
+		2659 2662 2663 2664 2666 2667 2668 2670 2674 2678 2681 2682 2683
+	}
+}

@@ -1,0 +1,15 @@
+units = {
+	fleet = {
+		name = "Algerian National Navy"
+		naval_base = 136
+		task_force = {
+			name = "Algerian National Navy"
+			location = 136
+			ship = { name = "Mourad Rais" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ALG version_name = "1990 Frigate Class" } } }
+			ship = { name = "Rais Kellich" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ALG version_name = "1990 Frigate Class" } } }
+			ship = { name = "Rais Korfo" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ALG version_name = "1990 Frigate Class" } } }
+			ship = { name = "Rais Hadj Mubarek" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALG version_name = "1990 Attack Submarine" } } }
+			ship = { name = "El Hadj Slimane" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ALG version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

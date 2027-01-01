@@ -1,0 +1,91 @@
+capital = 1110
+set_research_slots = 3
+set_stability = 0.65
+set_war_support = 0.25
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1988.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	democratic = 15
+	communism = 10
+	fascism = 5
+	neutrality = 70
+}
+
+# --- YGWAR_CONTINENTAL_ROSTER_START ---
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	motorised_infantry = 1
+	tech_mountaineers = 1
+}
+recruit_character = SAU_king_fahd
+recruit_character = SAU_khalid_bin_sultan
+recruit_character = SAU_mohammed_al_hammad
+oob = "SAU_1990"
+
+# --- YGWAR_1990_TECH_START ---
+set_technology = {
+	ygwar_inf_1990 = 1
+	ygwar_ind_1990 = 1
+	ygwar_at_1990 = 1
+	ygwar_mbt_1990 = 1
+	ygwar_arty_1990 = 1
+	ygwar_air_1990 = 1
+	ygwar_comp_1990 = 1
+}
+
+# --- YGWAR_AIR_NAVY_1990_START ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		iw_small_airframe = 1
+		iw_medium_airframe = 1
+		aa_lmg = 1
+		engines_1 = 1
+		early_bombs = 1
+	}
+	create_equipment_variant = {
+		name = "1990 Multirole Fighter"
+		type = small_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_1_1x
+		}
+	}
+	create_equipment_variant = {
+		name = "1990 Strike Aircraft"
+		type = medium_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = medium_bomb_bay
+			engine_type_slot = engine_1_2x
+		}
+	}
+	set_air_oob = "SAU_1990_air_bba"
+}
+else = {
+	set_technology = {
+		early_fighter = 1
+		early_bomber = 1
+	}
+	set_air_oob = "SAU_1990_air_legacy"
+}
+# --- YGWAR_AIR_NAVY_1990_END ---
+
+# --- YGWAR_ALL97_STAFF_START ---
+recruit_character = SAU_staff_army_chief
+recruit_character = SAU_staff_air_chief
+recruit_character = SAU_staff_navy_chief
+recruit_character = SAU_staff_econ_min
+recruit_character = SAU_staff_diplo_min
+recruit_character = SAU_staff_theorist
+# --- YGWAR_ALL97_STAFF_END ---

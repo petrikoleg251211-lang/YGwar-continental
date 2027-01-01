@@ -1,0 +1,172 @@
+YGwar_diplo_econ_cat = {
+	# 1. International Recognition
+	YGwar_seek_international_recognition = {
+		icon = generic_political_discourse
+		priority = 20
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { tag = YUG }
+			NOT = { has_idea = YGwar_internationally_recognized }
+		}
+		cost = 75
+		fire_only_once = yes
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			add_ideas = YGwar_internationally_recognized
+			add_opinion_modifier = { target = GER modifier = large_increase }
+			add_opinion_modifier = { target = ENG modifier = medium_increase }
+			add_opinion_modifier = { target = FRA modifier = medium_increase }
+			add_political_power = 50
+		}
+	}
+
+	# 2. Request UNPROFOR / KFOR Peacekeeping Mission
+	YGwar_request_un_peacekeepers = {
+		icon = generic_military_deal
+		priority = 18
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { has_idea = YGwar_unprofor_presence }
+		}
+		available = {
+			OR = { has_war = yes has_global_flag = ygwar_vance_plan_signed has_global_flag = ygwar_dayton_signed }
+		}
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { factor = 5 }
+		complete_effect = {
+			add_ideas = YGwar_unprofor_presence
+			add_stability = 0.05
+		}
+	}
+
+	# 3. Join NATO Partnership for Peace (PfP)
+	YGwar_join_nato_pfp = {
+		icon = generic_political_discourse
+		priority = 16
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { has_idea = YGwar_nato_pfp_partner }
+			NOT = { has_war_with = ENG }
+		}
+		available = {
+			date > 1994.1.1
+			has_war = no
+		}
+		cost = 70
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 4
+			modifier = { factor = 3 OR = { tag = SVN tag = CRO tag = MAC } }
+		}
+		complete_effect = {
+			add_ideas = YGwar_nato_pfp_partner
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+			add_opinion_modifier = { target = GER modifier = large_increase }
+		}
+	}
+
+	# 4. Lift / Mitigate UN Sanctions & Embargo
+	YGwar_negotiate_sanctions_relief = {
+		icon = generic_trade
+		priority = 15
+		visible = {
+			OR = { has_idea = YGwarI_embargo_strict has_idea = YGwarI_embargo_grey }
+		}
+		available = {
+			has_war = no
+		}
+		cost = 80
+		fire_only_once = yes
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			if = { limit = { has_idea = YGwarI_embargo_strict } remove_ideas = YGwarI_embargo_strict }
+			if = { limit = { has_idea = YGwarI_embargo_grey } remove_ideas = YGwarI_embargo_grey }
+			add_stability = 0.06
+		}
+	}
+
+	# 5. Dinar Stabilization Reform (Avramović Plan)
+	YGwar_dinar_monetary_reform = {
+		icon = generic_industry
+		priority = 14
+		visible = {
+			OR = { tag = YUG tag = SER tag = MNT }
+			check_variable = { YGwar_inflation > 35 }
+		}
+		cost = 75
+		days_re_enable = 240
+		ai_will_do = { factor = 8 }
+		complete_effect = {
+			add_to_variable = { YGwar_inflation = -30 }
+			clamp_variable = { var = YGwar_inflation min = 0 max = 100 }
+			add_stability = 0.06
+			if = { limit = { has_idea = YGwarW_hyperinflation } remove_ideas = YGwarW_hyperinflation }
+		}
+	}
+
+	# 6. External Debt Restructuring (IMF / Paris Club)
+	YGwar_restructure_foreign_debt = {
+		icon = generic_construction
+		priority = 12
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { has_idea = YGwar_debt_relief_deal }
+		}
+		available = {
+			has_war = no
+		}
+		cost = 70
+		fire_only_once = yes
+		ai_will_do = { factor = 6 }
+		complete_effect = {
+			add_ideas = YGwar_debt_relief_deal
+			if = { limit = { has_idea = YUG_economic_instability } remove_ideas = YUG_economic_instability }
+			add_stability = 0.05
+		}
+	}
+
+	# 7. Refugee Shelter & Integration Program
+	YGwar_refugee_integration_drive = {
+		icon = generic_civil_support
+		priority = 10
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { has_idea = YGwar_refugee_integration_program }
+		}
+		cost = 55
+		fire_only_once = yes
+		ai_will_do = { factor = 6 }
+		complete_effect = {
+			add_ideas = YGwar_refugee_integration_program
+			add_manpower = 25000
+			add_stability = 0.04
+		}
+	}
+
+	# 8. Post-War Balkan Reconstruction (Stability Pact)
+	YGwar_launch_postwar_reconstruction = {
+		icon = generic_construction
+		priority = 8
+		visible = {
+			YGwar_is_yugoslav_tag = yes
+			NOT = { has_idea = YGwar_postwar_reconstruction_boom }
+		}
+		available = {
+			has_war = no
+			date > 1995.1.1
+		}
+		cost = 80
+		fire_only_once = yes
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			add_ideas = YGwar_postwar_reconstruction_boom
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+				add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			}
+			add_stability = 0.08
+		}
+	}
+}

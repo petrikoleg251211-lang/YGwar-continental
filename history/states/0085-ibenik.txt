@@ -1,0 +1,25 @@
+state={
+	id=85
+	name="STATE_85"
+	manpower=45413
+	state_category=town
+	resources={
+		aluminium=10
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			1402 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1402 3 }
+	}
+	provinces={
+		1402 1434 1510 1516 1529 1540 1626 1702 1718
+	}
+}

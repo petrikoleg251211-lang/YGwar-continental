@@ -1,0 +1,24 @@
+state={
+	id=765
+	name="STATE_765"
+	manpower=1219755
+	state_category=large_city
+	history={
+		owner = MOR
+		add_core_of = MOR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			6830 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 6820 10 }
+	}
+	provinces={
+		6820 6830 6838 6839 6868 6872 6882 6889 6913 6916 6929 6943 6947 6948 6952 6982 6984 6998 7021 7031 7040 7046
+	}
+}

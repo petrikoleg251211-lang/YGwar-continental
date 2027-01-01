@@ -1,0 +1,12 @@
+air_wings = {
+	115 = {
+		yug_mig29_equipment = { owner = "YUG" amount = 16 }
+		yug_mig21_equipment = { owner = "YUG" amount = 60 }
+		yug_orao_equipment = { owner = "YUG" amount = 40 }
+	}
+	95 = {
+		yug_mig21_equipment = { owner = "YUG" amount = 40 }
+		yug_g4_equipment = { owner = "YUG" amount = 48 }
+		yug_orao_equipment = { owner = "YUG" amount = 24 }
+	}
+}

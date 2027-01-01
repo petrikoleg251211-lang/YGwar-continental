@@ -1,0 +1,20 @@
+state={
+	id=606
+	name="STATE_606"
+	manpower=1147791
+	state_category=metropolis
+	history={
+		owner = ITA
+		add_core_of = ITA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 5251 15 }
+	}
+	provinces={
+		5251 5339 5377 5398 5430 5432 5433 5486 5497 5547 5592
+	}
+}

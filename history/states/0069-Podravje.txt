@@ -1,0 +1,24 @@
+state={
+	id=69
+	name="STATE_69"
+	manpower=166515
+	state_category=city
+	resources={
+		aluminium=8
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SVN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 12880 5 }
+	}
+	provinces={
+		12880 12887 12896 12899 12914 12919 12931 12932 12937 12955 12959 12964 12977
+	}
+}

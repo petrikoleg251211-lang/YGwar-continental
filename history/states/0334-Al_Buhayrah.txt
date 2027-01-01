@@ -1,0 +1,25 @@
+state={
+	id=334
+	name="STATE_334"
+	manpower=3513967
+	state_category=metropolis
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			2141 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2139 10 }
+		victory_points = { 2141 5 }
+	}
+	provinces={
+		2139 2141 2160 2175 2209 2228 2254 2255 2266 2275 2277 2292
+	}
+}

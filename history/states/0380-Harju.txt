@@ -1,0 +1,27 @@
+state={
+	id=380
+	name="STATE_380"
+	manpower=329952
+	state_category=large_city
+	resources={
+		oil=8
+	}
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = EST
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			2684 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2684 10 }
+	}
+	provinces={
+		2684 2687 2689 2693 2695 2696 2697 2699 2700 2703 2708
+	}
+}

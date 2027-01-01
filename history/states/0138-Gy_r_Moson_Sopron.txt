@@ -1,0 +1,18 @@
+state={
+	id=138
+	name="STATE_138"
+	manpower=106316
+	state_category=town
+	history={
+		owner = HUN
+		add_core_of = HUN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 4966 3 }
+	}
+	provinces={
+		4733 4818 4843 4926 4966
+	}
+}

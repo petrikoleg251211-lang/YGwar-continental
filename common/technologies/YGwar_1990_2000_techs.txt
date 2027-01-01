@@ -1,0 +1,471 @@
+# YGwar 1990-2000 Yugoslav & Continental Research Tree (7 tabs, real equipment)
+technologies = {
+	ygwar_inf_1990 = {
+		enable_equipments = { yug_m70_equipment }
+		enable_subunits = { infantry yug_to_militia yug_milicija yug_paramilitary }
+		path = { leads_to_tech = ygwar_inf_1992 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_sf_1991 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_infantry_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_inf_1992 = {
+		enable_equipments = { yug_m76_equipment }
+		category_all_infantry = { soft_attack = 0.05 }
+		path = { leads_to_tech = ygwar_inf_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1992
+		folder = { name = ygwar_infantry_folder position = { x = 1 y = 2 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_inf_1995 = {
+		enable_equipments = { yug_m90_equipment }
+		category_all_infantry = { defense = 0.06 breakthrough = 0.05 }
+		path = { leads_to_tech = ygwar_inf_1998 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_infantry_folder position = { x = 1 y = 4 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_inf_1998 = {
+		enable_equipments = { yug_m21_equipment }
+		category_all_infantry = { soft_attack = 0.08 breakthrough = 0.06 }
+		path = { leads_to_tech = ygwar_inf_2000 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1998
+		folder = { name = ygwar_infantry_folder position = { x = 1 y = 6 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_at_1990 = {
+		enable_equipments = { yug_osa_equipment yug_strela_equipment }
+		enable_subunits = { anti_tank anti_air engineer recon }
+		path = { leads_to_tech = ygwar_at_1994 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_infantry_folder position = { x = 4 y = 0 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_at_1994 = {
+		enable_equipments = { yug_fagot_equipment }
+		category_all_infantry = { hard_attack = 0.10 ap_attack = 0.12 }
+		path = { leads_to_tech = ygwar_aa_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1994
+		folder = { name = ygwar_infantry_folder position = { x = 4 y = 3 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_aa_1995 = {
+		enable_equipments = { yug_igla_equipment }
+		category_all_infantry = { air_attack = 0.15 }
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_infantry_folder position = { x = 4 y = 5 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_sf_1991 = {
+		enable_subunits = { mountaineers paratrooper }
+		category_special_forces = { max_organisation = 6 }
+		path = { leads_to_tech = ygwar_to_doc_1993 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1991
+		folder = { name = ygwar_infantry_folder position = { x = 7 y = 1 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_to_doc_1993 = {
+		yug_to_militia = { defense = 0.12 max_organisation = 6 }
+		yug_milicija = { suppression = 0.25 defense = 0.10 }
+		path = { leads_to_tech = ygwar_nvg_1996 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1993
+		folder = { name = ygwar_infantry_folder position = { x = 7 y = 3 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nvg_1996 = {
+		land_night_attack = 0.18
+		category_all_infantry = { recon = 0.15 }
+		research_cost = 1.6
+		start_year = 1996
+		folder = { name = ygwar_infantry_folder position = { x = 7 y = 5 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_inf_2000 = {
+		category_all_infantry = { soft_attack = 0.08 defense = 0.08 max_organisation = 5 }
+		research_cost = 1.6
+		start_year = 2000
+		folder = { name = ygwar_infantry_folder position = { x = 4 y = 7 } }
+		categories = { ygwar_inf_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_mbt_1990 = {
+		enable_equipments = { yug_t55_equipment yug_m84_equipment }
+		enable_subunits = { yug_mbt_battalion }
+		path = { leads_to_tech = ygwar_mbt_1994 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_armor_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_mbt_1994 = {
+		enable_equipments = { yug_m84a_equipment }
+		yug_mbt_battalion = { hard_attack = 0.08 breakthrough = 0.08 }
+		path = { leads_to_tech = ygwar_mbt_1998 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_era_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1994
+		folder = { name = ygwar_armor_folder position = { x = 1 y = 3 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_mbt_1998 = {
+		enable_equipments = { yug_degman_equipment }
+		yug_mbt_battalion = { armor_value = 0.12 breakthrough = 0.10 }
+		research_cost = 1.6
+		start_year = 1998
+		folder = { name = ygwar_armor_folder position = { x = 1 y = 6 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ifv_1990 = {
+		enable_equipments = { yug_m80_equipment yug_bov_equipment }
+		enable_subunits = { mechanized motorized }
+		path = { leads_to_tech = ygwar_ifv_1993 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_armor_folder position = { x = 5 y = 0 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ifv_1993 = {
+		mechanized = { soft_attack = 0.08 defense = 0.08 }
+		motorized = { defense = 0.08 }
+		path = { leads_to_tech = ygwar_ifv_1996 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1993
+		folder = { name = ygwar_armor_folder position = { x = 5 y = 2 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ifv_1996 = {
+		enable_equipments = { yug_m80ab_equipment }
+		mechanized = { breakthrough = 0.10 hard_attack = 0.10 }
+		research_cost = 1.6
+		start_year = 1996
+		folder = { name = ygwar_armor_folder position = { x = 5 y = 5 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_era_1995 = {
+		category_all_armor = { armor_value = 0.10 defense = 0.08 }
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_armor_folder position = { x = 8 y = 4 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_arty_1990 = {
+		enable_equipments = { yug_2s1_equipment }
+		enable_subunits = { artillery artillery_brigade }
+		path = { leads_to_tech = ygwar_arty_1993 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_mlrs_1991 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_artillery_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_arty_1993 = {
+		category_artillery = { soft_attack = 0.10 defense = 0.05 }
+		path = { leads_to_tech = ygwar_arty_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1993
+		folder = { name = ygwar_artillery_folder position = { x = 1 y = 2 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_arty_1995 = {
+		enable_equipments = { yug_nora_equipment }
+		category_artillery = { soft_attack = 0.10 breakthrough = 0.08 }
+		path = { leads_to_tech = ygwar_arty_1999 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_artillery_folder position = { x = 1 y = 4 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_arty_1999 = {
+		category_artillery = { soft_attack = 0.12 hard_attack = 0.10 }
+		research_cost = 1.6
+		start_year = 1999
+		folder = { name = ygwar_artillery_folder position = { x = 1 y = 6 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_mlrs_1991 = {
+		enable_equipments = { yug_oganj_equipment }
+		enable_subunits = { rocket_artillery rocket_artillery_brigade }
+		path = { leads_to_tech = ygwar_mlrs_1996 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1991
+		folder = { name = ygwar_artillery_folder position = { x = 5 y = 1 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_mlrs_1996 = {
+		enable_equipments = { yug_orkan_equipment }
+		category_artillery = { breakthrough = 0.12 }
+		research_cost = 1.6
+		start_year = 1996
+		folder = { name = ygwar_artillery_folder position = { x = 5 y = 5 } }
+		categories = { ygwar_arm_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_air_1990 = {
+		enable_equipments = { yug_mig21_equipment yug_g4_equipment yug_orao_equipment }
+		path = { leads_to_tech = ygwar_air_mig29_1990 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_air_orao_1996 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_sam_1992 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_air_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_air_mig29_1990 = {
+		enable_equipments = { yug_mig29_equipment }
+		path = { leads_to_tech = ygwar_air_mig29_1997 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_air_folder position = { x = 4 y = 0 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_air_orao_1996 = {
+		enable_equipments = { yug_orao_modern_equipment }
+		air_cas_efficiency = 0.10
+		research_cost = 1.6
+		start_year = 1996
+		folder = { name = ygwar_air_folder position = { x = 1 y = 4 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_air_mig29_1997 = {
+		enable_equipments = { yug_mig29sm_equipment }
+		air_superiority_efficiency = 0.10
+		research_cost = 1.6
+		start_year = 1997
+		folder = { name = ygwar_air_folder position = { x = 4 y = 5 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_sam_1992 = {
+		static_anti_air_damage_factor = 0.20
+		static_anti_air_hit_chance_factor = 0.15
+		path = { leads_to_tech = ygwar_sam_1998 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1992
+		folder = { name = ygwar_air_folder position = { x = 7 y = 1 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_sam_1998 = {
+		static_anti_air_damage_factor = 0.25
+		static_anti_air_hit_chance_factor = 0.20
+		research_cost = 1.6
+		start_year = 1998
+		folder = { name = ygwar_air_folder position = { x = 7 y = 6 } }
+		categories = { ygwar_air_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_koncar_1990 = {
+		enable_equipments = { yug_koncar_equipment }
+		path = { leads_to_tech = ygwar_nav_kotor_1990 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_nav_coastal_1996 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_navy_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_kotor_1990 = {
+		enable_equipments = { yug_kotor_equipment }
+		path = { leads_to_tech = ygwar_nav_kralj_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_navy_folder position = { x = 4 y = 0 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_kralj_1995 = {
+		enable_equipments = { yug_kralj_equipment }
+		naval_hit_chance = 0.08
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_navy_folder position = { x = 4 y = 4 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_heroj_1990 = {
+		enable_equipments = { yug_heroj_equipment }
+		path = { leads_to_tech = ygwar_nav_sava_1994 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_navy_folder position = { x = 7 y = 0 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_sava_1994 = {
+		enable_equipments = { yug_sava_equipment }
+		naval_torpedo_hit_chance_factor = 0.12
+		research_cost = 1.6
+		start_year = 1994
+		folder = { name = ygwar_navy_folder position = { x = 7 y = 3 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_nav_coastal_1996 = {
+		naval_coordination = 0.12
+		convoy_raiding_efficiency_factor = 0.12
+		research_cost = 1.6
+		start_year = 1996
+		folder = { name = ygwar_navy_folder position = { x = 1 y = 5 } }
+		categories = { ygwar_nav_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_comp_1990 = {
+		research_speed_factor = 0.04
+		land_reinforce_rate = 0.03
+		path = { leads_to_tech = ygwar_comp_1993 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_radar_1991 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_electronics_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_comp_1993 = {
+		research_speed_factor = 0.05
+		encryption = 1
+		decryption = 1
+		path = { leads_to_tech = ygwar_comp_1997 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1993
+		folder = { name = ygwar_electronics_folder position = { x = 1 y = 3 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_comp_1997 = {
+		research_speed_factor = 0.06
+		planning_speed = 0.12
+		encryption = 1
+		decryption = 1
+		research_cost = 1.6
+		start_year = 1997
+		folder = { name = ygwar_electronics_folder position = { x = 1 y = 6 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_radar_1991 = {
+		enable_building = { building = radar_station level = 2 }
+		static_anti_air_hit_chance_factor = 0.10
+		path = { leads_to_tech = ygwar_ew_1995 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1991
+		folder = { name = ygwar_electronics_folder position = { x = 5 y = 1 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ew_1995 = {
+		enable_building = { building = radar_station level = 4 }
+		coordination_bonus = 0.08
+		path = { leads_to_tech = ygwar_uav_1998 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1995
+		folder = { name = ygwar_electronics_folder position = { x = 5 y = 4 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_uav_1998 = {
+		recon_factor = 0.15
+		army_artillery_attack_factor = 0.08
+		research_cost = 1.6
+		start_year = 1998
+		folder = { name = ygwar_electronics_folder position = { x = 5 y = 7 } }
+		categories = { ygwar_elec_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ind_1990 = {
+		production_factory_max_efficiency_factor = 0.08
+		industrial_capacity_factory = 0.06
+		path = { leads_to_tech = ygwar_ind_1993 research_cost_coeff = 1 }
+		path = { leads_to_tech = ygwar_constr_1991 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1990
+		folder = { name = ygwar_industry_folder position = { x = 1 y = 0 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ind_1993 = {
+		production_factory_max_efficiency_factor = 0.08
+		industrial_capacity_factory = 0.08
+		global_building_slots_factor = 0.10
+		path = { leads_to_tech = ygwar_ind_1997 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1993
+		folder = { name = ygwar_industry_folder position = { x = 1 y = 3 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ind_1997 = {
+		production_factory_max_efficiency_factor = 0.10
+		industrial_capacity_factory = 0.10
+		global_building_slots_factor = 0.15
+		research_cost = 1.6
+		start_year = 1997
+		folder = { name = ygwar_industry_folder position = { x = 1 y = 6 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_constr_1991 = {
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.15
+		path = { leads_to_tech = ygwar_synth_1994 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1991
+		folder = { name = ygwar_industry_folder position = { x = 5 y = 1 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_synth_1994 = {
+		fuel_gain_factor = 0.18
+		max_fuel_factor = 0.15
+		local_resources_factor = 0.10
+		path = { leads_to_tech = ygwar_ind_2000 research_cost_coeff = 1 }
+		research_cost = 1.6
+		start_year = 1994
+		folder = { name = ygwar_industry_folder position = { x = 5 y = 4 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+	ygwar_ind_2000 = {
+		production_speed_buildings_factor = 0.12
+		local_resources_factor = 0.12
+		consumer_goods_factor = -0.05
+		research_cost = 1.6
+		start_year = 2000
+		folder = { name = ygwar_industry_folder position = { x = 5 y = 7 } }
+		categories = { ygwar_ind_cat }
+		ai_will_do = { factor = 4 }
+	}
+}

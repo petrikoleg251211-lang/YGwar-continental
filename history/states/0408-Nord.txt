@@ -1,0 +1,28 @@
+state={
+	id=408
+	name="STATE_408"
+	manpower=1140914
+	state_category=city
+	resources={
+		rubber=14
+		steel=26
+	}
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			2868 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2838 10 }
+	}
+	provinces={
+		2838 2866 2868 2917 2922 2944 2953 2988 3006 3060 3095 3109 3112 3135 3143 3189 3222 3228 3293 3337 3354 3398
+	}
+}

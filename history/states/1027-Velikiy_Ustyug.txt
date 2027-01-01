@@ -1,0 +1,18 @@
+state={
+	id=1027
+	name="STATE_1027"
+	manpower=53869
+	state_category=pastoral
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 9615 1 }
+	}
+	provinces={
+		9615 10072 10209 10324 10872 11178 11595
+	}
+}

@@ -1,0 +1,47 @@
+# YGwar — Advisor, Chief of Staff & Theorist Traits (required because common/country_leader is replace_pathed)
+leader_traits = {
+	army_chief_offensive_2 = {
+		sprite = 7
+		army_attack_factor = 0.08
+		experience_gain_army = 0.09
+		command_cap = 20
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	air_chief_ground_support_2 = {
+		sprite = 2
+		air_cas_present_factor = 0.10
+		experience_gain_air = 0.09
+		command_cap = 20
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	navy_chief_decisive_battle_2 = {
+		sprite = 3
+		naval_hit_chance = 0.08
+		experience_gain_navy = 0.09
+		command_cap = 20
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	smooth_talking_charmer = {
+		sprite = 13
+		improve_relations_maintain_cost_factor = -0.50
+		trade_opinion_factor = 0.15
+		political_power_gain = 0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	military_theorist = {
+		sprite = 14
+		experience_gain_army = 0.06
+		land_doctrine_cost_factor = -0.10
+		ai_will_do = {
+			factor = 2
+		}
+	}
+}

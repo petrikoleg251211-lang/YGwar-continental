@@ -1,0 +1,24 @@
+state={
+	id=837
+	name="STATE_837"
+	manpower=598116
+	state_category=large_city
+	resources={
+		aluminium=10
+		chromium=24
+	}
+	history={
+		owner = PER
+		add_core_of = PER
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 7392 10 }
+	}
+	provinces={
+		7392 7436 7505 7556 7699 7701 7725 7763 7773 7972
+	}
+}

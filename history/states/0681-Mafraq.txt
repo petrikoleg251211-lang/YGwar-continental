@@ -1,0 +1,21 @@
+state={
+	id=681
+	name="STATE_681"
+	manpower=1304336
+	state_category=large_city
+	history={
+		owner = JOR
+		add_core_of = JOR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 5731 15 }
+		victory_points = { 5714 5 }
+	}
+	provinces={
+		5714 5716 5718 5720 5723 5724 5726 5728 5731 5733 5734
+	}
+}

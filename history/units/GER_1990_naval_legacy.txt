@@ -1,0 +1,28 @@
+units = {
+	fleet = {
+		name = "Bundesmarine"
+		naval_base = 3660
+		task_force = {
+			name = "Bundesmarine"
+			location = 3660
+			ship = { name = "FGS Lütjens" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Mölders" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Rommel" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Bremen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Niedersachsen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Rheinland-Pfalz" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Emden" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Köln" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Karlsruhe" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "FGS Augsburg" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-13" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-14" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-15" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-16" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-17" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-18" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-19" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+			ship = { name = "U-20" definition = submarine equipment = { submarine_1 = { amount = 1 owner = GER } } }
+		}
+	}
+}

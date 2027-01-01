@@ -1,0 +1,5 @@
+# YGwar - Stability Fix (Stage 1)
+# Removed legacy scripted triggers named CHI, CZE, GER, POL, JAP because
+# CHI, CZE, GER, and POL are active country tags in YGwar Continental Map.
+# Defining scripted triggers with the same identifiers as country tags causes
+# scope/trigger resolution conflicts in Clausewitz Engine.

@@ -1,0 +1,23 @@
+state={
+	id=726
+	name="STATE_726"
+	manpower=480954
+	state_category=city
+	history={
+		owner = LEB
+		add_core_of = LEB
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			6277 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 6277 5 }
+	}
+	provinces={
+		6277 6278 6280 6285 6288 6289
+	}
+}

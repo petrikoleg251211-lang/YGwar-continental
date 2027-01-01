@@ -1,0 +1,23 @@
+state={
+	id=153
+	name="STATE_153"
+	manpower=748067
+	state_category=metropolis
+	resources={
+		steel=18
+	}
+	history={
+		owner = BUL
+		add_core_of = BUL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 1095 15 }
+	}
+	provinces={
+		1095 1130 1136 1160 1167 1177 1190 1195 1207 1224 1226 1258 1266 1305
+	}
+}

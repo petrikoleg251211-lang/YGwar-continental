@@ -1,0 +1,23 @@
+state={
+	id=1120
+	name="STATE_1120"
+	manpower=289499
+	state_category=city
+	history={
+		owner = SAU
+		add_core_of = SAU
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			11742 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 11714 5 }
+	}
+	provinces={
+		11714 11717 11730 11742
+	}
+}

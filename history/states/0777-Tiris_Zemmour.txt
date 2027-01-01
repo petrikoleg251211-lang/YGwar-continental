@@ -1,0 +1,20 @@
+state={
+	id=777
+	name="STATE_777"
+	manpower=34738
+	state_category=wasteland
+	resources={
+		steel=18
+	}
+	history={
+		owner = MRT
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 7058 1 }
+	}
+	provinces={
+		7058 7087 7094 7097 7102 7103
+	}
+}

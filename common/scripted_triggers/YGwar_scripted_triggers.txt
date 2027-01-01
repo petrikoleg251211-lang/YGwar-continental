@@ -1,0 +1,17 @@
+# YGwar scripted triggers (clean names — never collide with 3-letter country tags)
+YGwar_is_yugoslav_tag = {
+	OR = {
+		tag = YUG
+		tag = SVN
+		tag = CRO
+		tag = BOS
+		tag = SER
+		tag = MNT
+		tag = MAC
+		tag = VOJ
+		tag = KOS
+		tag = RSB
+		tag = RSK
+		tag = HRZ
+	}
+}

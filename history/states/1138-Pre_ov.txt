@@ -1,0 +1,21 @@
+state={
+	id=1138
+	name="STATE_1138"
+	manpower=365433
+	state_category=city
+	history={
+		owner = CZE
+		add_core_of = CZE
+		add_core_of = SLO
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 12230 5 }
+	}
+	provinces={
+		12230 12236 12245 12246 12256 12260 12274 12277 12282 12290 12291
+	}
+}

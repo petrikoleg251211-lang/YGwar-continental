@@ -1,0 +1,20 @@
+state={
+	id=566
+	name="STATE_566"
+	manpower=864161
+	state_category=city
+	history={
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 4569 5 }
+	}
+	provinces={
+		4569 4572 4577 4603 4610 4622 4623 4629 4630 4634 4638 4642 4652 4653 4654
+	}
+}

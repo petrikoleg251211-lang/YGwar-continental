@@ -1,0 +1,23 @@
+state={
+	id=350
+	name="STATE_350"
+	manpower=798548
+	state_category=large_city
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			2328 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2328 10 }
+	}
+	provinces={
+		2328 2364 2371 2381 2403 2448 2450 2488 2551
+	}
+}

@@ -1,0 +1,27 @@
+state={
+	id=916
+	name="STATE_916"
+	manpower=292454
+	state_category=city
+	resources={
+		aluminium=14
+		steel=22
+	}
+	history={
+		owner = ROM
+		add_core_of = ROM
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			8906 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 8640 10 }
+	}
+	provinces={
+		8640 8665 8805 8813 8906 8928 9078 9079 9117 9142
+	}
+}

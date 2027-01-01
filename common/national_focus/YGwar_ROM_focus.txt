@@ -1,0 +1,358 @@
+# YGwar - ROM 1990-1999 National Focus Tree
+focus_tree = {
+	id = ROM_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = ROM }
+	}
+	default = no
+
+	focus = {
+		id = ROM_aftermath_of_december_89
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = ROM_fsn_stabilization
+		icon = GFX_goal_generic_neutrality_focus
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_aftermath_of_december_89 }
+		mutually_exclusive = { focus = ROM_western_integration_course focus = ROM_greater_romania_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ROM_post_revolution_stability
+			add_stability = 0.08
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = ROM_western_integration_course
+		icon = GFX_goal_support_democracy
+		x = 3
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_aftermath_of_december_89 }
+		mutually_exclusive = { focus = ROM_fsn_stabilization focus = ROM_greater_romania_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ROM_euro_atlantic_course
+			set_politics = { ruling_party = democratic elections_allowed = yes }
+			add_popularity = { ideology = democratic popularity = 0.25 }
+		}
+	}
+
+	focus = {
+		id = ROM_greater_romania_revival
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_aftermath_of_december_89 }
+		mutually_exclusive = { focus = ROM_fsn_stabilization focus = ROM_western_integration_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ROM_greater_romania_spirit
+			add_war_support = 0.12
+			add_popularity = { ideology = fascism popularity = 0.15 }
+		}
+	}
+
+	focus = {
+		id = ROM_snagov_consensus
+		icon = GFX_goal_generic_alliance
+		x = 2
+		y = 2
+		cost = 7
+		prerequisite = { focus = ROM_fsn_stabilization focus = ROM_western_integration_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = { limit = { is_in_faction_with = SOV } leave_faction = yes }
+			add_stability = 0.08
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+			add_opinion_modifier = { target = GER modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = ROM_union_with_moldova
+		icon = GFX_goal_generic_demand_territory
+		x = 5
+		y = 2
+		cost = 8
+		prerequisite = { focus = ROM_greater_romania_revival }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 80
+			add_war_support = 0.10
+			if = { limit = { country_exists = MOL } create_wargoal = { type = annex_everything target = MOL } }
+		}
+	}
+
+	focus = {
+		id = ROM_carpathian_diplomatic_power
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = ROM_snagov_consensus focus = ROM_union_with_moldova }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = ROM_bridge_of_flowers
+		icon = GFX_goal_generic_improve_relations
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = ROM_transnistria_contingency
+		icon = GFX_goal_generic_position_armies
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = ROM_bridge_of_flowers }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			if = { limit = { country_exists = MOL } give_guarantee = MOL }
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = ROM_iron_gates_danube_control
+		icon = GFX_goal_generic_fortify_city
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = ROM_bridge_of_flowers }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 60
+			add_war_support = 0.05
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = ROM_balkan_diplomatic_mediator
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = ROM_transnistria_contingency }
+		prerequisite = { focus = ROM_iron_gates_danube_control }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ROM_industrial_modernization
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = rom_ind_bonus bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = ROM_ploiesti_refinery_upgrade
+		icon = GFX_goal_generic_oil_refinery
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_industrial_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ROM_galati_steel_retooling
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_industrial_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ROM_constanta_port_expansion
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_industrial_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROM is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_ideas = ROM_danube_industrial_revival
+		}
+	}
+
+	focus = {
+		id = ROM_carpathian_infrastructure
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 12
+		y = 2
+		cost = 7
+		prerequisite = { focus = ROM_ploiesti_refinery_upgrade }
+		prerequisite = { focus = ROM_galati_steel_retooling }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROM } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = ROM_romanian_tech_parks
+		icon = GFX_goal_generic_scientific_exchange
+		x = 14
+		y = 2
+		cost = 7
+		prerequisite = { focus = ROM_galati_steel_retooling }
+		prerequisite = { focus = ROM_constanta_port_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = rom_elec_bonus bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = ROM_reorganize_armed_forces
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = rom_inf_bonus bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = ROM_tr85_bizonul_program
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_reorganize_armed_forces }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = rom_arm_bonus bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = ROM_mig21_lancer_upgrade
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_reorganize_armed_forces }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			add_tech_bonus = { name = rom_air_bonus bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = ROM_black_sea_coastal_defense
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = ROM_reorganize_armed_forces }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 30
+			add_tech_bonus = { name = rom_nav_bonus bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = ROM_mountain_hunters_corps
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = ROM_tr85_bizonul_program }
+		prerequisite = { focus = ROM_mig21_lancer_upgrade }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ROM_modern_armed_forces_90s
+			add_manpower = 20000
+		}
+	}
+
+	focus = {
+		id = ROM_modern_c4i_network
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = ROM_mig21_lancer_upgrade }
+		prerequisite = { focus = ROM_black_sea_coastal_defense }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = rom_c4i_bonus bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = ROM_nato_interoperability
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = ROM_mountain_hunters_corps }
+		prerequisite = { focus = ROM_modern_c4i_network }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			air_experience = 25
+			navy_experience = 20
+		}
+	}
+
+}

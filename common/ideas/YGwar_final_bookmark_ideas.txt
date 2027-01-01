@@ -1,0 +1,135 @@
+ideas = {
+	country = {
+		# ENG
+		ENG_nato_command_pillar = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				political_power_gain = 0.15
+				planning_speed = 0.12
+				naval_coordination = 0.10
+			}
+		}
+		ENG_global_britain_assertive = {
+			picture = generic_navy_bonus
+			modifier = {
+				war_support_factor = 0.10
+				send_volunteer_size = 4
+				naval_hit_chance = 0.08
+			}
+		}
+		ENG_north_sea_city_boom = {
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.06
+				local_resources_factor = 0.12
+			}
+		}
+		ENG_professional_expeditionary_90s = {
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.10
+				army_armor_attack_factor = 0.08
+				special_forces_attack_factor = 0.10
+			}
+		}
+
+		# FRA
+		FRA_european_defense_pillar = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				political_power_gain = 0.15
+				research_speed_factor = 0.07
+				army_org_factor = 0.06
+			}
+		}
+		FRA_gaullist_autonomy_spirit = {
+			picture = generic_morale_bonus
+			modifier = {
+				industrial_capacity_factory = 0.10
+				war_support_factor = 0.10
+				send_volunteer_size = 4
+			}
+		}
+		FRA_tgv_nuclear_economy = {
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+		FRA_force_action_rapide_90s = {
+			picture = generic_air_bonus
+			modifier = {
+				army_attack_factor = 0.08
+				air_superiority_efficiency = 0.10
+				planning_speed = 0.12
+			}
+		}
+
+		# ITA
+		ITA_second_republic_renewal = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.15
+			}
+		}
+		ITA_adriatic_frontline_shield = {
+			picture = generic_air_bonus
+			modifier = {
+				air_intercept_efficiency = 0.12
+				naval_coordination = 0.10
+				production_speed_air_base_factor = 0.20
+			}
+		}
+		ITA_mare_nostrum_assertive = {
+			picture = generic_manpower_bonus
+			modifier = {
+				war_support_factor = 0.12
+				justify_war_goal_time = -0.25
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+		ITA_modern_forze_armate_90s = {
+			picture = generic_infantry_bonus
+			modifier = {
+				army_org_factor = 0.08
+				army_armor_attack_factor = 0.08
+				naval_hit_chance = 0.08
+			}
+		}
+
+		# HUN
+		HUN_visegrad_euro_course = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				research_speed_factor = 0.06
+				trade_opinion_factor = 0.20
+				democratic_drift = 0.05
+			}
+		}
+		HUN_carpathian_national_awakening = {
+			picture = generic_morale_bonus
+			modifier = {
+				war_support_factor = 0.12
+				justify_war_goal_time = -0.30
+				conscription = 0.015
+			}
+		}
+		HUN_danube_industrial_modernization = {
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				consumer_goods_factor = -0.05
+			}
+		}
+		HUN_modern_honvedseg_90s = {
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.08
+				army_defence_factor = 0.08
+				max_planning = 0.10
+			}
+		}
+	}
+}

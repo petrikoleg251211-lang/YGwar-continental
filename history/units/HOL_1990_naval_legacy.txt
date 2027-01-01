@@ -1,0 +1,24 @@
+units = {
+	fleet = {
+		name = "Koninklijke Marine"
+		naval_base = 4604
+		task_force = {
+			name = "Koninklijke Marine"
+			location = 4604
+			ship = { name = "HNLMS Tromp" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS De Ruyter" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Kortenaer" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Callenburgh" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Van Kinsbergen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Banckert" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Piet Heyn" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Abraham Crijnssen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Philips van Almonde" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Jacob van Heemskerck" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Walrus" definition = submarine equipment = { submarine_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Zeeleeuw" definition = submarine equipment = { submarine_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Zwaardvis" definition = submarine equipment = { submarine_1 = { amount = 1 owner = HOL } } }
+			ship = { name = "HNLMS Tijgerhaai" definition = submarine equipment = { submarine_1 = { amount = 1 owner = HOL } } }
+		}
+	}
+}

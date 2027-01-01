@@ -1,0 +1,331 @@
+# YGwar - HUN 1990-1999 National Focus Tree
+focus_tree = {
+	id = HUN_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = HUN }
+	}
+	default = no
+
+	focus = {
+		id = HUN_free_elections_1990
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 130
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = HUN_visegrad_euro_atlantic
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_free_elections_1990 }
+		mutually_exclusive = { focus = HUN_carpathian_national_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = HUN_visegrad_euro_course
+			if = { limit = { is_in_faction_with = SOV } leave_faction = yes }
+			add_opinion_modifier = { target = POL modifier = large_increase }
+			add_opinion_modifier = { target = CZE modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = HUN_carpathian_national_course
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_free_elections_1990 }
+		mutually_exclusive = { focus = HUN_visegrad_euro_atlantic }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = HUN_carpathian_national_awakening
+			add_war_support = 0.12
+			add_political_power = 90
+		}
+	}
+
+	focus = {
+		id = HUN_nato_taszar_partnership
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = HUN_visegrad_euro_atlantic }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = GER modifier = large_increase }
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+			air_experience = 25
+			random_owned_controlled_state = { limit = { is_core_of = HUN } add_building_construction = { type = air_base level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = HUN_danube_diplomatic_bridge
+		icon = GFX_goal_generic_improve_relations
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = HUN_visegrad_euro_atlantic focus = HUN_carpathian_national_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = AUS modifier = large_increase }
+			add_political_power = 90
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = HUN_assert_vojvodina_protection
+		icon = GFX_goal_generic_demand_territory
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = HUN_carpathian_national_course }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 30
+			add_war_support = 0.08
+			if = { limit = { country_exists = VOJ } create_wargoal = { type = annex_everything target = VOJ } }
+		}
+	}
+
+	focus = {
+		id = HUN_central_europe_pillar
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = HUN_danube_diplomatic_bridge }
+		prerequisite = { focus = HUN_nato_taszar_partnership focus = HUN_assert_vojvodina_protection }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = HUN_southern_border_alert
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 20
+			add_political_power = 65
+		}
+	}
+
+	focus = {
+		id = HUN_kalashnikov_croatia_shipment
+		icon = GFX_goal_generic_military_deal
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = HUN_southern_border_alert }
+		mutually_exclusive = { focus = HUN_strict_border_neutrality }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = CRO modifier = large_increase }
+			if = { limit = { country_exists = CRO } CRO = { add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = HUN } } }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HUN_strict_border_neutrality
+		icon = GFX_goal_generic_fortify_city
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = HUN_southern_border_alert }
+		mutually_exclusive = { focus = HUN_kalashnikov_croatia_shipment }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 80
+			army_experience = 15
+		}
+	}
+
+	focus = {
+		id = HUN_baranya_airspace_defense
+		icon = GFX_goal_generic_radar
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = HUN_kalashnikov_croatia_shipment focus = HUN_strict_border_neutrality }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 30
+			add_tech_bonus = { name = hun_el_air bonus = 0.5 uses = 2 category = ygwar_elec_cat }
+		}
+	}
+
+	focus = {
+		id = HUN_market_transition_boom
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = HUN_danube_industrial_modernization
+			add_tech_bonus = { name = hun_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+		}
+	}
+
+	focus = {
+		id = HUN_gyor_automotive_industry
+		icon = GFX_goal_generic_production2
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_market_transition_boom }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = HUN_feg_raba_defense_plants
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_market_transition_boom }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = HUN_m1_danube_logistics
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_market_transition_boom }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = HUN } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = HUN_budapest_telecom_tech
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = HUN_gyor_automotive_industry }
+		prerequisite = { focus = HUN_feg_raba_defense_plants }
+		prerequisite = { focus = HUN_m1_danube_logistics }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = hun_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = HUN_honvedseg_reform_90s
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = hun_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = HUN_t72_btr80_modernization
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_honvedseg_reform_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = hun_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = HUN_kecskemet_mig29_squadron
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_honvedseg_reform_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = hun_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = HUN_mistral_air_defense
+		icon = GFX_goal_generic_radar
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = HUN_honvedseg_reform_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = hun_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 20
+		}
+	}
+
+	focus = {
+		id = HUN_szolnok_special_forces
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = HUN_t72_btr80_modernization }
+		prerequisite = { focus = HUN_kecskemet_mig29_squadron }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = HUN_modern_honvedseg_90s
+			add_manpower = 15000
+		}
+	}
+
+	focus = {
+		id = HUN_nato_standard_2000
+		icon = GFX_goal_generic_army_doctrines
+		x = 20
+		y = 2
+		cost = 8
+		prerequisite = { focus = HUN_kecskemet_mig29_squadron }
+		prerequisite = { focus = HUN_mistral_air_defense }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			air_experience = 30
+			add_political_power = 75
+		}
+	}
+
+}

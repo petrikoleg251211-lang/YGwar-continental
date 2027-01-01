@@ -1,0 +1,23 @@
+state={
+	id=88
+	name="STATE_88"
+	manpower=98629
+	state_category=town
+	resources={
+		oil=14
+		rubber=10
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = VOJ
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 14833 3 }
+	}
+	provinces={
+		14791 14817 14833 14845 14849 14865 14868 14884 14891 14892 14898 14904 14909 14916 14917 14928
+	}
+}

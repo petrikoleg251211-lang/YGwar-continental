@@ -1,0 +1,24 @@
+state={
+	id=336
+	name="STATE_336"
+	manpower=1367799
+	state_category=large_city
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			2163 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2150 5 }
+	}
+	provinces={
+		2150 2163 2196 2248 2286 2289
+	}
+}

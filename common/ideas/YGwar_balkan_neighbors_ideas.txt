@@ -1,0 +1,126 @@
+ideas = {
+	country = {
+		# Bulgaria
+		BUL_democratic_reform_spirit = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.08
+				democratic_drift = 0.05
+			}
+		}
+		BUL_socialist_continuity_spirit = {
+			picture = generic_communism_drift_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.08
+				industrial_capacity_factory = 0.08
+				communism_drift = 0.05
+			}
+		}
+		BUL_national_revival_spirit = {
+			picture = generic_manpower_bonus
+			modifier = {
+				justify_war_goal_time = -0.35
+				war_support_factor = 0.12
+				army_attack_factor = 0.06
+			}
+		}
+		BUL_modernized_army_90s = {
+			picture = generic_infantry_bonus
+			modifier = {
+				army_org_factor = 0.08
+				training_time_army_factor = -0.10
+				army_defence_factor = 0.05
+			}
+		}
+		BUL_danube_trade_spirit = {
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+
+		# Romania
+		ROM_post_revolution_stability = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.12
+			}
+		}
+		ROM_euro_atlantic_course = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				research_speed_factor = 0.06
+				democratic_drift = 0.05
+				trade_opinion_factor = 0.20
+			}
+		}
+		ROM_greater_romania_spirit = {
+			picture = generic_morale_bonus
+			modifier = {
+				war_support_factor = 0.12
+				justify_war_goal_time = -0.30
+				conscription = 0.015
+			}
+		}
+		ROM_modern_armed_forces_90s = {
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.08
+				army_armor_attack_factor = 0.08
+				max_planning = 0.10
+			}
+		}
+		ROM_danube_industrial_revival = {
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.10
+				local_resources_factor = 0.10
+			}
+		}
+
+		# Greece
+		GRE_nato_mediterranean_spirit = {
+			picture = generic_navy_bonus
+			modifier = {
+				naval_coordination = 0.10
+				air_superiority_efficiency = 0.08
+				democratic_drift = 0.04
+			}
+		}
+		GRE_orthodox_solidarity_spirit = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				send_volunteer_size = 3
+				political_power_gain = 0.15
+				war_support_factor = 0.08
+			}
+		}
+		GRE_aegean_fortress_spirit = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.12
+				coastal_bunker_effectiveness_factor = 0.15
+				air_intercept_efficiency = 0.10
+			}
+		}
+		GRE_hellenic_modern_military = {
+			picture = generic_air_bonus
+			modifier = {
+				army_org_factor = 0.08
+				air_ace_generation_chance_factor = 0.15
+				naval_hit_chance = 0.08
+			}
+		}
+		GRE_maritime_economy_boom = {
+			picture = generic_coastal_defense_ships
+			modifier = {
+				consumer_goods_factor = -0.05
+				industrial_capacity_dockyard = 0.15
+				trade_opinion_factor = 0.15
+			}
+		}
+	}
+}

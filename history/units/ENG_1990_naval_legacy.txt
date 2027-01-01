@@ -1,0 +1,40 @@
+units = {
+	fleet = {
+		name = "Royal Navy Home & Mediterranean Fleet"
+		naval_base = 2315
+		task_force = {
+			name = "Royal Navy Home & Mediterranean Fleet"
+			location = 2315
+			ship = { name = "HMS Invincible" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Illustrious" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Ark Royal" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Bristol" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Sheffield" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Coventry" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Birmingham" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Newcastle" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Glasgow" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Exeter" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Southampton" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Nottingham" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Liverpool" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Manchester" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Gloucester" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Edinburgh" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS York" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Broadsword" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Brilliant" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Cornwall" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Trafalgar" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Turbulent" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Tireless" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Torbay" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Trenchant" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Talent" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Swiftsure" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Sovereign" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Superb" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+			ship = { name = "HMS Sceptre" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ENG } } }
+		}
+	}
+}

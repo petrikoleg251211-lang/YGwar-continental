@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Marynarka Wojenna"
+		naval_base = 8168
+		task_force = {
+			name = "Marynarka Wojenna"
+			location = 8168
+			ship = { name = "ORP Warszawa" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POL version_name = "1990 Frigate Class" } } }
+			ship = { name = "ORP Kaszub" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POL version_name = "1990 Frigate Class" } } }
+			ship = { name = "ORP Górnik" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POL version_name = "1990 Frigate Class" } } }
+			ship = { name = "ORP Orzeł" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ORP Wilk" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POL version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ORP Dzik" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POL version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

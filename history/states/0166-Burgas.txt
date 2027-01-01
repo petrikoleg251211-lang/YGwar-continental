@@ -1,0 +1,27 @@
+state={
+	id=166
+	name="STATE_166"
+	manpower=214974
+	state_category=city
+	resources={
+		oil=6
+		rubber=6
+	}
+	history={
+		owner = BUL
+		add_core_of = BUL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			1098 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1098 10 }
+	}
+	provinces={
+		1098 1135 1155 1232 1250 1256 1284 1301 1304 1335
+	}
+}

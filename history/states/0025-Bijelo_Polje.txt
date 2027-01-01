@@ -1,0 +1,19 @@
+state={
+	id=25
+	name="STATE_25"
+	manpower=74217
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MNT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 6693 3 }
+	}
+	provinces={
+		6692 6693 6703 6704 6705 6710 6711 6712 6714 6718 6720 6721 6722 6724 6725 6729 6739 6740 6748 6754 6756 6758 6759
+	}
+}

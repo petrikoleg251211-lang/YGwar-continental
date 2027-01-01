@@ -1,0 +1,22 @@
+state={
+	id=680
+	name="STATE_680"
+	manpower=233739
+	state_category=large_town
+	history={
+		owner = ITA
+		add_core_of = ITA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			5700 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 5699 1 }
+	}
+	provinces={
+		5699 5700 5707
+	}
+}

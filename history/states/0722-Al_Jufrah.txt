@@ -1,0 +1,17 @@
+state={
+	id=722
+	name="STATE_722"
+	manpower=36277
+	state_category=wasteland
+	history={
+		owner = LBA
+		add_core_of = LBA
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 6104 1 }
+	}
+	provinces={
+		6104 6114 6145 6152 6156 6159 6161 6186 6195 6201 6266
+	}
+}

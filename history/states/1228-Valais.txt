@@ -1,0 +1,18 @@
+state={
+	id=1228
+	name="STATE_1228"
+	manpower=164615
+	state_category=town
+	history={
+		owner = SWI
+		add_core_of = SWI
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 13159 1 }
+	}
+	provinces={
+		13159 13175 13176 13178 13201
+	}
+}

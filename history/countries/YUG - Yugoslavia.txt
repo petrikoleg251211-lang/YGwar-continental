@@ -1,0 +1,98 @@
+capital = 40
+set_research_slots = 3
+set_stability = 0.60
+set_war_support = 0.20
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1989.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+add_ideas = {
+    partial_mobilization
+    export_focus
+    extensive_conscription
+}
+
+set_popularities = {
+    neutrality = 70
+    communism = 20
+    democratic = 10
+}
+
+add_ideas = {
+    YUG_federal_bureaucracy
+    YUG_economic_instability
+    YUG_republican_particularism
+    YUG_military_leadership_influence
+    YUG_transport_network
+    YUG_industrial_potential
+}
+
+set_variable = { federation_cohesion = 100 }
+set_variable = { YGwar_crisis_stage = 0 }
+set_variable = { YGwar_week_counter = 0 }
+set_variable = { militia_loyalty = 100 }
+
+recruit_character = YUG_YGwar_leader
+
+add_manpower = 700000
+
+oob = "YUG_OOB"
+
+# --- YGWAR_CONTINENTAL_ROSTER_START ---
+recruit_character = YUG_veljko_kadijevic
+recruit_character = YUG_blagoje_adzic
+recruit_character = YUG_zivota_panic
+recruit_character = YUG_aleksandar_vasiljevic
+recruit_character = YUG_milutin_kukanjac
+recruit_character = YUG_pavle_strugar
+recruit_character = YUG_konrad_kolsek
+recruit_character = YUG_andrija_raseta
+recruit_character = YUG_vladimir_trifunovic
+recruit_character = YUG_dragoljub_ojdanic
+recruit_character = YUG_stane_brovet
+recruit_character = YUG_mile_kandic
+recruit_character = YUG_miodrag_jokic
+
+# --- YGWAR_1990_TECH_START ---
+set_technology = {
+	ygwar_inf_1990 = 1
+	ygwar_at_1990 = 1
+	ygwar_mbt_1990 = 1
+	ygwar_ifv_1990 = 1
+	ygwar_arty_1990 = 1
+	ygwar_air_1990 = 1
+	ygwar_air_mig29_1990 = 1
+	ygwar_nav_koncar_1990 = 1
+	ygwar_nav_kotor_1990 = 1
+	ygwar_nav_heroj_1990 = 1
+	ygwar_comp_1990 = 1
+	ygwar_ind_1990 = 1
+}
+# --- YGWAR_1990_TECH_END ---
+
+# --- YGWAR_STAGE3_ARMIES_START ---
+set_naval_oob = "YUG_1990_jrm_navy"
+set_air_oob = "YUG_1990_rvpvo_air"
+add_equipment_to_stockpile = { type = yug_m70_equipment amount = 32000 producer = YUG }
+add_equipment_to_stockpile = { type = yug_m84_equipment amount = 340 producer = YUG }
+add_equipment_to_stockpile = { type = yug_t55_equipment amount = 650 producer = YUG }
+add_equipment_to_stockpile = { type = yug_m80_equipment amount = 520 producer = YUG }
+add_equipment_to_stockpile = { type = yug_bov_equipment amount = 600 producer = YUG }
+add_equipment_to_stockpile = { type = yug_2s1_equipment amount = 600 producer = YUG }
+add_equipment_to_stockpile = { type = yug_osa_equipment amount = 500 producer = YUG }
+add_equipment_to_stockpile = { type = yug_strela_equipment amount = 400 producer = YUG }
+add_equipment_to_stockpile = { type = support_equipment amount = 2200 producer = YUG }
+# --- YGWAR_STAGE3_ARMIES_END ---
+
+# --- YGWAR_ALL97_STAFF_START ---
+recruit_character = YUG_staff_army_chief
+recruit_character = YUG_staff_air_chief
+recruit_character = YUG_staff_navy_chief
+recruit_character = YUG_staff_econ_min
+recruit_character = YUG_staff_diplo_min
+recruit_character = YUG_staff_theorist
+# --- YGWAR_ALL97_STAFF_END ---

@@ -1,0 +1,21 @@
+state={
+	id=124
+	name="STATE_124"
+	manpower=55344
+	state_category=town
+	resources={
+		chromium=36
+	}
+	history={
+		owner = ALB
+		add_core_of = ALB
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 116 3 }
+	}
+	provinces={
+		85 101 116 124
+	}
+}

@@ -1,0 +1,20 @@
+From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
+14067;13456;sea;15588;-1;-1;-1;-1;BOSPHORUS_STRAIT;Bosphorus
+14075;13739;sea;15805;-1;-1;-1;-1;BOSPHORUS_STRAIT;Dardanelles
+12346;6852;sea;16657;-1;-1;-1;-1;GIBRALTAR_STRAIT;Strait of Gibraltar
+2134;2125;canal;15874;-1;-1;-1;-1;SUEZ_CANAL;Suez Canal
+11679;10871;sea;16958;-1;-1;-1;-1;;Kerch Strait
+5682;5264;sea;15840;-1;-1;-1;-1;;Strait of Messina
+3554;5672;sea;16572;-1;-1;-1;-1;;Strait of Bonifacio
+2093;13009;sea;16553;-1;-1;-1;-1;;Oresund
+2067;2103;sea;17502;-1;-1;-1;-1;;Great Belt
+14972;2116;sea;15762;-1;-1;-1;-1;;Bab-el-Mandeb
+8072;7294;sea;16578;-1;-1;-1;-1;;Strait of Hormuz
+1627;1720;sea;15563;-1;-1;-1;-1;;Krk-Cres Crossing
+1658;1722;sea;15416;-1;-1;-1;-1;;Split-Brac
+1722;1723;sea;17344;-1;-1;-1;-1;;Brac-Hvar
+4240;4142;sea;15083;-1;-1;-1;-1;;Rio-Antirrio
+2705;2711;sea;17405;-1;-1;-1;-1;;Estonia-Saaremaa
+13073;13140;sea;15162;-1;-1;-1;-1;;Sweden-Oland
+5383;5661;sea;15279;-1;-1;-1;-1;;Italy-Elba
+-1;-1;;-1;-1;-1;-1;-1;-1

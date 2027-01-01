@@ -1,0 +1,21 @@
+state={
+	id=702
+	name="STATE_702"
+	manpower=189530
+	state_category=city
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = KYR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 6021 5 }
+	}
+	provinces={
+		6021 6034 6035
+	}
+}

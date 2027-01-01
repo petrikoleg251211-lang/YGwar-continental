@@ -1,0 +1,20 @@
+units = {
+	fleet = {
+		name = "Egyptian Navy"
+		naval_base = 2127
+		task_force = {
+			name = "Egyptian Navy"
+			location = 2127
+			ship = { name = "ENS El Suez" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS Abou Qir" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS El Nasser" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS El Zaffer" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS Damyat" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS Rashid" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = EGY version_name = "1990 Frigate Class" } } }
+			ship = { name = "ENS Romeo 849" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = EGY version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ENS Romeo 852" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = EGY version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ENS Romeo 855" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = EGY version_name = "1990 Attack Submarine" } } }
+			ship = { name = "ENS Romeo 858" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = EGY version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

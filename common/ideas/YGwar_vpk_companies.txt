@@ -1,0 +1,690 @@
+# YGwar — 1990s VPK Defense Manufacturers & Industrial Concerns for all 97 nations
+ideas = {
+	tank_manufacturer = {
+		designer = yes
+		vpk_hit_taxila_pak = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = PAK }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_mzkt_blr = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = BLR }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { motorized_attack_factor = 0.06 army_armor_defence_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_patria_fin = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = FIN }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { winter_attrition_factor = -0.15 army_armor_defence_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_mowag_swi = {
+			picture = generic_tank_manufacturer_3
+			allowed = { original_tag = SWI }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_steyr_aus = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = AUS }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_speed_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_djuro_djakovic = {
+			picture = generic_tank_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = CRO original_tag = HRZ } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.06 production_speed_arms_factory_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_14_oktobar = {
+			picture = generic_tank_manufacturer_2
+			allowed = { OR = { original_tag = YUG original_tag = SER original_tag = MNT original_tag = RSB original_tag = RSK original_tag = VOJ } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.06 industrial_capacity_factory = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_uralvagonzavod = {
+			picture = generic_tank_manufacturer_1
+			allowed = { OR = { original_tag = SOV original_tag = RUS } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_khkbm_morozov = {
+			picture = generic_tank_manufacturer_2
+			allowed = { OR = { original_tag = UKR original_tag = SOV } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_defence_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_krauss_maffei = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = GER }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 army_armor_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_giat_nexter = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = FRA }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_vickers_defence = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = ENG }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_oto_melara = {
+			picture = generic_tank_manufacturer_3
+			allowed = { original_tag = ITA }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_speed_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_bumar_labedy = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = POL }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_fnss_tur = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = TUR }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_elvo_gre = {
+			picture = generic_tank_manufacturer_3
+			allowed = { original_tag = GRE }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_mantak_merkava = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = ISR }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.10 army_armor_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_aoi_factory200 = {
+			picture = generic_tank_manufacturer_1
+			allowed = { original_tag = EGY }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_hagglunds_swe = {
+			picture = generic_tank_manufacturer_3
+			allowed = { original_tag = SWE }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_santa_barbara = {
+			picture = generic_tank_manufacturer_2
+			allowed = { original_tag = SPR }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_skoda_cze = {
+			picture = generic_tank_manufacturer_1
+			allowed = { OR = { original_tag = CZE original_tag = SLO } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.15 }
+			modifier = { army_armor_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_universal_armor_90s = {
+			picture = generic_tank_manufacturer_3
+			allowed = { always = yes }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.12 }
+			modifier = { army_armor_defence_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	materiel_manufacturer = {
+		designer = yes
+		vpk_dio_per = {
+			picture = generic_artillery_manufacturer_1
+			allowed = { original_tag = PER }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_feg_hun = {
+			picture = generic_infantry_equipment_manufacturer_1
+			allowed = { original_tag = HUN }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_kongsberg_nor = {
+			picture = generic_artillery_manufacturer_2
+			allowed = { original_tag = NOR }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_cz_uhersky_cze = {
+			picture = generic_infantry_equipment_manufacturer_2
+			allowed = { OR = { original_tag = CZE original_tag = SLO } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_fn_herstal_bel = {
+			picture = generic_infantry_equipment_manufacturer_1
+			allowed = { original_tag = BEL }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_zastava_arms = {
+			picture = generic_infantry_equipment_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = SER original_tag = MNT original_tag = RSB original_tag = RSK original_tag = VOJ } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_sloboda_cacak = {
+			picture = generic_artillery_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = SER original_tag = MNT original_tag = RSB } }
+			cost = 150
+			research_bonus = { ygwar_arm_cat = 0.12 }
+			modifier = { army_artillery_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_pretis_igman = {
+			picture = generic_artillery_manufacturer_2
+			allowed = { OR = { original_tag = YUG original_tag = BOS } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.06 army_infantry_defence_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_rh_alan_cro = {
+			picture = generic_infantry_equipment_manufacturer_2
+			allowed = { OR = { original_tag = CRO original_tag = HRZ } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_tam_maribor = {
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = SVN } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.12 }
+			modifier = { motorized_attack_factor = 0.06 supply_consumption_factor = -0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_arsenal_bul = {
+			picture = generic_infantry_equipment_manufacturer_1
+			allowed = { original_tag = BUL }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_romarm_cugir = {
+			picture = generic_infantry_equipment_manufacturer_2
+			allowed = { original_tag = ROM }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_feg_raba_hun = {
+			picture = generic_motorized_equipment_manufacturer_1
+			allowed = { original_tag = HUN }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { motorized_defence_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_izhmash_sov = {
+			picture = generic_infantry_equipment_manufacturer_1
+			allowed = { OR = { original_tag = SOV original_tag = RUS } }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_hk_rheinmetall = {
+			picture = generic_artillery_manufacturer_1
+			allowed = { original_tag = GER }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_beretta_ita = {
+			picture = generic_infantry_equipment_manufacturer_2
+			allowed = { original_tag = ITA }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_infantry_attack_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_royal_ordnance = {
+			picture = generic_artillery_manufacturer_2
+			allowed = { original_tag = ENG }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_mkek_tur = {
+			picture = generic_artillery_manufacturer_1
+			allowed = { original_tag = TUR }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.15 }
+			modifier = { army_artillery_attack_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_universal_arsenal_90s = {
+			picture = generic_infantry_equipment_manufacturer_3
+			allowed = { always = yes }
+			cost = 150
+			research_bonus = { ygwar_inf_cat = 0.12 }
+			modifier = { army_infantry_attack_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	aircraft_manufacturer = {
+		designer = yes
+		vpk_iar_brasov_rom = {
+			picture = generic_air_manufacturer_1
+			allowed = { original_tag = ROM }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_cas_present_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_pilatus_swi = {
+			picture = generic_air_manufacturer_2
+			allowed = { original_tag = SWI }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_accidents_factor = -0.15 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_casa_spr = {
+			picture = generic_air_manufacturer_3
+			allowed = { original_tag = SPR }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_range_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_aero_vodochody_cze = {
+			picture = generic_air_manufacturer_1
+			allowed = { OR = { original_tag = CZE original_tag = SLO } }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_cas_present_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_fokker_hol = {
+			picture = generic_air_manufacturer_2
+			allowed = { original_tag = HOL }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_soko_mostar = {
+			picture = generic_air_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = BOS original_tag = HRZ original_tag = CRO } }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_cas_efficiency = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_utva_pancevo = {
+			picture = generic_air_manufacturer_2
+			allowed = { OR = { original_tag = YUG original_tag = SER original_tag = MNT original_tag = RSB original_tag = VOJ } }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_sukhoi_mig = {
+			picture = generic_air_manufacturer_1
+			allowed = { OR = { original_tag = SOV original_tag = RUS } }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_antonov_ukr = {
+			picture = generic_air_manufacturer_2
+			allowed = { original_tag = UKR }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_range_factor = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_dassault_fra = {
+			picture = generic_air_manufacturer_1
+			allowed = { original_tag = FRA }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_bae_eng = {
+			picture = generic_air_manufacturer_2
+			allowed = { original_tag = ENG }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_cas_efficiency = 0.08 air_superiority_efficiency = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_dasa_ger = {
+			picture = generic_air_manufacturer_3
+			allowed = { original_tag = GER }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_intercept_efficiency = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_alenia_ita = {
+			picture = generic_air_manufacturer_1
+			allowed = { original_tag = ITA }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_cas_efficiency = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_tai_tur = {
+			picture = generic_air_manufacturer_2
+			allowed = { original_tag = TUR }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_iai_isr = {
+			picture = generic_air_manufacturer_3
+			allowed = { original_tag = ISR }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_superiority_efficiency = 0.10 air_cas_efficiency = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_saab_swe = {
+			picture = generic_air_manufacturer_1
+			allowed = { original_tag = SWE }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.15 }
+			modifier = { air_intercept_efficiency = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_universal_air_90s = {
+			picture = generic_air_manufacturer_3
+			allowed = { always = yes }
+			cost = 150
+			research_bonus = { ygwar_air_cat = 0.12 }
+			modifier = { air_superiority_efficiency = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	naval_manufacturer = {
+		designer = yes
+		vpk_kockums_swe = {
+			picture = generic_naval_manufacturer_3
+			allowed = { original_tag = SWE }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { convoy_raiding_efficiency_factor = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_bazan_spr = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = SPR }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_damen_hol = {
+			picture = generic_naval_manufacturer_2
+			allowed = { original_tag = HOL }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { naval_speed_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_brodosplit_kraljevica = {
+			picture = generic_naval_manufacturer_1
+			allowed = { OR = { original_tag = YUG original_tag = CRO } }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_tivat_arsenal = {
+			picture = generic_naval_manufacturer_2
+			allowed = { OR = { original_tag = YUG original_tag = MNT original_tag = SER } }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { naval_hit_chance = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_sevmash_sov = {
+			picture = generic_naval_manufacturer_1
+			allowed = { OR = { original_tag = SOV original_tag = RUS } }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.12 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_mykolaiv_chsz = {
+			picture = generic_naval_manufacturer_2
+			allowed = { original_tag = UKR }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_blohm_voss = {
+			picture = generic_naval_manufacturer_3
+			allowed = { original_tag = GER }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { naval_coordination = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_dcns_fra = {
+			picture = generic_naval_manufacturer_1
+			allowed = { original_tag = FRA }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_vosper_eng = {
+			picture = generic_naval_manufacturer_2
+			allowed = { original_tag = ENG }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { naval_hit_chance = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_fincantieri_ita = {
+			picture = generic_naval_manufacturer_3
+			allowed = { original_tag = ITA }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.15 }
+			modifier = { industrial_capacity_dockyard = 0.10 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_universal_shipyard_90s = {
+			picture = generic_naval_manufacturer_2
+			allowed = { always = yes }
+			cost = 150
+			research_bonus = { ygwar_nav_cat = 0.12 }
+			modifier = { industrial_capacity_dockyard = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+	}
+	industrial_concern = {
+		designer = yes
+		vpk_abb_swi_swe = {
+			picture = generic_industrial_concern_1
+			allowed = { OR = { original_tag = SWI original_tag = SWE } }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.15 ygwar_elec_cat = 0.12 }
+			modifier = { production_speed_buildings_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_sonatrach_alg = {
+			picture = generic_refining_concern_1
+			allowed = { original_tag = ALG }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.15 }
+			modifier = { fuel_gain_factor = 0.15 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_philips_hol = {
+			picture = generic_electronics_concern_1
+			allowed = { original_tag = HOL }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { production_factory_max_efficiency_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_nokia_fin = {
+			picture = generic_electronics_concern_1
+			allowed = { original_tag = FIN }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 ygwar_ind_cat = 0.12 }
+			modifier = { production_speed_buildings_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_energoinvest_ina = {
+			picture = generic_industrial_concern_1
+			allowed = { OR = { original_tag = YUG original_tag = BOS original_tag = CRO original_tag = SER original_tag = SVN } }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.15 ygwar_elec_cat = 0.12 }
+			modifier = { production_speed_buildings_factor = 0.08 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_ei_nis = {
+			picture = generic_electronics_concern_1
+			allowed = { OR = { original_tag = YUG original_tag = SER original_tag = MNT original_tag = RSB } }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { research_speed_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_siemens_ger = {
+			picture = generic_electronics_concern_1
+			allowed = { original_tag = GER }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 ygwar_ind_cat = 0.12 }
+			modifier = { research_speed_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_thomson_csf = {
+			picture = generic_electronics_concern_2
+			allowed = { original_tag = FRA }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { research_speed_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_aselsan_tur = {
+			picture = generic_electronics_concern_1
+			allowed = { original_tag = TUR }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { research_speed_factor = 0.05 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_rafael_elbit = {
+			picture = generic_electronics_concern_2
+			allowed = { original_tag = ISR }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 }
+			modifier = { research_speed_factor = 0.07 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_gazprom_sov = {
+			picture = generic_industrial_concern_2
+			allowed = { OR = { original_tag = SOV original_tag = RUS } }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.15 }
+			modifier = { local_resources_factor = 0.12 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_pivdenmash_ukr = {
+			picture = generic_electronics_concern_1
+			allowed = { original_tag = UKR }
+			cost = 150
+			research_bonus = { ygwar_elec_cat = 0.15 ygwar_ind_cat = 0.12 }
+			modifier = { research_speed_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_aramco_sau = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = SAU }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.15 }
+			modifier = { local_resources_factor = 0.15 }
+			ai_will_do = { factor = 2 }
+		}
+		vpk_universal_industry_90s = {
+			picture = generic_industrial_concern_2
+			allowed = { always = yes }
+			cost = 150
+			research_bonus = { ygwar_ind_cat = 0.12 ygwar_elec_cat = 0.12 }
+			modifier = { production_speed_buildings_factor = 0.06 }
+			ai_will_do = { factor = 2 }
+		}
+	}
+}

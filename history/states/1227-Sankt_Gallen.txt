@@ -1,0 +1,20 @@
+state={
+	id=1227
+	name="STATE_1227"
+	manpower=450078
+	state_category=city
+	history={
+		owner = SWI
+		add_core_of = SWI
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 13147 5 }
+	}
+	provinces={
+		13147 13148 13157 13165 13166 13190 13196 13197
+	}
+}

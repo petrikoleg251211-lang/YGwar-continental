@@ -1,0 +1,20 @@
+state={
+	id=18
+	name="STATE_18"
+	manpower=189590
+	state_category=large_town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = VOJ
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 14794 3 }
+	}
+	provinces={
+		14794 14796 14797 14800 14805 14838 14844 14846 14851 14852 14858 14859 14870 14873 14875 14893 14895 14899 14905 14914 14926 14927 14932
+	}
+}

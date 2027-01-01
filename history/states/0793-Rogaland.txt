@@ -1,0 +1,26 @@
+state={
+	id=793
+	name="STATE_793"
+	manpower=134404
+	state_category=city
+	resources={
+		oil=72
+	}
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			7188 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7188 5 }
+	}
+	provinces={
+		7188 7203 7217 7219
+	}
+}

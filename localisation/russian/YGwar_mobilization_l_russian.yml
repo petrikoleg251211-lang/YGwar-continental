@@ -1,0 +1,11 @@
+﻿l_russian:
+ YGwar_yug_mobilization_cat:0 "Мобилизация, ТО и склады вооружений"
+ YGwar_yug_mobilization_cat_desc:0 "Призыв бригад территориальной обороны, спецподразделений милиции МВД, добровольцев и вскрытие складов ЮНА."
+ YGwar_mob_call_to_brigades:0 "Мобилизовать бригаду ТО"
+ YGwar_mob_call_to_brigades_desc:0 "Призвать резервистов территориальной обороны, вооружённых автоматами M70."
+ YGwar_mob_special_police:0 "Сформировать отряд спецполиции МВД"
+ YGwar_mob_special_police_desc:0 "Развернуть усиленные отряды милиции на бронемашинах BOV."
+ YGwar_mob_volunteer_paramilitaries:0 "Сформировать добровольческий отряд"
+ YGwar_mob_volunteer_paramilitaries_desc:0 "Направить военизированные отряды добровольцев на фронт ценой снижения стабильности."
+ YGwar_mob_open_jna_depots:0 "Вскрыть стратегические склады ЮНА"
+ YGwar_mob_open_jna_depots_desc:0 "Расконсервировать запасы стрелкового оружия, танков Т-55, артиллерии и ПТРК."

@@ -1,0 +1,24 @@
+state={
+	id=774
+	name="STATE_774"
+	manpower=856761
+	state_category=metropolis
+	history={
+		owner = MRT
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			7054 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 7054 15 }
+	}
+	provinces={
+		7054 7064 7066 7070 7081 7089 7090 7100 7105
+	}
+}

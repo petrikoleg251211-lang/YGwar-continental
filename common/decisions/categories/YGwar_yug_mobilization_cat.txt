@@ -1,0 +1,7 @@
+YGwar_yug_mobilization_cat = {
+	icon = decision_category_military_operation
+	priority = 92
+	visible = {
+		YGwar_is_yugoslav_tag = yes
+	}
+}

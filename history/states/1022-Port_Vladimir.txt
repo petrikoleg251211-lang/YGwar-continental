@@ -1,0 +1,29 @@
+state={
+	id=1022
+	name="STATE_1022"
+	manpower=271026
+	state_category=large_city
+	resources={
+		aluminium=20
+		steel=20
+	}
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			9335 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 9335 10 }
+		victory_points = { 9346 5 }
+	}
+	provinces={
+		9335 9346 9480 9509 9684 9736 9769 9776 9819 9851 9995 10150 10235 10484 10583 10595 10762 10812 11049 11160 11237 11313 11341 11615 11667
+	}
+}

@@ -1,0 +1,21 @@
+state={
+	id=907
+	name="STATE_907"
+	manpower=123585
+	state_category=town
+	resources={
+		tungsten=28
+	}
+	history={
+		owner = POR
+		add_core_of = POR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 8542 1 }
+	}
+	provinces={
+		8542 8567 8593 8609 8610 8625
+	}
+}

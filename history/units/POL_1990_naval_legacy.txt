@@ -1,0 +1,16 @@
+units = {
+	fleet = {
+		name = "Marynarka Wojenna"
+		naval_base = 8168
+		task_force = {
+			name = "Marynarka Wojenna"
+			location = 8168
+			ship = { name = "ORP Warszawa" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Kaszub" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Górnik" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Orzeł" definition = submarine equipment = { submarine_1 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Wilk" definition = submarine equipment = { submarine_1 = { amount = 1 owner = POL } } }
+			ship = { name = "ORP Dzik" definition = submarine equipment = { submarine_1 = { amount = 1 owner = POL } } }
+		}
+	}
+}

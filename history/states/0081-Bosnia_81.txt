@@ -1,0 +1,23 @@
+state={
+	id=81
+	name="STATE_81"
+	manpower=54738
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = RSB
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			4677 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 9279 3 }
+	}
+	provinces={
+		4677 9149 9154 9182 9191 9197 9208 9210 9219 9243 9244 9246 9251 9279
+	}
+}

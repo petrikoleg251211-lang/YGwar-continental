@@ -1,0 +1,17 @@
+state={
+	id=750
+	name="STATE_750"
+	manpower=43102
+	state_category=wasteland
+	history={
+		owner = MLI
+		add_core_of = MLI
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 6547 1 }
+	}
+	provinces={
+		6547 6587 6606 6646 6685
+	}
+}

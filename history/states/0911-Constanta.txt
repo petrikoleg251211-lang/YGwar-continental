@@ -1,0 +1,23 @@
+state={
+	id=911
+	name="STATE_911"
+	manpower=395996
+	state_category=large_city
+	history={
+		owner = ROM
+		add_core_of = ROM
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			8635 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 8635 10 }
+	}
+	provinces={
+		8635 8676 8683 8691 8730 8795 8815 8819 8823 8838 8852 8930 8935 9061 9068 9088 9100
+	}
+}

@@ -1,0 +1,23 @@
+state={
+	id=376
+	name="STATE_376"
+	manpower=206154
+	state_category=city
+	history={
+		owner = ENG
+		add_core_of = ENG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			2639 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2639 5 }
+	}
+	provinces={
+		2605 2609 2634 2635 2636 2637 2639 2644 2645 2650 2651 2652 2653 2654
+	}
+}

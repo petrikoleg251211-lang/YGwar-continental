@@ -1,0 +1,2652 @@
+characters = {
+	AFG_mohammad_najibullah = {
+		name = AFG_mohammad_najibullah
+		portraits = {
+			civilian = { large = "GFX_portrait_real_AFG_mohammad_najibullah" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ALG_chadli_bendjedid = {
+		name = ALG_chadli_bendjedid
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ALG_chadli_bendjedid" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ARM_levon_ter_petrosyan = {
+		name = ARM_levon_ter_petrosyan
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ARM_levon_ter_petrosyan" }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	AUS_franz_vranitzky = {
+		name = AUS_franz_vranitzky
+		portraits = {
+			civilian = { large = "GFX_portrait_real_AUS_franz_vranitzky" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	AZR_ayaz_mutallibov = {
+		name = AZR_ayaz_mutallibov
+		portraits = {
+			civilian = { large = "GFX_portrait_real_AZR_ayaz_mutallibov" }
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	BEL_wilfried_martens = {
+		name = BEL_wilfried_martens
+		portraits = {
+			civilian = { large = "GFX_portrait_real_BEL_wilfried_martens" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	BHR_isa_bin_salman = {
+		name = BHR_isa_bin_salman
+		portraits = {
+			civilian = { large = "GFX_portrait_real_BHR_isa_bin_salman" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	BLR_stanislav_shushkevich = {
+		name = BLR_stanislav_shushkevich
+		portraits = {
+			civilian = { large = "GFX_portrait_real_BLR_stanislav_shushkevich" }
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	CHA_hissene_habre = {
+		name = CHA_hissene_habre
+		portraits = {
+			civilian = { large = "GFX_portrait_real_CHA_hissene_habre" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	CHI_jiang_zemin = {
+		name = CHI_jiang_zemin
+		portraits = {
+			civilian = { large = "GFX_portrait_real_CHI_jiang_zemin" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	CYP_george_vassiliou = {
+		name = CYP_george_vassiliou
+		portraits = {
+			civilian = { large = "GFX_portrait_real_CYP_george_vassiliou" }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	CZE_vaclav_havel = {
+		name = CZE_vaclav_havel
+		portraits = {
+			civilian = { large = "GFX_portrait_real_CZE_vaclav_havel" }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	DDR_hans_modrow = {
+		name = DDR_hans_modrow
+		portraits = {
+			civilian = { large = "GFX_portrait_real_DDR_hans_modrow" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	DEN_poul_schluter = {
+		name = DEN_poul_schluter
+		portraits = {
+			civilian = { large = "GFX_portrait_real_DEN_poul_schluter" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	DJI_hassan_gouled_aptidon = {
+		name = DJI_hassan_gouled_aptidon
+		portraits = {
+			civilian = { large = "GFX_portrait_real_DJI_hassan_gouled_aptidon" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	EGY_hosni_mubarak = {
+		name = EGY_hosni_mubarak
+		portraits = {
+			civilian = { large = "GFX_portrait_real_EGY_hosni_mubarak" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ENG_margaret_thatcher = {
+		name = ENG_margaret_thatcher
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ENG_margaret_thatcher" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ERI_isaias_afwerki = {
+		name = ERI_isaias_afwerki
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ERI_isaias_afwerki" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	EST_arnold_ruutel = {
+		name = EST_arnold_ruutel
+		portraits = {
+			civilian = { large = "GFX_portrait_real_EST_arnold_ruutel" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ETH_mengistu_haile_mariam = {
+		name = ETH_mengistu_haile_mariam
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ETH_mengistu_haile_mariam" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	FIN_mauno_koivisto = {
+		name = FIN_mauno_koivisto
+		portraits = {
+			civilian = { large = "GFX_portrait_real_FIN_mauno_koivisto" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	FRA_francois_mitterrand = {
+		name = FRA_francois_mitterrand
+		portraits = {
+			civilian = { large = "GFX_portrait_real_FRA_francois_mitterrand" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GEO_zviad_gamsakhurdia = {
+		name = GEO_zviad_gamsakhurdia
+		portraits = {
+			civilian = { large = "GFX_portrait_real_GEO_zviad_gamsakhurdia" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GER_helmut_kohl = {
+		name = GER_helmut_kohl
+		portraits = {
+			civilian = { large = "GFX_portrait_real_GER_helmut_kohl" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GRE_konstantinos_mitsotakis = {
+		name = GRE_konstantinos_mitsotakis
+		portraits = {
+			civilian = { large = "GFX_portrait_real_GRE_konstantinos_mitsotakis" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	GRL_jonathan_motzfeldt = {
+		name = GRL_jonathan_motzfeldt
+		portraits = {
+			civilian = { large = "GFX_portrait_real_archival_civilian_90s" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	HOL_ruud_lubbers = {
+		name = HOL_ruud_lubbers
+		portraits = {
+			civilian = { large = "GFX_portrait_real_HOL_ruud_lubbers" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ICE_steingrimur_hermannsson = {
+		name = ICE_steingrimur_hermannsson
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ICE_steingrimur_hermannsson" }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	IRE_charles_haughey = {
+		name = IRE_charles_haughey
+		portraits = {
+			civilian = { large = "GFX_portrait_real_IRE_charles_haughey" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	IRQ_saddam_hussein = {
+		name = IRQ_saddam_hussein
+		portraits = {
+			civilian = { large = "GFX_portrait_real_IRQ_saddam_hussein" }
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ISR_yitzhak_shamir = {
+		name = ISR_yitzhak_shamir
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ISR_yitzhak_shamir" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ITA_giulio_andreotti = {
+		name = ITA_giulio_andreotti
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ITA_giulio_andreotti" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	JOR_king_hussein = {
+		name = JOR_king_hussein
+		portraits = {
+			civilian = { large = "GFX_portrait_real_JOR_king_hussein" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	KAZ_nursultan_nazarbayev = {
+		name = KAZ_nursultan_nazarbayev
+		portraits = {
+			civilian = { large = "GFX_portrait_real_KAZ_nursultan_nazarbayev" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	KUW_jaber_al_ahmad = {
+		name = KUW_jaber_al_ahmad
+		portraits = {
+			civilian = { large = "GFX_portrait_real_KUW_jaber_al_ahmad" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	KYR_askar_akayev = {
+		name = KYR_askar_akayev
+		portraits = {
+			civilian = { large = "GFX_portrait_real_KYR_askar_akayev" }
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	LAT_anatolijs_gorbunovs = {
+		name = LAT_anatolijs_gorbunovs
+		portraits = {
+			civilian = { large = "GFX_portrait_real_LAT_anatolijs_gorbunovs" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	LBA_muammar_gaddafi = {
+		name = LBA_muammar_gaddafi
+		portraits = {
+			civilian = { large = "GFX_portrait_real_LBA_muammar_gaddafi" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	LEB_elias_hrawi = {
+		name = LEB_elias_hrawi
+		portraits = {
+			civilian = { large = "GFX_portrait_real_LEB_elias_hrawi" }
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	LIT_vytautas_landsbergis = {
+		name = LIT_vytautas_landsbergis
+		portraits = {
+			civilian = { large = "GFX_portrait_real_LIT_vytautas_landsbergis" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	LUX_jacques_santer = {
+		name = LUX_jacques_santer
+		portraits = {
+			civilian = { large = "GFX_portrait_real_LUX_jacques_santer" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	MLI_moussa_traore = {
+		name = MLI_moussa_traore
+		portraits = {
+			civilian = { large = "GFX_portrait_real_MLI_moussa_traore" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	MLT_eddie_fenech_adami = {
+		name = MLT_eddie_fenech_adami
+		portraits = {
+			civilian = { large = "GFX_portrait_real_MLT_staff_theorist" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	MOL_mircea_snegur = {
+		name = MOL_mircea_snegur
+		portraits = {
+			civilian = { large = "GFX_portrait_real_MOL_mircea_snegur" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	MOR_king_hassan_ii = {
+		name = MOR_king_hassan_ii
+		portraits = {
+			civilian = { large = "GFX_portrait_real_MOR_king_hassan_ii" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	MRT_maaouya_ould_taya = {
+		name = MRT_maaouya_ould_taya
+		portraits = {
+			civilian = { large = "GFX_portrait_real_MRT_maaouya_ould_taya" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	NCY_rauf_denktas = {
+		name = NCY_rauf_denktas
+		portraits = {
+			civilian = { large = "GFX_portrait_real_NCY_rauf_denktas" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	NGA_ibrahim_babangida = {
+		name = NGA_ibrahim_babangida
+		portraits = {
+			civilian = { large = "GFX_portrait_real_archival_civilian_90s" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	NGR_ali_saibou = {
+		name = NGR_ali_saibou
+		portraits = {
+			civilian = { large = "GFX_portrait_real_NGR_ali_saibou" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	NOR_jan_p_syse = {
+		name = NOR_jan_p_syse
+		portraits = {
+			civilian = { large = "GFX_portrait_real_NOR_jan_p_syse" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	OMA_qaboos_bin_said = {
+		name = OMA_qaboos_bin_said
+		portraits = {
+			civilian = { large = "GFX_portrait_real_OMA_qaboos_bin_said" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	PAK_benazir_bhutto = {
+		name = PAK_benazir_bhutto
+		portraits = {
+			civilian = { large = "GFX_portrait_real_PAK_benazir_bhutto" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	PAL_yasser_arafat = {
+		name = PAL_yasser_arafat
+		portraits = {
+			civilian = { large = "GFX_portrait_real_PAL_yasser_arafat" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	PER_akbar_hashemi_rafsanjani = {
+		name = PER_akbar_hashemi_rafsanjani
+		portraits = {
+			civilian = { large = "GFX_portrait_real_PER_akbar_hashemi_rafsanjani" }
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	POL_wojciech_jaruzelski = {
+		name = POL_wojciech_jaruzelski
+		portraits = {
+			civilian = { large = "GFX_portrait_real_POL_wojciech_jaruzelski" }
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	POR_anibal_cavaco_silva = {
+		name = POR_anibal_cavaco_silva
+		portraits = {
+			civilian = { large = "GFX_portrait_real_POR_anibal_cavaco_silva" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	QAT_khalifa_bin_hamad = {
+		name = QAT_khalifa_bin_hamad
+		portraits = {
+			civilian = { large = "GFX_portrait_real_QAT_khalifa_bin_hamad" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	ROM_ion_iliescu = {
+		name = ROM_ion_iliescu
+		portraits = {
+			civilian = { large = "GFX_portrait_real_ROM_ion_iliescu" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	RUS_boris_yeltsin = {
+		name = RUS_boris_yeltsin
+		portraits = {
+			civilian = { large = "GFX_portrait_real_RUS_boris_yeltsin" }
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SAU_king_fahd = {
+		name = SAU_king_fahd
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SAU_king_fahd" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SEN_abdou_diouf = {
+		name = SEN_abdou_diouf
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SEN_abdou_diouf" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SLO_vladimir_meciar = {
+		name = SLO_vladimir_meciar
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SLO_vladimir_meciar" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SOM_siad_barre = {
+		name = SOM_siad_barre
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SOM_siad_barre" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SOV_mikhail_gorbachev = {
+		name = SOV_mikhail_gorbachev
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SOV_mikhail_gorbachev" }
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SPR_felipe_gonzalez = {
+		name = SPR_felipe_gonzalez
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SPR_felipe_gonzalez" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SUD_omar_al_bashir = {
+		name = SUD_omar_al_bashir
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SUD_omar_al_bashir" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SWE_ingvar_carlsson = {
+		name = SWE_ingvar_carlsson
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SWE_ingvar_carlsson" }
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SWI_arnold_koller = {
+		name = SWI_arnold_koller
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SWI_arnold_koller" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	SYR_hafez_al_assad = {
+		name = SYR_hafez_al_assad
+		portraits = {
+			civilian = { large = "GFX_portrait_real_SYR_hafez_al_assad" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	TAJ_rakhmon_nabiyev = {
+		name = TAJ_rakhmon_nabiyev
+		portraits = {
+			civilian = { large = "GFX_portrait_real_TAJ_rakhmon_nabiyev" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	TMS_saparmurat_niyazov = {
+		name = TMS_saparmurat_niyazov
+		portraits = {
+			civilian = { large = "GFX_portrait_real_TMS_saparmurat_niyazov" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	TUN_zine_el_abidine_ben_ali = {
+		name = TUN_zine_el_abidine_ben_ali
+		portraits = {
+			civilian = { large = "GFX_portrait_real_TUN_zine_el_abidine_ben_ali" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	TUR_turgut_ozal = {
+		name = TUR_turgut_ozal
+		portraits = {
+			civilian = { large = "GFX_portrait_real_TUR_turgut_ozal" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	UAE_zayed_bin_sultan = {
+		name = UAE_zayed_bin_sultan
+		portraits = {
+			civilian = { large = "GFX_portrait_real_UAE_zayed_bin_sultan" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	UKR_leonid_kravchuk = {
+		name = UKR_leonid_kravchuk
+		portraits = {
+			civilian = { large = "GFX_portrait_real_UKR_leonid_kravchuk" }
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	UZB_islam_karimov = {
+		name = UZB_islam_karimov
+		portraits = {
+			civilian = { large = "GFX_portrait_real_UZB_islam_karimov" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	WES_mohamed_abdelaziz = {
+		name = WES_mohamed_abdelaziz
+		portraits = {
+			civilian = { large = "GFX_portrait_real_WES_mohamed_abdelaziz" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	YEM_ali_abdullah_saleh = {
+		name = YEM_ali_abdullah_saleh
+		portraits = {
+			civilian = { large = "GFX_portrait_real_YEM_ali_abdullah_saleh" }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "2100.1.1.1"
+			id = -1
+		}
+	}
+	AFG_shahnawaz_tanai = {
+		name = AFG_shahnawaz_tanai
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { commando hill_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	AFG_mohammad_aslam_watanjar = {
+		name = AFG_mohammad_aslam_watanjar
+		portraits = {
+			army = { large = "GFX_portrait_real_AFG_staff_navy_chief" }
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ALG_khaled_nezzar = {
+		name = ALG_khaled_nezzar
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		field_marshal = {
+			traits = { desert_fox career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ALG_mohamed_lamari = {
+		name = ALG_mohamed_lamari
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { commando hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	AUS_othmar_tauschitz = {
+		name = AUS_othmar_tauschitz
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	AUS_karl_majcen = {
+		name = AUS_karl_majcen
+		portraits = {
+			army = { large = "GFX_portrait_real_AUS_staff_army_chief" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	BEL_jose_charlier = {
+		name = BEL_jose_charlier
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { career_officer armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CZE_miroslav_vacek = {
+		name = CZE_miroslav_vacek
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		field_marshal = {
+			traits = { armor_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CZE_anton_slimak = {
+		name = CZE_anton_slimak
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	CZE_karel_pezl = {
+		name = CZE_karel_pezl
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { thorough_planner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	DDR_theodor_hoffmann = {
+		name = DDR_theodor_hoffmann
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	DDR_manfred_gratz = {
+		name = DDR_manfred_gratz
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer thorough_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	DDR_horst_stechbarth = {
+		name = DDR_horst_stechbarth
+		portraits = {
+			army = { large = "GFX_portrait_real_DDR_horst_stechbarth" }
+		}
+		corps_commander = {
+			traits = { panzer_leader old_guard }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	DDR_hendrik_born = {
+		name = DDR_hendrik_born
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	DEN_jorgen_lyng = {
+		name = DEN_jorgen_lyng
+		portraits = {
+			army = { large = "GFX_portrait_real_DEN_staff_army_chief" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	EGY_youssef_sabri_abu_taleb = {
+		name = EGY_youssef_sabri_abu_taleb
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	EGY_mohamed_hussein_tantawi = {
+		name = EGY_mohamed_hussein_tantawi
+		portraits = {
+			army = { large = "GFX_portrait_real_EGY_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { desert_fox organisational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	EGY_salah_halabi = {
+		name = EGY_salah_halabi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	EGY_ahmed_ali_fadel = {
+		name = EGY_ahmed_ali_fadel
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	ENG_richard_vincent = {
+		name = ENG_richard_vincent
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { organisational_leader thorough_planner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	ENG_john_chapple = {
+		name = ENG_john_chapple
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ENG_peter_de_la_billiere = {
+		name = ENG_peter_de_la_billiere
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { commando desert_fox brilliant_strategist }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	ENG_michael_rose = {
+		name = ENG_michael_rose
+		portraits = {
+			army = { large = "GFX_portrait_real_ENG_michael_rose" }
+		}
+		corps_commander = {
+			traits = { commando hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ENG_rupert_smith = {
+		name = ENG_rupert_smith
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer brilliant_strategist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	ENG_mike_jackson = {
+		name = ENG_mike_jackson
+		portraits = {
+			army = { large = "GFX_portrait_real_ENG_mike_jackson" }
+		}
+		corps_commander = {
+			traits = { commando infantry_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ENG_julian_oswald = {
+		name = ENG_julian_oswald
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician fleet_protector }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+	ETH_merid_negussie = {
+		name = ETH_merid_negussie
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	FIN_jan_klenberg = {
+		name = FIN_jan_klenberg
+		portraits = {
+			navy = { large = "GFX_portrait_real_FIN_staff_army_chief" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+	FIN_gustav_hagglund = {
+		name = FIN_gustav_hagglund
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	FRA_maurice_schmitt = {
+		name = FRA_maurice_schmitt
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { career_officer organisational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	FRA_jacques_lanxade = {
+		name = FRA_jacques_lanxade
+		portraits = {
+			army = { large = "GFX_portrait_real_FRA_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { thorough_planner defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	FRA_michel_roquejeoffre = {
+		name = FRA_michel_roquejeoffre
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox fast_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	FRA_philippe_morillon = {
+		name = FRA_philippe_morillon
+		portraits = {
+			army = { large = "GFX_portrait_real_FRA_philippe_morillon" }
+		}
+		corps_commander = {
+			traits = { hill_fighter career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	FRA_bernard_janvier = {
+		name = FRA_bernard_janvier
+		portraits = {
+			army = { large = "GFX_portrait_real_FRA_bernard_janvier" }
+		}
+		corps_commander = {
+			traits = { commando armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	FRA_alain_coatanea = {
+		name = FRA_alain_coatanea
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician ironside }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	GER_dieter_wellershoff = {
+		name = GER_dieter_wellershoff
+		portraits = {
+			army = { large = "GFX_portrait_real_GER_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { organisational_leader defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	GER_klaus_naumann = {
+		name = GER_klaus_naumann
+		portraits = {
+			army = { large = "GFX_portrait_real_GER_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { brilliant_strategist thorough_planner }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	GER_henning_von_ondarza = {
+		name = GER_henning_von_ondarza
+		portraits = {
+			army = { large = "GFX_portrait_real_GER_henning_von_ondarza" }
+		}
+		corps_commander = {
+			traits = { panzer_leader armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GER_helge_hansen = {
+		name = GER_helge_hansen
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer fast_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GER_hans_joachim_mann = {
+		name = GER_hans_joachim_mann
+		portraits = {
+			navy = { large = "GFX_portrait_real_GER_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	GRE_ioannis_verivakis = {
+		name = GRE_ioannis_verivakis
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine hill_fighter }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GRE_dimitrios_skarvelis = {
+		name = GRE_dimitrios_skarvelis
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	GRE_christos_lymberis = {
+		name = GRE_christos_lymberis
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	GRE_evangelos_lagaras = {
+		name = GRE_evangelos_lagaras
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician blockade_runner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	HOL_peter_graaff = {
+		name = HOL_peter_graaff
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	HOL_arie_van_der_vlis = {
+		name = HOL_arie_van_der_vlis
+		portraits = {
+			army = { large = "GFX_portrait_real_HOL_arie_van_der_vlis" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	HOL_hendrik_van_foreest = {
+		name = HOL_hendrik_van_foreest
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	IRE_james_parker = {
+		name = IRE_james_parker
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	IRQ_izzat_ibrahim_al_douri = {
+		name = IRQ_izzat_ibrahim_al_douri
+		portraits = {
+			army = { large = "GFX_portrait_real_IRQ_izzat_ibrahim_al_douri" }
+		}
+		field_marshal = {
+			traits = { politically_connected old_guard }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	IRQ_nizar_al_khazraji = {
+		name = IRQ_nizar_al_khazraji
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	IRQ_hussein_rashid = {
+		name = IRQ_hussein_rashid
+		portraits = {
+			army = { large = "GFX_portrait_real_IRQ_hussein_rashid" }
+		}
+		corps_commander = {
+			traits = { armor_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	IRQ_maher_abd_al_rashid = {
+		name = IRQ_maher_abd_al_rashid
+		portraits = {
+			army = { large = "GFX_portrait_real_IRQ_maher_abd_al_rashid" }
+		}
+		corps_commander = {
+			traits = { panzer_leader war_hero }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	IRQ_sultan_hashim_ahmad = {
+		name = IRQ_sultan_hashim_ahmad
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	IRQ_iyad_futayyih_al_rawi = {
+		name = IRQ_iyad_futayyih_al_rawi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer war_hero }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ISR_dan_shomron = {
+		name = ISR_dan_shomron
+		portraits = {
+			army = { large = "GFX_portrait_real_ISR_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { commando brilliant_strategist offensive_doctrine }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	ISR_ehud_barak = {
+		name = ISR_ehud_barak
+		portraits = {
+			army = { large = "GFX_portrait_real_ISR_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { commando brilliant_strategist fast_planner }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	ISR_amnon_lipkin_shahak = {
+		name = ISR_amnon_lipkin_shahak
+		portraits = {
+			army = { large = "GFX_portrait_real_ISR_amnon_lipkin_shahak" }
+		}
+		corps_commander = {
+			traits = { commando desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	ISR_yitzhak_mordechai = {
+		name = ISR_yitzhak_mordechai
+		portraits = {
+			army = { large = "GFX_portrait_real_ISR_yitzhak_mordechai" }
+		}
+		corps_commander = {
+			traits = { infantry_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ISR_micha_ram = {
+		name = ISR_micha_ram
+		portraits = {
+			navy = { large = "GFX_portrait_real_ISR_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { superior_tactician blockade_runner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	ITA_domenico_corcione = {
+		name = ITA_domenico_corcione
+		portraits = {
+			army = { large = "GFX_portrait_real_ITA_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { trait_engineer organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	ITA_goffredo_canino = {
+		name = ITA_goffredo_canino
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ITA_bruno_loi = {
+		name = ITA_bruno_loi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { commando urban_assault_specialist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ITA_fabio_mini = {
+		name = ITA_fabio_mini
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter thorough_planner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ITA_guido_venturoni = {
+		name = ITA_guido_venturoni
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician fleet_protector }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	JOR_zaid_ibn_shaker = {
+		name = JOR_zaid_ibn_shaker
+		portraits = {
+			army = { large = "GFX_portrait_real_JOR_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { armor_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	JOR_fathi_abu_taleb = {
+		name = JOR_fathi_abu_taleb
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	LBA_abu_bakr_yunis_jabr = {
+		name = LBA_abu_bakr_yunis_jabr
+		portraits = {
+			army = { large = "GFX_portrait_real_LBA_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { desert_fox politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	LBA_mustafa_al_kharoubi = {
+		name = LBA_mustafa_al_kharoubi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MOR_abdelaziz_bennani = {
+		name = MOR_abdelaziz_bennani
+		portraits = {
+			army = { large = "GFX_portrait_real_MOR_staff_army_chief" }
+		}
+		corps_commander = {
+			traits = { desert_fox career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	MOR_hosni_benslimane = {
+		name = MOR_hosni_benslimane
+		portraits = {
+			army = { large = "GFX_portrait_real_MOR_hosni_benslimane" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	NOR_torolf_rein = {
+		name = NOR_torolf_rein
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	NOR_arne_solli = {
+		name = NOR_arne_solli
+		portraits = {
+			army = { large = "GFX_portrait_real_NOR_arne_solli" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	PAK_mirza_aslam_beg = {
+		name = PAK_mirza_aslam_beg
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		field_marshal = {
+			traits = { career_officer organisational_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	PAK_asif_nawaz = {
+		name = PAK_asif_nawaz
+		portraits = {
+			army = { large = "GFX_portrait_real_PAK_asif_nawaz" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	PER_ali_shahbazi = {
+		name = PER_ali_shahbazi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	PER_mohsen_rezaee = {
+		name = PER_mohsen_rezaee
+		portraits = {
+			army = { large = "GFX_portrait_real_PER_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { infantry_officer war_hero }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	PER_yahya_rahim_safavi = {
+		name = PER_yahya_rahim_safavi
+		portraits = {
+			army = { large = "GFX_portrait_real_PER_yahya_rahim_safavi" }
+		}
+		corps_commander = {
+			traits = { hill_fighter infantry_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	PER_ali_sayyad_shirazi = {
+		name = PER_ali_sayyad_shirazi
+		portraits = {
+			army = { large = "GFX_portrait_real_PER_ali_sayyad_shirazi" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist trait_mountaineer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	PER_ali_shamkhani = {
+		name = PER_ali_shamkhani
+		portraits = {
+			navy = { large = "GFX_portrait_real_PER_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { blockade_runner seawolf }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	POL_florian_siwicki = {
+		name = POL_florian_siwicki
+		portraits = {
+			army = { large = "GFX_portrait_real_POL_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { old_guard defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	POL_jozef_uzycki = {
+		name = POL_jozef_uzycki
+		portraits = {
+			army = { large = "GFX_portrait_real_POL_jozef_uzycki" }
+		}
+		corps_commander = {
+			traits = { career_officer thorough_planner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	POL_tadeusz_wilecki = {
+		name = POL_tadeusz_wilecki
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer panzer_leader }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	POL_romuald_waga = {
+		name = POL_romuald_waga
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	POR_soares_carneiro = {
+		name = POR_soares_carneiro
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	POR_antonio_andrade_silva = {
+		name = POR_antonio_andrade_silva
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	ROM_victor_stanculescu = {
+		name = ROM_victor_stanculescu
+		portraits = {
+			army = { large = "GFX_portrait_real_ROM_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { organisational_leader politically_connected }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	ROM_nicolae_militaru = {
+		name = ROM_nicolae_militaru
+		portraits = {
+			army = { large = "GFX_portrait_real_ROM_nicolae_militaru" }
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ROM_dumitru_cioflina = {
+		name = ROM_dumitru_cioflina
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	ROM_gheorghe_anghelescu = {
+		name = ROM_gheorghe_anghelescu
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	RUS_pavel_grachev_rus = {
+		name = RUS_pavel_grachev_rus
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		field_marshal = {
+			traits = { commando offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	RUS_boris_gromov_rus = {
+		name = RUS_boris_gromov_rus
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	RUS_alexander_lebed_rus = {
+		name = RUS_alexander_lebed_rus
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { commando war_hero }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	RUS_igor_kasatonov = {
+		name = RUS_igor_kasatonov
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	SAU_khalid_bin_sultan = {
+		name = SAU_khalid_bin_sultan
+		portraits = {
+			army = { large = "GFX_portrait_real_SAU_khalid_bin_sultan" }
+		}
+		field_marshal = {
+			traits = { desert_fox organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SAU_mohammed_al_hammad = {
+		name = SAU_mohammed_al_hammad
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_dmitry_yazov = {
+		name = SOV_dmitry_yazov
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_dmitry_yazov" }
+		}
+		field_marshal = {
+			traits = { old_guard defensive_doctrine organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SOV_mikhail_moiseyev = {
+		name = SOV_mikhail_moiseyev
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { career_officer thorough_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_pavel_grachev = {
+		name = SOV_pavel_grachev
+		portraits = {
+			army = { large = "GFX_portrait_real_RUS_staff_army_chief" }
+		}
+		corps_commander = {
+			traits = { commando war_hero }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SOV_boris_gromov = {
+		name = SOV_boris_gromov
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_boris_gromov" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist hill_fighter logistics_wizard }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SOV_alexander_lebed = {
+		name = SOV_alexander_lebed
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_alexander_lebed" }
+		}
+		corps_commander = {
+			traits = { commando infantry_officer war_hero }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SOV_valentin_varennikov = {
+		name = SOV_valentin_varennikov
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_valentin_varennikov" }
+		}
+		corps_commander = {
+			traits = { old_guard armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_viktor_dubynin = {
+		name = SOV_viktor_dubynin
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { panzer_leader career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_viktor_samsonov = {
+		name = SOV_viktor_samsonov
+		portraits = {
+			army = { large = "GFX_portrait_real_SOV_viktor_samsonov" }
+		}
+		corps_commander = {
+			traits = { career_officer thorough_planner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SOV_vladimir_chernavin = {
+		name = SOV_vladimir_chernavin
+		portraits = {
+			navy = { large = "GFX_portrait_real_SOV_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { seawolf superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+	SOV_felix_gromov = {
+		name = SOV_felix_gromov
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { ironside fleet_protector }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	SPR_gonzalo_puigcerver = {
+		name = SPR_gonzalo_puigcerver
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { career_officer organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SPR_jose_rodrigo = {
+		name = SPR_jose_rodrigo
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SPR_carlos_vila_miranda = {
+		name = SPR_carlos_vila_miranda
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	SUD_al_zubair_mohammed_salih = {
+		name = SUD_al_zubair_mohammed_salih
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SWE_bengt_gustafsson = {
+		name = SWE_bengt_gustafsson
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SWE_ake_sagren = {
+		name = SWE_ake_sagren
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SWE_dick_borjesson = {
+		name = SWE_dick_borjesson
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	SWI_heinz_hasler = {
+		name = SWI_heinz_hasler
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_western_army" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine trait_mountaineer }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	SWI_arthur_liener = {
+		name = SWI_arthur_liener
+		portraits = {
+			army = { large = "GFX_portrait_real_SWI_staff_navy_chief" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SYR_mustafa_tlass = {
+		name = SYR_mustafa_tlass
+		portraits = {
+			army = { large = "GFX_portrait_real_SYR_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { politically_connected old_guard }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SYR_hikmat_al_shihabi = {
+		name = SYR_hikmat_al_shihabi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { career_officer thorough_planner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SYR_ali_aslan = {
+		name = SYR_ali_aslan
+		portraits = {
+			army = { large = "GFX_portrait_real_SYR_ali_aslan" }
+		}
+		corps_commander = {
+			traits = { armor_officer desert_fox }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	TUN_youssef_barakat = {
+		name = TUN_youssef_barakat
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	TUR_necip_torumtay = {
+		name = TUR_necip_torumtay
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	TUR_dogan_gures = {
+		name = TUR_dogan_gures
+		portraits = {
+			army = { large = "GFX_portrait_real_TUR_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { armor_officer offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	TUR_ismail_hakki_karadayi = {
+		name = TUR_ismail_hakki_karadayi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter thorough_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	TUR_cevik_bir = {
+		name = TUR_cevik_bir
+		portraits = {
+			army = { large = "GFX_portrait_real_TUR_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { armor_officer fast_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	TUR_orhan_karabulut = {
+		name = TUR_orhan_karabulut
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician ironside }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+	UKR_kostiantyn_morozov = {
+		name = UKR_kostiantyn_morozov
+		portraits = {
+			army = { large = "GFX_portrait_real_UKR_kostiantyn_morozov" }
+		}
+		field_marshal = {
+			traits = { organisational_leader defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	UKR_anatoliy_lopata = {
+		name = UKR_anatoliy_lopata
+		portraits = {
+			army = { large = "GFX_portrait_real_UKR_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { career_officer thorough_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	UKR_ivan_bizhan = {
+		name = UKR_ivan_bizhan
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_eastern_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	UKR_borys_kozhyn = {
+		name = UKR_borys_kozhyn
+		portraits = {
+			navy = { large = "GFX_portrait_real_UKR_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	YEM_ali_mohsen_al_ahmar = {
+		name = YEM_ali_mohsen_al_ahmar
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_mena_army" }
+		}
+		corps_commander = {
+			traits = { desert_fox hill_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}

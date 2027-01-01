@@ -1,0 +1,19 @@
+state={
+	id=30
+	name="STATE_30"
+	manpower=84458
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = VOJ
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 14793 3 }
+	}
+	provinces={
+		14793 14813 14814 14815 14816 14821 14830 14831 14853 14855 14872 14881 14885 14887 14908
+	}
+}

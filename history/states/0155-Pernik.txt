@@ -1,0 +1,20 @@
+state={
+	id=155
+	name="STATE_155"
+	manpower=102556
+	state_category=city
+	history={
+		owner = BUL
+		add_core_of = BUL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 1103 5 }
+	}
+	provinces={
+		1103 1208 1243 1248 1261 1264 1277 1282 1286 1314
+	}
+}

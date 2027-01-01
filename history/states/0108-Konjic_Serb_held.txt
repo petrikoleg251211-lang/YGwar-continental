@@ -1,0 +1,19 @@
+state={
+	id=108
+	name="STATE_108"
+	manpower=9640
+	state_category=rural
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = RSB
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 9187 3 }
+	}
+	provinces={
+		9165 9187 9209 9226 9264 9274 9285
+	}
+}

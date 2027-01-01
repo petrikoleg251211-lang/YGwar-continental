@@ -1,0 +1,19 @@
+units = {
+	fleet = {
+		name = "Jugoslavenska Ratna Mornarica"
+		naval_base = 12884
+		task_force = {
+			name = "Jugoslavenska Ratna Mornarica"
+			location = 12884
+			ship = { name = "VPBR-31 Split" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = YUG version_name = "1990 Frigate Class" } } }
+			ship = { name = "VPBR-32 Koper" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = YUG version_name = "1990 Frigate Class" } } }
+			ship = { name = "VPBR-33 Kotor" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = YUG version_name = "1990 Frigate Class" } } }
+			ship = { name = "VPBR-34 Pula" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = YUG version_name = "1990 Frigate Class" } } }
+			ship = { name = "P-821 Heroj" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = YUG version_name = "1990 Attack Submarine" } } }
+			ship = { name = "P-822 Junak" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = YUG version_name = "1990 Attack Submarine" } } }
+			ship = { name = "P-823 Uskok" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = YUG version_name = "1990 Attack Submarine" } } }
+			ship = { name = "P-831 Sava" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = YUG version_name = "1990 Attack Submarine" } } }
+			ship = { name = "P-832 Drava" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = YUG version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

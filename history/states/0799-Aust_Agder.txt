@@ -1,0 +1,20 @@
+state={
+	id=799
+	name="STATE_799"
+	manpower=41105
+	state_category=pastoral
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 1
+			7196 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7196 1 }
+	}
+	provinces={
+		7196 7238 7264 7266 7271
+	}
+}

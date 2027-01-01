@@ -1,0 +1,18 @@
+state={
+	id=474
+	name="STATE_474"
+	manpower=135113
+	state_category=town
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 2978 1 }
+	}
+	provinces={
+		2978 3005 3110 3249 3322 3499
+	}
+}

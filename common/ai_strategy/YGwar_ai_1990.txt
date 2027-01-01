@@ -1,0 +1,62 @@
+# YGwar — 1990-2000 AI Production & Force Ratio Strategies
+
+YGwar_yugoslav_production_1990 = {
+	allowed = {
+		OR = {
+			original_tag = YUG
+			original_tag = SVN
+			original_tag = CRO
+			original_tag = BOS
+			original_tag = SER
+			original_tag = MNT
+			original_tag = MAC
+			original_tag = VOJ
+			original_tag = KOS
+			original_tag = RSB
+			original_tag = RSK
+			original_tag = HRZ
+		}
+	}
+	enable = { always = yes }
+	abort = { always = no }
+
+	ai_strategy = { type = role_ratio id = infantry value = 60 }
+	ai_strategy = { type = role_ratio id = armor value = 20 }
+	ai_strategy = { type = role_ratio id = garrison value = 10 }
+	ai_strategy = { type = equipment_production_factor id = infantry value = 45 }
+	ai_strategy = { type = equipment_production_factor id = artillery value = 25 }
+	ai_strategy = { type = equipment_production_factor id = armor value = 20 }
+	ai_strategy = { type = equipment_production_factor id = fighter value = 15 }
+	ai_strategy = { type = equipment_production_factor id = cas value = 12 }
+}
+
+YGwar_continental_balanced_ai_1990 = {
+	enable = {
+		NOT = {
+			OR = {
+				original_tag = YUG
+				original_tag = SVN
+				original_tag = CRO
+				original_tag = BOS
+				original_tag = SER
+				original_tag = MNT
+				original_tag = MAC
+				original_tag = VOJ
+				original_tag = KOS
+				original_tag = RSB
+				original_tag = RSK
+				original_tag = HRZ
+			}
+		}
+	}
+	abort = { always = no }
+
+	ai_strategy = { type = role_ratio id = infantry value = 55 }
+	ai_strategy = { type = role_ratio id = armor value = 25 }
+	ai_strategy = { type = role_ratio id = garrison value = 10 }
+	ai_strategy = { type = equipment_production_factor id = infantry value = 40 }
+	ai_strategy = { type = equipment_production_factor id = artillery value = 20 }
+	ai_strategy = { type = equipment_production_factor id = armor value = 25 }
+	ai_strategy = { type = equipment_production_factor id = fighter value = 20 }
+	ai_strategy = { type = equipment_production_factor id = cas value = 15 }
+}

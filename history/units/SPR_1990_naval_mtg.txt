@@ -1,0 +1,28 @@
+units = {
+	fleet = {
+		name = "Armada Española"
+		naval_base = 12311
+		task_force = {
+			name = "Armada Española"
+			location = 12311
+			ship = { name = "SPS Príncipe de Asturias" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SPR version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "SPS Baleares" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = SPR version_name = "1990 Guided Missile Cruiser" } } }
+			ship = { name = "SPS Andalucía" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Cataluña" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Asturias" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Extremadura" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Santa María" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Victoria" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Numancia" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Reina Sofía" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Descubierta" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Diana" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SPR version_name = "1990 Frigate Class" } } }
+			ship = { name = "SPS Galerna" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "SPS Siroco" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "SPS Mistral" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "SPS Tramontana" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "SPS Delfín" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "SPS Tonina" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SPR version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

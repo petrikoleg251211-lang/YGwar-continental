@@ -1,0 +1,21 @@
+state={
+	id=55
+	name="STATE_55"
+	manpower=213366
+	state_category=city
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = VOJ
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 14789 10 }
+	}
+	provinces={
+		14789 14803 14806 14811 14818 14822 14825 14834 14837 14854 14857 14863 14882 14901 14902 14912 14925 14931 14933
+	}
+}

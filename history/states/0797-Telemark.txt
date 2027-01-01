@@ -1,0 +1,20 @@
+state={
+	id=797
+	name="STATE_797"
+	manpower=55491
+	state_category=rural
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 2
+			7193 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7193 1 }
+	}
+	provinces={
+		7193 7241 7243
+	}
+}

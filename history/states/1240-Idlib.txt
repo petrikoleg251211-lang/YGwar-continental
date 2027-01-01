@@ -1,0 +1,20 @@
+state={
+	id=1240
+	name="STATE_1240"
+	manpower=781026
+	state_category=city
+	history={
+		owner = SYR
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 13213 5 }
+	}
+	provinces={
+		13213 13226 13228 13230 13235 13244 13267 13282 13289 13290
+	}
+}

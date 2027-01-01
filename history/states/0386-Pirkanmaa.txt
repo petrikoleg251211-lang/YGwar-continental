@@ -1,0 +1,20 @@
+state={
+	id=386
+	name="STATE_386"
+	manpower=156378
+	state_category=large_city
+	history={
+		owner = FIN
+		add_core_of = FIN
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 2730 10 }
+	}
+	provinces={
+		2730 2754 2757 2779 2787 2792 2814
+	}
+}

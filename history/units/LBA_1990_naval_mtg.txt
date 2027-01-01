@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Libyan Navy"
+		naval_base = 6083
+		task_force = {
+			name = "Libyan Navy"
+			location = 6083
+			ship = { name = "Al Hani" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = LBA version_name = "1990 Frigate Class" } } }
+			ship = { name = "Al Qirdabiya" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = LBA version_name = "1990 Frigate Class" } } }
+			ship = { name = "Dat Assawari" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = LBA version_name = "1990 Frigate Class" } } }
+			ship = { name = "Al Badr" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = LBA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "Al Fateh" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = LBA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "Al Ahad" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = LBA version_name = "1990 Attack Submarine" } } }
+			ship = { name = "Al Mitraka" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = LBA version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

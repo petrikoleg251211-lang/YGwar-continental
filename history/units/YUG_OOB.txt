@@ -1,0 +1,588 @@
+# YGwar Stage 3 — JNA, Territorial Defense (TO), Special Police (MUP), Paramilitaries
+division_template = {
+	name = "Механізована бригада ЮНА"
+	regiments = {
+		yug_mbt_battalion = { x = 0 y = 0 }
+		yug_mbt_battalion = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		mechanized = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Піхотна бригада ЮНА"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Бригада Територіальної оборони (ТО)"
+	regiments = {
+		yug_to_militia = { x = 0 y = 0 }
+		yug_to_militia = { x = 0 y = 1 }
+		yug_to_militia = { x = 0 y = 2 }
+		yug_to_militia = { x = 1 y = 0 }
+		yug_to_militia = { x = 1 y = 1 }
+		yug_to_militia = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Спеціальна поліція (МВС)"
+	regiments = {
+		yug_milicija = { x = 0 y = 0 }
+		yug_milicija = { x = 0 y = 1 }
+		yug_milicija = { x = 0 y = 2 }
+		yug_milicija = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Воєнізоване формування"
+	regiments = {
+		yug_paramilitary = { x = 0 y = 0 }
+		yug_paramilitary = { x = 0 y = 1 }
+		yug_paramilitary = { x = 0 y = 2 }
+		yug_paramilitary = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	# 1-ша Воєнна область (Сербія)
+	division = {
+		name = "1-та механізована бригада ЮНА"
+		location = 11882
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "2-та механізована бригада ЮНА"
+		location = 11881
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "3-та механізована бригада ЮНА"
+		location = 11883
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "4-та механізована бригада ЮНА"
+		location = 11891
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "5-та піхотна бригада ЮНА"
+		location = 11881
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "6-та піхотна бригада ЮНА"
+		location = 11883
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "7-та піхотна бригада ЮНА"
+		location = 11891
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "8-та піхотна бригада ЮНА"
+		location = 11885
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "9-та піхотна бригада ЮНА"
+		location = 11887
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "10-та піхотна бригада ЮНА"
+		location = 11890
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "11-та піхотна бригада ЮНА"
+		location = 11888
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО SER №1"
+		location = 11883
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО SER №2"
+		location = 11891
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО SER №3"
+		location = 11885
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції SER №1"
+		location = 11882
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції SER №2"
+		location = 11881
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# Новосадський корпус (Воєводина)
+	division = {
+		name = "17-та механізована бригада ЮНА"
+		location = 14789
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "18-та механізована бригада ЮНА"
+		location = 14790
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "19-та піхотна бригада ЮНА"
+		location = 14790
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "20-та піхотна бригада ЮНА"
+		location = 14795
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "21-та піхотна бригада ЮНА"
+		location = 14794
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО VOJ №1"
+		location = 14795
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО VOJ №2"
+		location = 14794
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції VOJ №1"
+		location = 14789
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# Приштинський корпус (Косово)
+	division = {
+		name = "25-та механізована бригада ЮНА"
+		location = 5931
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "26-та піхотна бригада ЮНА"
+		location = 5932
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "27-та піхотна бригада ЮНА"
+		location = 6006
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО KOS №1"
+		location = 6006
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції KOS №1"
+		location = 5931
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції KOS №2"
+		location = 5932
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# 5-та Воєнна область (Хорватія)
+	division = {
+		name = "31-та механізована бригада ЮНА"
+		location = 1396
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "32-та механізована бригада ЮНА"
+		location = 1646
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "33-та механізована бригада ЮНА"
+		location = 1463
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "34-та піхотна бригада ЮНА"
+		location = 1646
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "35-та піхотна бригада ЮНА"
+		location = 1463
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "36-та піхотна бригада ЮНА"
+		location = 1608
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "37-та піхотна бригада ЮНА"
+		location = 1398
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "38-та піхотна бригада ЮНА"
+		location = 1429
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО CRO №1"
+		location = 1463
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО CRO №2"
+		location = 1608
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО CRO №3"
+		location = 1398
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції CRO №1"
+		location = 1396
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# Сараєвсько-Баньялуцький корпус (БіГ)
+	division = {
+		name = "43-та механізована бригада ЮНА"
+		location = 1020
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "44-та механізована бригада ЮНА"
+		location = 9145
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "45-та піхотна бригада ЮНА"
+		location = 9145
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "46-та піхотна бригада ЮНА"
+		location = 1019
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "47-та піхотна бригада ЮНА"
+		location = 4663
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "48-та піхотна бригада ЮНА"
+		location = 1018
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "49-та піхотна бригада ЮНА"
+		location = 9290
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО BOS №1"
+		location = 1019
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО BOS №2"
+		location = 4663
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО BOS №3"
+		location = 1018
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції BOS №1"
+		location = 1020
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# Люблянський корпус (Словенія)
+	division = {
+		name = "54-та механізована бригада ЮНА"
+		location = 12879
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "55-та піхотна бригада ЮНА"
+		location = 12880
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "56-та піхотна бригада ЮНА"
+		location = 12893
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО SVN №1"
+		location = 12893
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО SVN №2"
+		location = 12890
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції SVN №1"
+		location = 12879
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# Титоградський корпус (Чорногорія)
+	division = {
+		name = "60-та механізована бригада ЮНА"
+		location = 6689
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "61-та піхотна бригада ЮНА"
+		location = 6755
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "62-та піхотна бригада ЮНА"
+		location = 6693
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО MNT №1"
+		location = 6693
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції MNT №1"
+		location = 6689
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+	# 3-тя Воєнна область (Македонія)
+	division = {
+		name = "65-та механізована бригада ЮНА"
+		location = 6372
+		division_template = "Механізована бригада ЮНА"
+		start_experience_factor = 0.45
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "66-та піхотна бригада ЮНА"
+		location = 6411
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "67-та піхотна бригада ЮНА"
+		location = 6388
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "68-та піхотна бригада ЮНА"
+		location = 6367
+		division_template = "Піхотна бригада ЮНА"
+		start_experience_factor = 0.30
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО MAC №1"
+		location = 6388
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Бригада ТО MAC №2"
+		location = 6367
+		division_template = "Бригада Територіальної оборони (ТО)"
+		start_experience_factor = 0.25
+		start_equipment_factor = 1.00
+	}
+	division = {
+		name = "Спецзагін міліції MAC №1"
+		location = 6372
+		division_template = "Спеціальна поліція (МВС)"
+		start_experience_factor = 0.35
+		start_equipment_factor = 1.00
+	}
+}

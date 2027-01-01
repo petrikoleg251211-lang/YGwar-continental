@@ -1,0 +1,19 @@
+state={
+	id=384
+	name="STATE_384"
+	manpower=184901
+	state_category=large_town
+	history={
+		owner = ETH
+		add_core_of = ETH
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 2722 1 }
+	}
+	provinces={
+		2722 2725 2726 2727
+	}
+}

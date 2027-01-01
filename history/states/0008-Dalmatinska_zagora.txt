@@ -1,0 +1,22 @@
+state={
+	id=8
+	name="STATE_8"
+	manpower=26216
+	state_category=rural
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		add_core_of = RSK
+		buildings = {
+			infrastructure = 2
+			1585 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1429 3 }
+	}
+	provinces={
+		1429 1456 1467 1521 1557 1564 1585 1589 1594 1604 1641 1662 1677 1682 1717
+	}
+}

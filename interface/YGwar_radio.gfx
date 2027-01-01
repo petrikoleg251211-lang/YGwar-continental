@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_YGwar_radio_album_art"
+		texturefile = "gfx/interface/topbar/musicplayer/ygwar_radio_cover.dds"
+		noOfFrames = 2
+	}
+}

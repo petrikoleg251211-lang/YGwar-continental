@@ -1,0 +1,1164 @@
+characters = {
+	ALB_prokop_murra = {
+		name = ALB_prokop_murra
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		field_marshal = {
+			traits = { old_guard defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ALB_kico_mustaqi = {
+		name = ALB_kico_mustaqi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	ALB_ilia_vasho = {
+		name = ALB_ilia_vasho
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	ALB_ndue_jaku = {
+		name = ALB_ndue_jaku
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+	BOS_sefer_halilovic = {
+		name = BOS_sefer_halilovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		field_marshal = {
+			traits = { offensive_doctrine hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	BOS_rasim_delic = {
+		name = BOS_rasim_delic
+		portraits = {
+			army = { large = "GFX_portrait_real_BOS_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	BOS_atif_dudakovic = {
+		name = BOS_atif_dudakovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist trickster hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	BOS_jovan_divjak = {
+		name = BOS_jovan_divjak
+		portraits = {
+			army = { large = "GFX_portrait_real_BOS_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	BOS_stjepan_siber = {
+		name = BOS_stjepan_siber
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	BOS_mehmed_alagic = {
+		name = BOS_mehmed_alagic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer infantry_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	BOS_mustafa_hajrulahovic = {
+		name = BOS_mustafa_hajrulahovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	BOS_izet_nanic = {
+		name = BOS_izet_nanic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { commando hill_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	BOS_naser_oric = {
+		name = BOS_naser_oric
+		portraits = {
+			army = { large = "GFX_portrait_real_BOS_naser_oric" }
+		}
+		corps_commander = {
+			traits = { trickster hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	BUL_dobri_dzhurov = {
+		name = BUL_dobri_dzhurov
+		portraits = {
+			army = { large = "GFX_portrait_real_BUL_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { old_guard defensive_doctrine organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	BUL_hristo_dobrev = {
+		name = BUL_hristo_dobrev
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	BUL_radnyu_minchev = {
+		name = BUL_radnyu_minchev
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	BUL_lyuben_petrov = {
+		name = BUL_lyuben_petrov
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	BUL_vasil_yanakiev = {
+		name = BUL_vasil_yanakiev
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	CRO_janko_bobetko = {
+		name = CRO_janko_bobetko
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { brilliant_strategist offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_anton_tus = {
+		name = CRO_anton_tus
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { organisational_leader defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	CRO_martin_spegelj = {
+		name = CRO_martin_spegelj
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_martin_spegelj" }
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_ante_gotovina = {
+		name = CRO_ante_gotovina
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_ante_gotovina" }
+		}
+		corps_commander = {
+			traits = { commando panzer_leader trickster }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_petar_stipetic = {
+		name = CRO_petar_stipetic
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_petar_stipetic" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist infantry_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	CRO_mladen_markac = {
+		name = CRO_mladen_markac
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_mladen_markac" }
+		}
+		corps_commander = {
+			traits = { commando trait_mountaineer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	CRO_blago_zadro = {
+		name = CRO_blago_zadro
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_blago_zadro" }
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist war_hero }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CRO_rahim_ademi = {
+		name = CRO_rahim_ademi
+		portraits = {
+			army = { large = "GFX_portrait_real_CRO_rahim_ademi" }
+		}
+		corps_commander = {
+			traits = { hill_fighter infantry_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	CRO_mirko_norac = {
+		name = CRO_mirko_norac
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	CRO_sveto_letica = {
+		name = CRO_sveto_letica
+		portraits = {
+			navy = { large = "GFX_portrait_real_CRO_staff_navy_chief" }
+		}
+		navy_leader = {
+			traits = { fleet_protector blockade_runner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	HRZ_milivoj_petkovic = {
+		name = HRZ_milivoj_petkovic
+		portraits = {
+			army = { large = "GFX_portrait_real_HRZ_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	HRZ_slobodan_praljak = {
+		name = HRZ_slobodan_praljak
+		portraits = {
+			army = { large = "GFX_portrait_real_HRZ_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { trait_reckless hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	HRZ_ante_roso = {
+		name = HRZ_ante_roso
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	HRZ_tihomir_blaskic = {
+		name = HRZ_tihomir_blaskic
+		portraits = {
+			army = { large = "GFX_portrait_real_HRZ_tihomir_blaskic" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	HUN_kalman_lorincz = {
+		name = HUN_kalman_lorincz
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	HUN_laszlo_borsits = {
+		name = HUN_laszlo_borsits
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { thorough_planner infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	HUN_janos_deak = {
+		name = HUN_janos_deak
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	HUN_ferenc_vegh = {
+		name = HUN_ferenc_vegh
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	KOS_agim_ceku = {
+		name = KOS_agim_ceku
+		portraits = {
+			army = { large = "GFX_portrait_real_KOS_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { commando hill_fighter offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	KOS_sylejman_selimi = {
+		name = KOS_sylejman_selimi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter trickster }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	KOS_ramush_haradinaj = {
+		name = KOS_ramush_haradinaj
+		portraits = {
+			army = { large = "GFX_portrait_real_KOS_staff_theorist" }
+		}
+		corps_commander = {
+			traits = { commando trait_mountaineer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	KOS_rrustem_mustafa = {
+		name = KOS_rrustem_mustafa
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MAC_mitre_arsovski = {
+		name = MAC_mitre_arsovski
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	MAC_dragoljub_bocinov = {
+		name = MAC_dragoljub_bocinov
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	MAC_jovan_andrevski = {
+		name = MAC_jovan_andrevski
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	MNT_jevrem_cokic = {
+		name = MNT_jevrem_cokic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MNT_radomir_damjanovic = {
+		name = MNT_radomir_damjanovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MNT_milan_zec = {
+		name = MNT_milan_zec
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	RSB_ratko_mladic = {
+		name = RSB_ratko_mladic
+		portraits = {
+			army = { large = "GFX_portrait_real_RSB_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { offensive_doctrine hill_fighter armor_officer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	RSB_manojlo_milovanovic = {
+		name = RSB_manojlo_milovanovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer thorough_planner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+	RSB_momir_talic = {
+		name = RSB_momir_talic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { panzer_leader armor_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	RSB_novica_simic = {
+		name = RSB_novica_simic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer fast_planner }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	RSB_stanislav_galic = {
+		name = RSB_stanislav_galic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	RSB_radislav_krstic = {
+		name = RSB_radislav_krstic
+		portraits = {
+			army = { large = "GFX_portrait_real_RSB_radislav_krstic" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	RSB_milan_gvero = {
+		name = RSB_milan_gvero
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	RSK_mile_mrksic = {
+		name = RSK_mile_mrksic
+		portraits = {
+			army = { large = "GFX_portrait_real_RSK_staff_theorist" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	RSK_milan_celeketi = {
+		name = RSK_milan_celeketi
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	RSK_mile_novakovic = {
+		name = RSK_mile_novakovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	RSK_borislav_djukic = {
+		name = RSK_borislav_djukic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_engineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	RSK_dusan_loncar = {
+		name = RSK_dusan_loncar
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	SER_momcilo_perisic = {
+		name = SER_momcilo_perisic
+		portraits = {
+			army = { large = "GFX_portrait_real_SER_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { career_officer defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SER_nebojsa_pavkovic = {
+		name = SER_nebojsa_pavkovic
+		portraits = {
+			army = { large = "GFX_portrait_real_SER_nebojsa_pavkovic" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SER_vladimir_lazarevic = {
+		name = SER_vladimir_lazarevic
+		portraits = {
+			army = { large = "GFX_portrait_real_SER_vladimir_lazarevic" }
+		}
+		corps_commander = {
+			traits = { trait_mountaineer career_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SER_bozidar_delic = {
+		name = SER_bozidar_delic
+		portraits = {
+			army = { large = "GFX_portrait_real_SER_bozidar_delic" }
+		}
+		corps_commander = {
+			traits = { infantry_officer trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SER_ljubisa_velickovic = {
+		name = SER_ljubisa_velickovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SVN_janez_slapar = {
+		name = SVN_janez_slapar
+		portraits = {
+			army = { large = "GFX_portrait_real_SVN_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { defensive_doctrine trait_mountaineer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	SVN_albin_gutman = {
+		name = SVN_albin_gutman
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	SVN_tone_krkovic = {
+		name = SVN_tone_krkovic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { commando trickster }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	SVN_mirko_munda = {
+		name = SVN_mirko_munda
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	SVN_iztok_podbregar = {
+		name = SVN_iztok_podbregar
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	VOJ_andrija_biorcevic = {
+		name = VOJ_andrija_biorcevic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	VOJ_mladen_bratic = {
+		name = VOJ_mladen_bratic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	YUG_veljko_kadijevic = {
+		name = YUG_veljko_kadijevic
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_staff_army_chief" }
+		}
+		field_marshal = {
+			traits = { old_guard defensive_doctrine organisational_leader }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	YUG_blagoje_adzic = {
+		name = YUG_blagoje_adzic
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_blagoje_adzic" }
+		}
+		field_marshal = {
+			traits = { career_officer offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	YUG_zivota_panic = {
+		name = YUG_zivota_panic
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_zivota_panic" }
+		}
+		corps_commander = {
+			traits = { armor_officer thorough_planner }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	YUG_aleksandar_vasiljevic = {
+		name = YUG_aleksandar_vasiljevic
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { politically_connected trickster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	YUG_milutin_kukanjac = {
+		name = YUG_milutin_kukanjac
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	YUG_pavle_strugar = {
+		name = YUG_pavle_strugar
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { career_officer trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	YUG_konrad_kolsek = {
+		name = YUG_konrad_kolsek
+		portraits = {
+			army = { large = "GFX_portrait_real_archival_balkan_army" }
+		}
+		corps_commander = {
+			traits = { trait_cautious infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	YUG_andrija_raseta = {
+		name = YUG_andrija_raseta
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_andrija_raseta" }
+		}
+		corps_commander = {
+			traits = { armor_officer career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	YUG_vladimir_trifunovic = {
+		name = YUG_vladimir_trifunovic
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_vladimir_trifunovic" }
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	YUG_dragoljub_ojdanic = {
+		name = YUG_dragoljub_ojdanic
+		portraits = {
+			army = { large = "GFX_portrait_real_YUG_dragoljub_ojdanic" }
+		}
+		corps_commander = {
+			traits = { infantry_officer hill_fighter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	YUG_stane_brovet = {
+		name = YUG_stane_brovet
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { superior_tactician }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	YUG_mile_kandic = {
+		name = YUG_mile_kandic
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+	YUG_miodrag_jokic = {
+		name = YUG_miodrag_jokic
+		portraits = {
+			navy = { large = "GFX_portrait_real_archival_naval_admiral" }
+		}
+		navy_leader = {
+			traits = { ironside }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+	}
+}

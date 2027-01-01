@@ -1,0 +1,26 @@
+state={
+	id=883
+	name="STATE_883"
+	manpower=1962685
+	state_category=large_city
+	resources={
+		rubber=10
+		steel=46
+	}
+	history={
+		owner = POL
+		add_core_of = POL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 8085 10 }
+		victory_points = { 8089 5 }
+		victory_points = { 8093 5 }
+	}
+	provinces={
+		8085 8089 8093 8094 8096 8097 8106 8112 8113 8138 8145 8151 8186 8198 8209 8228 8276 8314 8325 8441 8488
+	}
+}

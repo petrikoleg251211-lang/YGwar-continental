@@ -1,0 +1,19 @@
+# YGwar 1990-2000 Research Tree Folders & Categories (7 dedicated tabs)
+technology_categories = {
+	ygwar_inf_cat
+	ygwar_arm_cat
+	ygwar_air_cat
+	ygwar_nav_cat
+	ygwar_elec_cat
+	ygwar_ind_cat
+}
+
+technology_folders = {
+	ygwar_infantry_folder = { ledger = army }
+	ygwar_armor_folder = { ledger = army }
+	ygwar_artillery_folder = { ledger = army }
+	ygwar_air_folder = { ledger = air }
+	ygwar_navy_folder = { ledger = navy }
+	ygwar_electronics_folder = { ledger = all }
+	ygwar_industry_folder = { ledger = civilian }
+}

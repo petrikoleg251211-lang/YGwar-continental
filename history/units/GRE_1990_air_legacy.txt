@@ -1,0 +1,10 @@
+air_wings = {
+	532 = {
+		fighter_equipment_0 = { owner = "GRE" amount = 90 }
+		tac_bomber_equipment_0 = { owner = "GRE" amount = 40 }
+	}
+	548 = {
+		fighter_equipment_0 = { owner = "GRE" amount = 90 }
+		tac_bomber_equipment_0 = { owner = "GRE" amount = 40 }
+	}
+}

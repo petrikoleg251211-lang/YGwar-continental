@@ -1,0 +1,33 @@
+units = {
+	fleet = {
+		name = "Marina Militare Italiana"
+		naval_base = 5252
+		task_force = {
+			name = "Marina Militare Italiana"
+			location = 5252
+			ship = { name = "ITS Giuseppe Garibaldi" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Vittorio Veneto" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Andrea Doria" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Audace" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Ardito" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Maestrale" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Grecale" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Libeccio" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Scirocco" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Aliseo" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Euro" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Espero" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Zeffiro" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Lupo" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Sagittario" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Nazario Sauro" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Carlo Fecia di Cossato" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Leonardo da Vinci" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Guglielmo Marconi" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Salvatore Pelosi" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Giuliano Prini" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Enrico Toti" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+			ship = { name = "ITS Attilio Bagnolini" definition = submarine equipment = { submarine_1 = { amount = 1 owner = ITA } } }
+		}
+	}
+}

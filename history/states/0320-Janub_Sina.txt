@@ -1,0 +1,24 @@
+state={
+	id=320
+	name="STATE_320"
+	manpower=98942
+	state_category=town
+	resources={
+		oil=44
+	}
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			2118 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2118 1 }
+	}
+	provinces={
+		2118 2119 2122 2123 2124
+	}
+}

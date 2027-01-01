@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Søværnet"
+		naval_base = 2093
+		task_force = {
+			name = "Søværnet"
+			location = 2093
+			ship = { name = "HDMS Niels Juel" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Olfert Fischer" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Peter Tordenskiold" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Thetis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Tumleren" definition = submarine equipment = { submarine_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Sælen" definition = submarine equipment = { submarine_1 = { amount = 1 owner = DEN } } }
+			ship = { name = "HDMS Springeren" definition = submarine equipment = { submarine_1 = { amount = 1 owner = DEN } } }
+		}
+	}
+}

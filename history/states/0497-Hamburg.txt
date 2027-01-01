@@ -1,0 +1,22 @@
+state={
+	id=497
+	name="STATE_497"
+	manpower=791663
+	state_category=metropolis
+	history={
+		owner = GER
+		add_core_of = GER
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 3609 15 }
+		victory_points = { 3674 5 }
+		victory_points = { 3808 5 }
+	}
+	provinces={
+		3609 3642 3658 3674 3808 3864
+	}
+}

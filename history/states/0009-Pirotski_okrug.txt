@@ -1,0 +1,19 @@
+state={
+	id=9
+	name="STATE_9"
+	manpower=65091
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 11897 3 }
+	}
+	provinces={
+		11897 11930 11942 11956 11966 11974 11977 12023 12053 12061 12070 12072 12089 12127 12148 12161 12215
+	}
+}

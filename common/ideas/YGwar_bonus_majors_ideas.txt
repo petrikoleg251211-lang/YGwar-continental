@@ -1,0 +1,135 @@
+ideas = {
+	country = {
+		# UKR
+		UKR_euro_atlantic_vector = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				research_speed_factor = 0.07
+				trade_opinion_factor = 0.20
+				democratic_drift = 0.05
+			}
+		}
+		UKR_sovereign_deterrence_shield = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.14
+				war_support_factor = 0.12
+				political_power_gain = 0.12
+			}
+		}
+		UKR_dnipro_industrial_heartland = {
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.12
+				local_resources_factor = 0.12
+			}
+		}
+		UKR_modern_zsu_90s = {
+			picture = generic_army_war_college
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_org_factor = 0.08
+				planning_speed = 0.10
+			}
+		}
+
+		# POL
+		POL_balcerowicz_growth_boom = {
+			picture = generic_goods_red_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.14
+				consumer_goods_factor = -0.06
+			}
+		}
+		POL_nato_eastern_anchor = {
+			picture = generic_democratic_drift_bonus
+			modifier = {
+				army_org_factor = 0.08
+				research_speed_factor = 0.06
+				political_power_gain = 0.12
+			}
+		}
+		POL_intermarium_vision_spirit = {
+			picture = generic_morale_bonus
+			modifier = {
+				war_support_factor = 0.12
+				conscription = 0.015
+				justify_war_goal_time = -0.25
+			}
+		}
+		POL_modern_wojsko_polskie_90s = {
+			picture = generic_infantry_bonus
+			modifier = {
+				army_armor_attack_factor = 0.08
+				special_forces_attack_factor = 0.10
+				army_defence_factor = 0.06
+			}
+		}
+
+		# ISR
+		ISR_iron_wall_security = {
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_core_defence_factor = 0.15
+				air_intercept_efficiency = 0.12
+				mobilization_speed = 0.25
+			}
+		}
+		ISR_oslo_diplomatic_dividend = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.15
+				trade_opinion_factor = 0.20
+			}
+		}
+		ISR_silicon_wadi_boom = {
+			picture = generic_research_bonus
+			modifier = {
+				research_speed_factor = 0.10
+				industrial_capacity_factory = 0.10
+			}
+		}
+		ISR_idf_90s_superiority = {
+			picture = generic_air_bonus
+			modifier = {
+				air_superiority_efficiency = 0.12
+				army_armor_attack_factor = 0.10
+				planning_speed = 0.15
+			}
+		}
+
+		# EGY
+		EGY_cairo_arab_leadership = {
+			picture = generic_pp_unity_bonus
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.08
+				trade_opinion_factor = 0.18
+			}
+		}
+		EGY_suez_maritime_revenues = {
+			picture = generic_coastal_defense_ships
+			modifier = {
+				consumer_goods_factor = -0.06
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		EGY_nile_regional_deterrence = {
+			picture = generic_manpower_bonus
+			modifier = {
+				war_support_factor = 0.10
+				conscription = 0.015
+				army_core_defence_factor = 0.08
+			}
+		}
+		EGY_modern_egyptian_army_90s = {
+			picture = generic_army_war_college
+			modifier = {
+				army_armor_attack_factor = 0.10
+				army_org_factor = 0.08
+				air_superiority_efficiency = 0.08
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+state={
+	id=3
+	name="STATE_3"
+	manpower=17231
+	state_category=town
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			1608 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1608 3 }
+	}
+	provinces={
+		1451 1484 1553 1608 1731
+	}
+}

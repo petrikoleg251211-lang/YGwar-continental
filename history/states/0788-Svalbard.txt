@@ -1,0 +1,20 @@
+state={
+	id=788
+	name="STATE_788"
+	manpower=5000
+	state_category=wasteland
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 1
+			7171 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7171 1 }
+	}
+	provinces={
+		7165 7166 7167 7168 7169 7170 7171 7172 7173 7174 7175 7176 7177 7178 7179 7180 7181 7182 7183
+	}
+}

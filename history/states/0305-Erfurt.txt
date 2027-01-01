@@ -1,0 +1,21 @@
+state={
+	id=305
+	name="STATE_305"
+	manpower=981741
+	state_category=city
+	history={
+		owner = DDR
+		add_core_of = DDR
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 1872 10 }
+	}
+	provinces={
+		1872 1875 1883 1889 1891 1893 1897 1900 1902 1927 1932 1936 1939 1948 1951 1958 1962 1976 1979 1984 1998 2014 2019 2021 2022
+	}
+}

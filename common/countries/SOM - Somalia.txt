@@ -1,0 +1,4 @@
+graphical_culture = african_gfx
+graphical_culture_2d = african_2d
+color = rgb { 95 165 220 }
+color_ui = rgb { 95 165 220 }

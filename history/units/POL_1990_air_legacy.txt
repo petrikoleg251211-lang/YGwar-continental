@@ -1,0 +1,10 @@
+air_wings = {
+	883 = {
+		fighter_equipment_0 = { owner = "POL" amount = 90 }
+		tac_bomber_equipment_0 = { owner = "POL" amount = 45 }
+	}
+	882 = {
+		fighter_equipment_0 = { owner = "POL" amount = 90 }
+		tac_bomber_equipment_0 = { owner = "POL" amount = 45 }
+	}
+}

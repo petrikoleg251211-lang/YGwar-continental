@@ -1,0 +1,23 @@
+state={
+	id=533
+	name="STATE_533"
+	manpower=695084
+	state_category=city
+	history={
+		owner = GRE
+		add_core_of = GRE
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			4142 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 4142 5 }
+	}
+	provinces={
+		4142 4160 4169 4173 4177 4178 4182 4189 4193 4199 4200 4208 4217 4230 4232 4235 4237 4239 4241 4242 4243 4247 4249 4256 4266 4268 4271 4272 4277 4279 4283 4286 4298 4299 4305 4310 4311 4312 4321 4322 4326 4346 4361 4362 4363 4366
+	}
+}

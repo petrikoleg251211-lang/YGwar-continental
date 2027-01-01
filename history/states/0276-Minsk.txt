@@ -1,0 +1,21 @@
+state={
+	id=276
+	name="STATE_276"
+	manpower=1169291
+	state_category=metropolis
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = BLR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 815 15 }
+	}
+	provinces={
+		815 823 830 833 841 846 847 851 852 857 859 860 866 887 889 890 894 901 910 925 933 944 945 958 960 977 985 991
+	}
+}

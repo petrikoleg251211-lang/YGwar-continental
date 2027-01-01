@@ -1,0 +1,20 @@
+state={
+	id=312
+	name="STATE_312"
+	manpower=13825
+	state_category=rural
+	history={
+		owner = DEN
+		add_core_of = DEN
+		buildings = {
+			infrastructure = 2
+			2045 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2045 1 }
+	}
+	provinces={
+		2045 2046 2047
+	}
+}

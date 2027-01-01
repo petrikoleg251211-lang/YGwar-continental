@@ -1,0 +1,23 @@
+state={
+	id=315
+	name="STATE_315"
+	manpower=234557
+	state_category=city
+	history={
+		owner = DEN
+		add_core_of = DEN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			2050 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2050 5 }
+	}
+	provinces={
+		2050 2063 2064 2074 2075 2077 2082 2083 2084 2087 2092
+	}
+}

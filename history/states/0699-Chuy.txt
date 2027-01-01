@@ -1,0 +1,21 @@
+state={
+	id=699
+	name="STATE_699"
+	manpower=1045044
+	state_category=metropolis
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = KYR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 6017 15 }
+	}
+	provinces={
+		6017 6022 6023 6024 6025 6037
+	}
+}

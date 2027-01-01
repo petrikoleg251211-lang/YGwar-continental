@@ -1,0 +1,20 @@
+state={
+	id=187
+	name="STATE_187"
+	manpower=2077189
+	state_category=large_city
+	history={
+		owner = AFG
+		add_core_of = AFG
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 5 10 }
+	}
+	provinces={
+		5 14 16 21 23 26 48 60 61
+	}
+}

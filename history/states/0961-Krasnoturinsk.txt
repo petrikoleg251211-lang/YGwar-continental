@@ -1,0 +1,19 @@
+state={
+	id=961
+	name="STATE_961"
+	manpower=126736
+	state_category=town
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 9469 5 }
+	}
+	provinces={
+		9469 9603 9607 9830 10299 10909 10930 11147 11423
+	}
+}

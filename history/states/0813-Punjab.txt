@@ -1,0 +1,20 @@
+state={
+	id=813
+	name="STATE_813"
+	manpower=966366
+	state_category=city
+	history={
+		owner = PAK
+		add_core_of = PAK
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 7321 5 }
+	}
+	provinces={
+		7321 7325 7340 7371
+	}
+}

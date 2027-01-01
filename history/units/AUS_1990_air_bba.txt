@@ -1,0 +1,6 @@
+air_wings = {
+	249 = {
+		small_plane_airframe_0 = { owner = "AUS" amount = 30 version_name = "1990 Multirole Fighter" }
+		medium_plane_airframe_0 = { owner = "AUS" amount = 15 version_name = "1990 Strike Aircraft" }
+	}
+}

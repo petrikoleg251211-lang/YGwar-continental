@@ -1,0 +1,21 @@
+units = {
+	fleet = {
+		name = "Kongelige Norske Sjøforsvaret"
+		naval_base = 7185
+		task_force = {
+			name = "Kongelige Norske Sjøforsvaret"
+			location = 7185
+			ship = { name = "HNoMS Oslo" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Bergen" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Trondheim" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Stavanger" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Narvik" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Ula" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Utsira" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Utstein" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Utvær" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Uthaug" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+			ship = { name = "HNoMS Uredd" definition = submarine equipment = { submarine_1 = { amount = 1 owner = NOR } } }
+		}
+	}
+}

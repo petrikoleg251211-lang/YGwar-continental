@@ -1,0 +1,24 @@
+state={
+	id=28
+	name="STATE_28"
+	manpower=180065
+	state_category=city
+	resources={
+		chromium=10
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = KOS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 5932 5 }
+	}
+	provinces={
+		5932 5934 5935 5945 5947 5957 5976 5978 5983 5984 5986 5987 5990 5994 5995 6004 6005 6009
+	}
+}

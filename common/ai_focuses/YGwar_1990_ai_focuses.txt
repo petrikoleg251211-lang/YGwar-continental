@@ -1,0 +1,10 @@
+ai_focus_ygwar_1990 = {
+	research = {
+		ygwar_inf_cat = 20.0
+		ygwar_arm_cat = 15.0
+		ygwar_air_cat = 12.0
+		ygwar_nav_cat = 8.0
+		ygwar_elec_cat = 14.0
+		ygwar_ind_cat = 18.0
+	}
+}

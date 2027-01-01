@@ -1,0 +1,23 @@
+state={
+	id=713
+	name="STATE_713"
+	manpower=203439
+	state_category=city
+	history={
+		owner = LBA
+		add_core_of = LBA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			6090 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6090 5 }
+	}
+	provinces={
+		6090 6091 6116 6135 6141 6182 6274
+	}
+}

@@ -1,0 +1,68 @@
+# YGwar Stage 3 — Republic Mobilization Templates & Stockpiles on Secession
+YGwar_spawn_republic_forces = {
+	division_template = {
+		name = "Бригада Територіальної оборони (ТО)"
+		regiments = {
+			yug_to_militia = { x = 0 y = 0 }
+			yug_to_militia = { x = 0 y = 1 }
+			yug_to_militia = { x = 0 y = 2 }
+			yug_to_militia = { x = 1 y = 0 }
+			yug_to_militia = { x = 1 y = 1 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+			recon = { x = 0 y = 1 }
+		}
+	}
+	division_template = {
+		name = "Спеціальна поліція (МВС)"
+		regiments = {
+			yug_milicija = { x = 0 y = 0 }
+			yug_milicija = { x = 0 y = 1 }
+			yug_milicija = { x = 0 y = 2 }
+			motorized = { x = 1 y = 0 }
+		}
+		support = {
+			recon = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "Воєнізоване формування"
+		regiments = {
+			yug_paramilitary = { x = 0 y = 0 }
+			yug_paramilitary = { x = 0 y = 1 }
+			yug_paramilitary = { x = 0 y = 2 }
+			yug_paramilitary = { x = 1 y = 0 }
+		}
+	}
+	division_template = {
+		name = "Гвардійська механізована бригада"
+		regiments = {
+			yug_mbt_battalion = { x = 0 y = 0 }
+			mechanized = { x = 1 y = 0 }
+			mechanized = { x = 1 y = 1 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			artillery_brigade = { x = 2 y = 2 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+			recon = { x = 0 y = 1 }
+			anti_tank = { x = 0 y = 2 }
+		}
+	}
+	add_equipment_to_stockpile = { type = yug_m70_equipment amount = 8500 producer = ROOT }
+	add_equipment_to_stockpile = { type = yug_t55_equipment amount = 90 producer = ROOT }
+	add_equipment_to_stockpile = { type = yug_m80_equipment amount = 110 producer = ROOT }
+	add_equipment_to_stockpile = { type = yug_bov_equipment amount = 140 producer = ROOT }
+	add_equipment_to_stockpile = { type = yug_2s1_equipment amount = 120 producer = ROOT }
+	add_equipment_to_stockpile = { type = yug_osa_equipment amount = 160 producer = ROOT }
+	add_equipment_to_stockpile = { type = support_equipment amount = 450 producer = ROOT }
+	capital_scope = {
+		create_unit = { division = "name = \"1-ша бригада ТО\" division_template = \"Бригада Територіальної оборони (ТО)\" start_experience_factor = 0.25 start_equipment_factor = 1.0" owner = PREV }
+		create_unit = { division = "name = \"2-га бригада ТО\" division_template = \"Бригада Територіальної оборони (ТО)\" start_experience_factor = 0.25 start_equipment_factor = 1.0" owner = PREV }
+		create_unit = { division = "name = \"3-тя бригада ТО\" division_template = \"Бригада Територіальної оборони (ТО)\" start_experience_factor = 0.20 start_equipment_factor = 1.0" owner = PREV }
+		create_unit = { division = "name = \"Загін спецполіції МВС\" division_template = \"Спеціальна поліція (МВС)\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = PREV }
+		create_unit = { division = "name = \"1-ша гвардійська бригада\" division_template = \"Гвардійська механізована бригада\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = PREV }
+	}
+}

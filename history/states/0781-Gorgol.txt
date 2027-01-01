@@ -1,0 +1,19 @@
+state={
+	id=781
+	name="STATE_781"
+	manpower=367353
+	state_category=large_town
+	history={
+		owner = MRT
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 7060 1 }
+	}
+	provinces={
+		7060 7074 7077 7084 7085 7093 7101
+	}
+}

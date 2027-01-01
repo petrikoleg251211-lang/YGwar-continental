@@ -1,0 +1,26 @@
+state={
+	id=909
+	name="STATE_909"
+	manpower=336787
+	state_category=large_city
+	resources={
+		oil=46
+	}
+	history={
+		owner = QAT
+		add_core_of = QAT
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			8629 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 8629 10 }
+	}
+	provinces={
+		8629 8630 8631 8632
+	}
+}

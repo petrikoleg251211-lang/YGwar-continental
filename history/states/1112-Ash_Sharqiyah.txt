@@ -1,0 +1,32 @@
+state={
+	id=1112
+	name="STATE_1112"
+	manpower=2212981
+	state_category=metropolis
+	resources={
+		oil=188
+		rubber=10
+		steel=14
+	}
+	history={
+		owner = SAU
+		add_core_of = SAU
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			11700 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 11700 15 }
+		victory_points = { 11708 5 }
+		victory_points = { 11709 5 }
+		victory_points = { 11710 5 }
+	}
+	provinces={
+		11700 11708 11709 11710 11726 11736 11743 11760 11762 11766 11770 11771 11774 11781 11782 11784
+	}
+}

@@ -1,0 +1,22 @@
+units = {
+	fleet = {
+		name = "Svenska Marinen"
+		naval_base = 13008
+		task_force = {
+			name = "Svenska Marinen"
+			location = 13008
+			ship = { name = "HSwMS Stockholm" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SWE version_name = "1990 Frigate Class" } } }
+			ship = { name = "HSwMS Malmö" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SWE version_name = "1990 Frigate Class" } } }
+			ship = { name = "HSwMS Göteborg" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SWE version_name = "1990 Frigate Class" } } }
+			ship = { name = "HSwMS Gävle" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SWE version_name = "1990 Frigate Class" } } }
+			ship = { name = "HSwMS Västergötland" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Hälsingland" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Södermanland" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Östergötland" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Näcken" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Najad" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Neptun" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+			ship = { name = "HSwMS Sjöormen" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = SWE version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

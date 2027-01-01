@@ -1,0 +1,13 @@
+units = {
+	fleet = {
+		name = "Volksmarine"
+		naval_base = 1873
+		task_force = {
+			name = "Volksmarine"
+			location = 1873
+			ship = { name = "Rostock" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DDR version_name = "1990 Frigate Class" } } }
+			ship = { name = "Berlin" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DDR version_name = "1990 Frigate Class" } } }
+			ship = { name = "Halle" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = DDR version_name = "1990 Frigate Class" } } }
+		}
+	}
+}

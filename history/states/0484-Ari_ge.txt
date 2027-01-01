@@ -1,0 +1,21 @@
+state={
+	id=484
+	name="STATE_484"
+	manpower=74644
+	state_category=town
+	resources={
+		tungsten=10
+	}
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 3068 1 }
+	}
+	provinces={
+		3068 3198 3316 3506
+	}
+}

@@ -1,0 +1,22 @@
+state={
+	id=137
+	name="STATE_137"
+	manpower=331293
+	state_category=large_town
+	resources={
+		aluminium=26
+	}
+	history={
+		owner = HUN
+		add_core_of = HUN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 4737 3 }
+	}
+	provinces={
+		4726 4737 4748 4756 4770 4774 4803 4814 4881 4884 4900 4921 4945 4951 4955 4957
+	}
+}

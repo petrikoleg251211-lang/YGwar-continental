@@ -1,0 +1,20 @@
+state={
+	id=1310
+	name="STATE_1310"
+	manpower=311116
+	state_category=city
+	history={
+		owner = TUR
+		add_core_of = TUR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 13487 5 }
+	}
+	provinces={
+		13487 13610 13625 13737 13762 13821 13990 13991
+	}
+}

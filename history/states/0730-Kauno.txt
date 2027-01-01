@@ -1,0 +1,21 @@
+state={
+	id=730
+	name="STATE_730"
+	manpower=302578
+	state_category=large_city
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = LIT
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 6293 10 }
+	}
+	provinces={
+		6293 6300 6302 6322 6323 6325 6348
+	}
+}

@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Israeli Sea Corps"
+		naval_base = 7381
+		task_force = {
+			name = "Israeli Sea Corps"
+			location = 7381
+			ship = { name = "INS Reshef" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ISR version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Aliya" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ISR version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Geula" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ISR version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Romach" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ISR version_name = "1990 Frigate Class" } } }
+			ship = { name = "INS Gal" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ISR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "INS Tanin" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ISR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "INS Rahav" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = ISR version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

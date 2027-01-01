@@ -1,0 +1,6 @@
+# YGwar Stage 6 — Dynamic Post-Soviet Conflict Entities
+PMR = "countries/PMR - Transnistria.txt"
+NGK = "countries/NGK - Nagorno-Karabakh.txt"
+ABK = "countries/ABK - Abkhazia.txt"
+SOS = "countries/SOS - South Ossetia.txt"
+CHE = "countries/CHE - Chechnya (Ichkeria).txt"

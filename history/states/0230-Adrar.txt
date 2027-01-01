@@ -1,0 +1,19 @@
+state={
+	id=230
+	name="STATE_230"
+	manpower=233886
+	state_category=large_town
+	history={
+		owner = ALG
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 182 5 }
+	}
+	provinces={
+		182 214 228 229 238 240 241 242 244 249 266 277 282 300 314 336 344 352 365 369 385 393 399 402 405 409 423 432 445 450 471 490
+	}
+}

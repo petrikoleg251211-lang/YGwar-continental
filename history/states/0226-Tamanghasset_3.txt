@@ -1,0 +1,17 @@
+state={
+	id=226
+	name="STATE_226"
+	manpower=5000
+	state_category=wasteland
+	history={
+		owner = ALG
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 338 1 }
+	}
+	provinces={
+		259 338 496
+	}
+}

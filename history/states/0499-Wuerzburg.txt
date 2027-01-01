@@ -1,0 +1,20 @@
+state={
+	id=499
+	name="STATE_499"
+	manpower=737015
+	state_category=city
+	history={
+		owner = GER
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 3650 5 }
+	}
+	provinces={
+		3650 3705 3733 3799 3865 4000 4004 4055 4123
+	}
+}

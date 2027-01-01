@@ -1,0 +1,23 @@
+state={
+	id=827
+	name="STATE_827"
+	manpower=441052
+	state_category=city
+	history={
+		owner = PER
+		add_core_of = PER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			7676 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 7437 5 }
+	}
+	provinces={
+		7437 7470 7503 7534 7583 7624 7630 7676 7737 7748 7798 7824 8008 8030
+	}
+}

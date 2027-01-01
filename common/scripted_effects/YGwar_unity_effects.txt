@@ -1,0 +1,66 @@
+# YGwar Stage 4 — Weekly Federation Unity (0-100) Evaluator
+# Called from on_weekly for YUG alongside YGwar_crisis_tick.
+YGwar_unity_weekly_eval = {
+	if = {
+		limit = { tag = YUG NOT = { has_country_flag = YGwar_dissolution_finished } }
+
+		# Economic & inflation drag
+		if = {
+			limit = { check_variable = { YGwar_inflation > 45 } }
+			add_to_variable = { federation_cohesion = -1 }
+		}
+		# External pressure / embargo drag
+		if = {
+			limit = { OR = { has_idea = YGwarI_embargo_strict has_idea = YGwarI_embargo_grey } }
+			add_to_variable = { federation_cohesion = -1 }
+		}
+		# Active branch effects
+		if = {
+			limit = { has_country_flag = YGwar_branch_force }
+			add_to_variable = { federation_cohesion = -1 }
+		}
+		if = {
+			limit = { has_country_flag = YGwar_branch_self_det }
+			add_to_variable = { federation_cohesion = 0.5 }
+		}
+		clamp_variable = { var = federation_cohesion min = 0 max = 100 }
+
+		# Sync tier spirit (0-100)
+		remove_ideas = YUG_unity_stable
+		remove_ideas = YUG_unity_strained
+		remove_ideas = YUG_unity_crisis
+		remove_ideas = YUG_unity_collapse
+		if = {
+			limit = { check_variable = { federation_cohesion > 79 } }
+			add_ideas = YUG_unity_stable
+		}
+		else_if = {
+			limit = { check_variable = { federation_cohesion > 54 } }
+			add_ideas = YUG_unity_strained
+		}
+		else_if = {
+			limit = { check_variable = { federation_cohesion > 29 } }
+			add_ideas = YUG_unity_crisis
+		}
+		else = {
+			add_ideas = YUG_unity_collapse
+		}
+
+		# Threshold triggers: Rallies (<60), Desertion (<45), Critical Secession (<25)
+		if = {
+			limit = { check_variable = { federation_cohesion < 60 } NOT = { has_country_flag = YGwarU_rallies_fired } }
+			set_country_flag = YGwarU_rallies_fired
+			country_event = { id = YGwarU.2 days = 2 }
+		}
+		if = {
+			limit = { check_variable = { federation_cohesion < 45 } NOT = { has_country_flag = YGwarU_desertion_fired } }
+			set_country_flag = YGwarU_desertion_fired
+			country_event = { id = YGwarU.3 days = 2 }
+		}
+		if = {
+			limit = { check_variable = { federation_cohesion < 25 } NOT = { has_country_flag = YGwarU_collapse_fired } NOT = { has_country_flag = YGwar_federation_stabilized } }
+			set_country_flag = YGwarU_collapse_fired
+			country_event = { id = YGwarU.4 days = 2 }
+		}
+	}
+}

@@ -1,0 +1,14 @@
+units = {
+	fleet = {
+		name = "Bulgarian Navy"
+		naval_base = 1098
+		task_force = {
+			name = "Bulgarian Navy"
+			location = 1098
+			ship = { name = "Smeli" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BUL } } }
+			ship = { name = "Druzki" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = BUL } } }
+			ship = { name = "Slava" definition = submarine equipment = { submarine_1 = { amount = 1 owner = BUL } } }
+			ship = { name = "Nadezhda" definition = submarine equipment = { submarine_1 = { amount = 1 owner = BUL } } }
+		}
+	}
+}

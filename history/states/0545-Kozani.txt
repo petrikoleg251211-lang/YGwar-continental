@@ -1,0 +1,21 @@
+state={
+	id=545
+	name="STATE_545"
+	manpower=143563
+	state_category=town
+	resources={
+		chromium=18
+	}
+	history={
+		owner = GRE
+		add_core_of = GRE
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 4165 1 }
+	}
+	provinces={
+		4165 4170 4188 4197 4252 4282 4320 4329 4331 4332 4337
+	}
+}

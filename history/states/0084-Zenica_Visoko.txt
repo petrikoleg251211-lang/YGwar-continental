@@ -1,0 +1,24 @@
+state={
+	id=84
+	name="STATE_84"
+	manpower=192190
+	state_category=city
+	resources={
+		steel=24
+	}
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 1018 5 }
+	}
+	provinces={
+		1018 1023 1028 1031 1032 1033 1035 1041 1050 1051 1057 1064 1071 1074 1082 1083 1086 1090 1091
+	}
+}

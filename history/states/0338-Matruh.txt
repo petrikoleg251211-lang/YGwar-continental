@@ -1,0 +1,25 @@
+state={
+	id=338
+	name="STATE_338"
+	manpower=223590
+	state_category=large_town
+	resources={
+		oil=18
+	}
+	history={
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			2166 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2166 1 }
+	}
+	provinces={
+		2166 2169 2171 2174 2176 2180 2188 2201 2202 2206 2217 2226 2229 2230 2232 2244 2258 2279 2290 2291 2296 2301 2302
+	}
+}

@@ -1,0 +1,18 @@
+state={
+	id=947
+	name="STATE_947"
+	manpower=143118
+	state_category=town
+	history={
+		owner = ROM
+		add_core_of = ROM
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 8686 1 }
+	}
+	provinces={
+		8686 8689 8725 8827 8940 8979 8993 9008 9040 9049
+	}
+}

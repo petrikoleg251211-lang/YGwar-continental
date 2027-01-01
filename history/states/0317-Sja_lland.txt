@@ -1,0 +1,22 @@
+state={
+	id=317
+	name="STATE_317"
+	manpower=310627
+	state_category=large_town
+	history={
+		owner = DEN
+		add_core_of = DEN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			2094 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2094 1 }
+	}
+	provinces={
+		2094 2095 2097 2099 2103 2104 2105 2108 2113 2114 2115
+	}
+}

@@ -1,0 +1,280 @@
+# YGwar - ISR 1990-1999 National Focus Tree
+focus_tree = {
+	id = ISR_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = ISR }
+	}
+	default = no
+
+	focus = {
+		id = ISR_strategic_crossroads_1990
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ISR_oslo_regional_peace
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_strategic_crossroads_1990 }
+		mutually_exclusive = { focus = ISR_iron_wall_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ISR_oslo_diplomatic_dividend
+			add_opinion_modifier = { target = JOR modifier = large_increase }
+			add_opinion_modifier = { target = EGY modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = ISR_iron_wall_doctrine
+		icon = GFX_goal_generic_fortify_city
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_strategic_crossroads_1990 }
+		mutually_exclusive = { focus = ISR_oslo_regional_peace }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ISR_iron_wall_security
+			add_war_support = 0.12
+			army_experience = 35
+		}
+	}
+
+	focus = {
+		id = ISR_aliyah_human_capital
+		icon = GFX_goal_generic_scientific_exchange
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = ISR_oslo_regional_peace focus = ISR_iron_wall_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ISR_silicon_wadi_boom
+			add_manpower = 40000
+			add_stability = 0.06
+		}
+	}
+
+	focus = {
+		id = ISR_turkey_strategic_entente
+		icon = GFX_goal_generic_alliance
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = ISR_oslo_regional_peace }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = TUR modifier = large_increase }
+			air_experience = 30
+		}
+	}
+
+	focus = {
+		id = ISR_preemptive_deterrence
+		icon = GFX_goal_generic_air_doctrine
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = ISR_iron_wall_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = ISR_startup_nation_2000
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = ISR_aliyah_human_capital }
+		prerequisite = { focus = ISR_turkey_strategic_entente focus = ISR_preemptive_deterrence }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = ISR_gulf_scud_defense
+		icon = GFX_goal_generic_radar
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 30
+			add_tech_bonus = { name = isr_ew_scud bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+		}
+	}
+
+	focus = {
+		id = ISR_ofeq_recon_satellites
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 1
+		cost = 6
+		prerequisite = { focus = ISR_gulf_scud_defense }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 80
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = ISR_silicon_wadi_expansion
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = isr_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = ISR_iai_rafael_elbit
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_silicon_wadi_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ISR } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ISR_haifa_ashdod_ports
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_silicon_wadi_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ISR } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ISR is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = ISR_trans_israel_corridor
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_silicon_wadi_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ISR } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = ISR_idf_1990s_doctrine
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_tech_bonus = { name = isr_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = ISR_merkava_mk3_baz
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_idf_1990s_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = isr_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = ISR_iaf_f15i_raam
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_idf_1990s_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 45
+			add_tech_bonus = { name = isr_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = ISR_saar5_dolphin_navy
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = ISR_idf_1990s_doctrine }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = isr_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = ISR_sayeret_combined_arms
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = ISR_merkava_mk3_baz }
+		prerequisite = { focus = ISR_iaf_f15i_raam }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = ISR_idf_90s_superiority
+			add_manpower = 20000
+		}
+	}
+
+	focus = {
+		id = ISR_network_centric_2000
+		icon = GFX_goal_generic_army_doctrines
+		x = 20
+		y = 2
+		cost = 8
+		prerequisite = { focus = ISR_iaf_f15i_raam }
+		prerequisite = { focus = ISR_saar5_dolphin_navy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			air_experience = 40
+			navy_experience = 30
+		}
+	}
+
+}

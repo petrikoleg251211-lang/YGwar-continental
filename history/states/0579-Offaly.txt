@@ -1,0 +1,18 @@
+state={
+	id=579
+	name="STATE_579"
+	manpower=88309
+	state_category=town
+	history={
+		owner = IRE
+		add_core_of = IRE
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 4998 1 }
+	}
+	provinces={
+		4998 4999 5001 5008 5016 5030 5048
+	}
+}

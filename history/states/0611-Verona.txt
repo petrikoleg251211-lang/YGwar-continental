@@ -1,0 +1,20 @@
+state={
+	id=611
+	name="STATE_611"
+	manpower=427258
+	state_category=large_city
+	history={
+		owner = ITA
+		add_core_of = ITA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 5256 10 }
+	}
+	provinces={
+		5256 5446 5489 5516 5524 5542 5579 5626
+	}
+}

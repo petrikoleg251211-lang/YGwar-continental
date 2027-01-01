@@ -1,0 +1,320 @@
+# YGwar - YGwar_generic_focus (1990-2000)
+focus_tree = {
+	id = YGwar_generic_focus
+	country = { factor = 1 }
+	default = yes
+
+	focus = {
+		id = YGW_generic_placeholder
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = YGW_gen_democratic_reforms
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_generic_placeholder }
+		mutually_exclusive = { focus = YGW_gen_state_stability focus = YGW_gen_national_assertiveness }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = YGW_gen_democratic_spirit
+			add_popularity = { ideology = democratic popularity = 0.18 }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = YGW_gen_state_stability
+		icon = GFX_goal_generic_neutrality_focus
+		x = 3
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_generic_placeholder }
+		mutually_exclusive = { focus = YGW_gen_democratic_reforms focus = YGW_gen_national_assertiveness }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = YGW_gen_stability_spirit
+			add_political_power = 100
+			add_stability = 0.08
+		}
+	}
+
+	focus = {
+		id = YGW_gen_national_assertiveness
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_generic_placeholder }
+		mutually_exclusive = { focus = YGW_gen_democratic_reforms focus = YGW_gen_state_stability }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = YGW_gen_assertive_spirit
+			add_war_support = 0.12
+			add_manpower = 25000
+		}
+	}
+
+	focus = {
+		id = YGW_gen_foreign_investment
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_democratic_reforms }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = YGW_gen_regional_diplomacy
+		icon = GFX_goal_generic_improve_relations
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_state_stability }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = YGW_gen_border_fortification
+		icon = GFX_goal_generic_fortify_city
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_national_assertiveness }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 30
+			add_war_support = 0.06
+			add_manpower = 30000
+		}
+	}
+
+	focus = {
+		id = YGW_gen_millennium_state
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = YGW_gen_foreign_investment focus = YGW_gen_regional_diplomacy focus = YGW_gen_border_fortification }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = YGW_gen_economic_modernization
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 10
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = YGW_gen_civilian_expansion
+		icon = GFX_goal_generic_production2
+		x = 8
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = YGW_gen_defense_industry
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 10
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = YGW_gen_infrastructure_grid
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 12
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_stability = 0.04
+		}
+	}
+
+	focus = {
+		id = YGW_gen_resource_extraction
+		icon = GFX_goal_generic_oil_refinery
+		x = 9
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_civilian_expansion }
+		prerequisite = { focus = YGW_gen_defense_industry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = YGW_gen_industrial_boom
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = YGW_gen_tech_universities
+		icon = GFX_goal_generic_scientific_exchange
+		x = 11
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_defense_industry }
+		prerequisite = { focus = YGW_gen_infrastructure_grid }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = YGW_gen_army_reform_90s
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 16
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = gen_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = YGW_gen_armor_artillery
+		icon = GFX_goal_generic_army_tanks
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_army_reform_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = YGW_gen_special_forces
+		icon = GFX_goal_generic_special_forces
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_army_reform_90s }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = YGW_gen_modern_military
+			add_manpower = 15000
+		}
+	}
+
+	focus = {
+		id = YGW_gen_combined_doctrine
+		icon = GFX_goal_generic_army_doctrines
+		x = 16
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_armor_artillery }
+		prerequisite = { focus = YGW_gen_special_forces }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 45
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = YGW_gen_air_navy_command
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 30
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = YGW_gen_air_superiority
+		icon = GFX_goal_generic_air_doctrine
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_air_navy_command }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = YGW_gen_naval_defense
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = YGW_gen_air_navy_command }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+			navy_experience = 30
+		}
+	}
+
+	focus = {
+		id = YGW_gen_radar_ew_shield
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = YGW_gen_air_superiority }
+		prerequisite = { focus = YGW_gen_naval_defense }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gen_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+}

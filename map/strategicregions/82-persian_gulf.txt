@@ -1,0 +1,73 @@
+strategic_region={
+	id=82
+	name="STRATEGICREGION_82"
+	naval_terrain=water_shallow_sea
+	provinces={ 14999 15017 15103 15130 15131 15137 15140 15158 15179 15207 15210 15271 15293 15295 15313 15338 15340 15365 15401 15430 15434 15462 15496 15529 15546 15645 15651 15669 15688 15763 15785 15802 15813 15815 15852 15920 15939 15945 15960 15969 15998 15999 16000 16002 16003 16045 16091 16153 16180 16194 16206 16212 16232 16277 16298 16305 16345 16393 16402 16407 16410 16435 16472 16477 16479 16520 16529 16548 16552 16577 16578 16675 16679 16686 16724 16727 16742 16751 16774 16786 16829 16835 16847 16852 16858 16907 16941 16956 16962 16983 17008 17013 17020 17029 17064 17116 17127 17135 17155 17167 17226 17228 17277 17299 17320 17339 17371 17434 17435 17461 17463 17484 17731 17732 }
+	weather={
+		period={
+			between={ 0.0 27.1 }
+			temperature={ 10.1 23.1 }
+			no_phenomenon=0.865
+			rain_light=0.135
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.2 30.4 }
+			temperature={ 17.8 34.2 }
+			no_phenomenon=0.943
+			rain_light=0.057
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 30.7 }
+			temperature={ 29.0 38.5 }
+			no_phenomenon=0.780
+			rain_light=0.020
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.200
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.10 }
+			temperature={ 20.3 35.6 }
+			no_phenomenon=0.864
+			rain_light=0.022
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.114
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ 11.6 24.2 }
+			no_phenomenon=0.864
+			rain_light=0.136
+			rain_heavy=0.000
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

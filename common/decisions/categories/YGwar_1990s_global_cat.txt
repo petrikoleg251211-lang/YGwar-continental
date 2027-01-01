@@ -1,0 +1,36 @@
+YGwar_1990s_operations_cat = {
+	icon = decision_category_military_operation
+	priority = 85
+	visible = {
+		always = yes
+	}
+}
+
+YGwar_1990s_balkan_diplomacy_cat = {
+	icon = decision_category_generic_foreign_policy
+	priority = 80
+	visible = {
+		NOT = {
+			OR = {
+				tag = YUG
+				tag = SER
+				tag = CRO
+				tag = BOS
+				tag = SVN
+				tag = RSB
+				tag = RSK
+				tag = HRZ
+				tag = MNT
+				tag = MAC
+				tag = KOS
+				tag = VOJ
+			}
+		}
+		OR = {
+			country_exists = YUG
+			country_exists = SER
+			country_exists = CRO
+			country_exists = BOS
+		}
+	}
+}

@@ -1,0 +1,20 @@
+state={
+	id=572
+	name="STATE_572"
+	manpower=9527
+	state_category=wasteland
+	history={
+		owner = ICE
+		add_core_of = ICE
+		buildings = {
+			infrastructure = 1
+			4970 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 4970 1 }
+	}
+	provinces={
+		4970 4975 4978
+	}
+}

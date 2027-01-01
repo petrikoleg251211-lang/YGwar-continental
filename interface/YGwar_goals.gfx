@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = { name = "GFX_goal_ygwar_federation" texturefile = "gfx/interface/goals/goal_ygwar_federation.dds" }
+	spriteType = { name = "GFX_goal_ygwar_jna_armor" texturefile = "gfx/interface/goals/goal_ygwar_jna_armor.dds" }
+	spriteType = { name = "GFX_goal_ygwar_to_militia" texturefile = "gfx/interface/goals/goal_ygwar_to_militia.dds" }
+	spriteType = { name = "GFX_goal_ygwar_mup_police" texturefile = "gfx/interface/goals/goal_ygwar_mup_police.dds" }
+	spriteType = { name = "GFX_goal_ygwar_adriatic_navy" texturefile = "gfx/interface/goals/goal_ygwar_adriatic_navy.dds" }
+	spriteType = { name = "GFX_goal_ygwar_mig29_air" texturefile = "gfx/interface/goals/goal_ygwar_mig29_air.dds" }
+	spriteType = { name = "GFX_goal_ygwar_dinar_reform" texturefile = "gfx/interface/goals/goal_ygwar_dinar_reform.dds" }
+	spriteType = { name = "GFX_goal_ygwar_un_peace" texturefile = "gfx/interface/goals/goal_ygwar_un_peace.dds" }
+	spriteType = { name = "GFX_goal_ygwar_nato_pfp" texturefile = "gfx/interface/goals/goal_ygwar_nato_pfp.dds" }
+	spriteType = { name = "GFX_goal_ygwar_industry" texturefile = "gfx/interface/goals/goal_ygwar_industry.dds" }
+	spriteType = { name = "GFX_goal_ygwar_electronics" texturefile = "gfx/interface/goals/goal_ygwar_electronics.dds" }
+	spriteType = { name = "GFX_goal_ygwar_reconstruction" texturefile = "gfx/interface/goals/goal_ygwar_reconstruction.dds" }
+}

@@ -1,0 +1,26 @@
+state={
+	id=285
+	name="STATE_285"
+	manpower=406091
+	state_category=city
+	resources={
+		chromium=8
+	}
+	history={
+		owner = CYP
+		add_core_of = CYP
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			1733 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 1733 5 }
+	}
+	provinces={
+		1733 1734 1735 1736 1737 1738 1739 1740
+	}
+}

@@ -1,0 +1,62 @@
+YGwar_yug_mobilization_cat = {
+	YGwar_mob_call_to_brigades = {
+		icon = generic_prepare_civil_war
+		cost = 40
+		days_re_enable = 120
+		available = {
+			OR = { has_war = yes threat > 0.15 }
+		}
+		ai_will_do = { factor = 8 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = yug_m70_equipment amount = 2200 producer = ROOT }
+			capital_scope = {
+				create_unit = { division = "name = \"Мобілізована бригада ТО\" division_template = \"Бригада Територіальної оборони (ТО)\" start_experience_factor = 0.15 start_equipment_factor = 0.90" owner = ROOT }
+			}
+		}
+	}
+
+	YGwar_mob_special_police = {
+		icon = generic_army_support
+		cost = 45
+		days_re_enable = 150
+		ai_will_do = { factor = 5 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = yug_m70_equipment amount = 1200 producer = ROOT }
+			add_equipment_to_stockpile = { type = yug_bov_equipment amount = 45 producer = ROOT }
+			capital_scope = {
+				create_unit = { division = "name = \"Оперативний загін МВС\" division_template = \"Спеціальна поліція (МВС)\" start_experience_factor = 0.30 start_equipment_factor = 1.0" owner = ROOT }
+			}
+		}
+	}
+
+	YGwar_mob_volunteer_paramilitaries = {
+		icon = generic_nationalism
+		cost = 30
+		days_re_enable = 120
+		available = { has_war = yes }
+		ai_will_do = { factor = 4 }
+		complete_effect = {
+			add_stability = -0.02
+			add_war_support = 0.04
+			add_equipment_to_stockpile = { type = yug_m70_equipment amount = 1600 producer = ROOT }
+			capital_scope = {
+				create_unit = { division = "name = \"Добровольчий штурмовий загін\" division_template = \"Воєнізоване формування\" start_experience_factor = 0.25 start_equipment_factor = 0.95" owner = ROOT }
+			}
+		}
+	}
+
+	YGwar_mob_open_jna_depots = {
+		icon = generic_industry
+		cost = 60
+		days_re_enable = 180
+		available = { has_war = yes }
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = yug_m70_equipment amount = 4500 producer = ROOT }
+			add_equipment_to_stockpile = { type = yug_2s1_equipment amount = 90 producer = ROOT }
+			add_equipment_to_stockpile = { type = yug_osa_equipment amount = 120 producer = ROOT }
+			add_equipment_to_stockpile = { type = yug_t55_equipment amount = 40 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = ROOT }
+		}
+	}
+}

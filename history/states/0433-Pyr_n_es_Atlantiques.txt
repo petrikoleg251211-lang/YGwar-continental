@@ -1,0 +1,23 @@
+state={
+	id=433
+	name="STATE_433"
+	manpower=316815
+	state_category=city
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			3105 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 2870 5 }
+	}
+	provinces={
+		2870 2923 3105 3132 3272 3545
+	}
+}

@@ -1,0 +1,21 @@
+state={
+	id=536
+	name="STATE_536"
+	manpower=10064
+	state_category=town
+	history={
+		owner = GRE
+		add_core_of = GRE
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			4264 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 4264 1 }
+	}
+	provinces={
+		4264
+	}
+}

@@ -1,0 +1,54 @@
+capital = 126
+set_research_slots = 2
+set_stability = 0.50
+set_war_support = 0.35
+set_politics = {
+    ruling_party = communism
+    last_election = "1987.2.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    communism = 55
+    democratic = 30
+    neutrality = 15
+}
+add_ideas = {
+    partial_mobilization
+    export_focus
+    extensive_conscription
+}
+set_technology = {
+    infantry_weapons = 1
+    infantry_weapons1 = 1
+    tech_support = 1
+    tech_engineers = 1
+    tech_recon = 1
+    gw_artillery = 1
+}
+recruit_character = ALB_YGwar_leader
+
+add_manpower = 80000
+
+# oob = "ALB_OOB"   # disabled: Albania divisions crashed the game on the hourly tick (v24). Remove the # to test again.
+
+# --- YGWAR_CONTINENTAL_ROSTER_START ---
+recruit_character = ALB_prokop_murra
+recruit_character = ALB_kico_mustaqi
+recruit_character = ALB_ilia_vasho
+recruit_character = ALB_ndue_jaku
+
+# --- YGWAR_1990_TECH_START ---
+set_technology = {
+	ygwar_inf_1990 = 1
+	ygwar_ind_1990 = 1
+}
+
+# --- YGWAR_ALL97_STAFF_START ---
+recruit_character = ALB_staff_army_chief
+recruit_character = ALB_staff_air_chief
+recruit_character = ALB_staff_navy_chief
+recruit_character = ALB_staff_econ_min
+recruit_character = ALB_staff_diplo_min
+recruit_character = ALB_staff_theorist
+# --- YGWAR_ALL97_STAFF_END ---

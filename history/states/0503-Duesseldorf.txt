@@ -1,0 +1,32 @@
+state={
+	id=503
+	name="STATE_503"
+	manpower=3551120
+	state_category=metropolis
+	resources={
+		rubber=18
+		steel=72
+	}
+	history={
+		owner = GER
+		add_core_of = GER
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 3613 15 }
+		victory_points = { 3615 5 }
+		victory_points = { 3616 5 }
+		victory_points = { 3620 5 }
+		victory_points = { 3621 5 }
+		victory_points = { 3622 5 }
+		victory_points = { 3634 5 }
+		victory_points = { 3638 5 }
+		victory_points = { 3657 5 }
+	}
+	provinces={
+		3613 3615 3616 3620 3621 3622 3634 3638 3652 3657 3661 3667 3677 3678 3679 3682 3691 3692 3694 3708 3712 3715 3750 3765 3768 3790 3797 3809 3823 3830 3844 3853 3857 3862 3911 3957 3979 4086 4098
+	}
+}

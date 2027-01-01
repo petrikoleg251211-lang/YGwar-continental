@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "resolution": "3840x3328",
+    "total_pixels": 12779520,
+    "total_provinces": 17857,
+    "land_provinces": 14991,
+    "sea_provinces": 2742,
+    "lake_provinces": 124,
+    "min_province_px": 12,
+    "max_province_px": 21129,
+    "x_crossings": 0,
+    "total_adj_edges": 52888,
+    "drawn_borders": 48374,
+    "river_pixels": 44782,
+    "river_sources": 352,
+    "river_merges": 186,
+    "states": 1402,
+    "strategic_regions": 83,
+    "adjacencies": 18,
+    "buildings": 46518,
+    "supply_nodes": 453,
+    "railways": 838,
+    "findings_by_severity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "INFO": 2
+    }
+  },
+  "findings": [
+    [
+      "INFO",
+      "border_cap",
+      "Drawn province borders: 48,374 / 65,536 (73.8% of cap)"
+    ],
+    [
+      "INFO",
+      "connectivity",
+      "Single-province coastal islands: 226 (reachable via sea/ports)"
+    ]
+  ]
+}

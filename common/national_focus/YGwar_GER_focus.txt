@@ -1,0 +1,345 @@
+# YGwar - GER 1990-1999 Continental Major Focus Tree
+focus_tree = {
+	id = GER_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = GER }
+	}
+	default = no
+
+	focus = {
+		id = GER_two_plus_four_treaty
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.08
+		}
+	}
+
+	focus = {
+		id = GER_maastricht_european_union
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_two_plus_four_treaty }
+		mutually_exclusive = { focus = GER_central_european_primacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GER_maastricht_engine_spirit
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = GER_central_european_primacy
+		icon = GFX_goal_generic_territory_or_war
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_two_plus_four_treaty }
+		mutually_exclusive = { focus = GER_maastricht_european_union }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GER_central_europe_hegemon
+			add_war_support = 0.12
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = GER_berlin_republic_capital
+		icon = GFX_goal_generic_construct_civilian
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_maastricht_european_union }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = GER_ostpolitik_expansion
+		icon = GFX_goal_generic_improve_relations
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_maastricht_european_union focus = GER_central_european_primacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = POL modifier = large_increase }
+			add_opinion_modifier = { target = CZE modifier = large_increase }
+			add_opinion_modifier = { target = HUN modifier = large_increase }
+			add_political_power = 80
+		}
+	}
+
+	focus = {
+		id = GER_independent_defense_posture
+		icon = GFX_goal_generic_position_armies
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_central_european_primacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 40
+			add_manpower = 80000
+			add_war_support = 0.08
+		}
+	}
+
+	focus = {
+		id = GER_heart_of_europe_2000
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = GER_berlin_republic_capital focus = GER_independent_defense_posture }
+		prerequisite = { focus = GER_ostpolitik_expansion }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = GER_genscher_balkan_initiative
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 80
+			add_ideas = GER_balkan_diplomatic_leverage
+		}
+	}
+
+	focus = {
+		id = GER_recognize_croatia_slovenia
+		icon = GFX_goal_generic_alliance
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_genscher_balkan_initiative }
+		mutually_exclusive = { focus = GER_cautious_eu_mediation }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_opinion_modifier = { target = CRO modifier = large_increase }
+			add_opinion_modifier = { target = SVN modifier = large_increase }
+			if = { limit = { country_exists = CRO } give_guarantee = CRO }
+			if = { limit = { country_exists = SVN } give_guarantee = SVN }
+		}
+	}
+
+	focus = {
+		id = GER_cautious_eu_mediation
+		icon = GFX_goal_generic_improve_relations
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = GER_genscher_balkan_initiative }
+		mutually_exclusive = { focus = GER_recognize_croatia_slovenia }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = GER_kfor_peacekeeping_mandate
+		icon = GFX_goal_generic_air_doctrine
+		x = 8
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_recognize_croatia_slovenia focus = GER_cautious_eu_mediation }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			army_experience = 25
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = GER_aufbau_ost_program
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GER_aufbau_ost_boom
+			add_tech_bonus = { name = ger_ind_b bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+		}
+	}
+
+	focus = {
+		id = GER_ruhr_high_tech_transition
+		icon = GFX_goal_generic_production2
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_aufbau_ost_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = GER } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GER_krauss_maffei_defense
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_aufbau_ost_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = GER } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GER_autobahn_ice_rail_grid
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_aufbau_ost_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = GER } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = GER } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GER_siemens_digital_networks
+		icon = GFX_goal_generic_scientific_exchange
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_ruhr_high_tech_transition }
+		prerequisite = { focus = GER_krauss_maffei_defense }
+		prerequisite = { focus = GER_autobahn_ice_rail_grid }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ger_el_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = GER_integrate_nva_stocks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = ger_inf_b bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = GER_leopard_2a5_pzh2000
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_integrate_nva_stocks }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ger_arm_b bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = GER_luftwaffe_tornado_ef2000
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_integrate_nva_stocks }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 40
+			add_tech_bonus = { name = ger_air_b bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = GER_brandenburg_frigates
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = GER_integrate_nva_stocks }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = ger_nav_b bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = GER_ksk_rapid_reaction
+		icon = GFX_goal_generic_special_forces
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_leopard_2a5_pzh2000 }
+		prerequisite = { focus = GER_luftwaffe_tornado_ef2000 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GER_bundeswehr_2000_spirit
+			add_manpower = 30000
+		}
+	}
+
+	focus = {
+		id = GER_nato_c4i_integration
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = GER_luftwaffe_tornado_ef2000 }
+		prerequisite = { focus = GER_brandenburg_frigates }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = ger_ew_b bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = GER_armored_doctrine_2000
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = GER_ksk_rapid_reaction }
+		prerequisite = { focus = GER_nato_c4i_integration }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 50
+			air_experience = 35
+			navy_experience = 25
+		}
+	}
+
+}

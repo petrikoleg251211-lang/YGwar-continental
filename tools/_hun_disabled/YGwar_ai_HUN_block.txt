@@ -1,0 +1,7 @@
+YGwar_ai_HUN = {
+	enable = { tag = HUN }
+	abort = { always = no }
+	ai_strategy = { type = befriend id = "SVN" value = 60 }
+	ai_strategy = { type = befriend id = "CRO" value = 60 }
+	ai_strategy = { type = befriend id = "VOJ" value = 30 }
+}

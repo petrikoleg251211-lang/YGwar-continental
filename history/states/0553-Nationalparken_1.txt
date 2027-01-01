@@ -1,0 +1,21 @@
+state={
+	id=553
+	name="STATE_553"
+	manpower=5000
+	state_category=wasteland
+	history={
+		owner = DEN
+		add_core_of = DEN
+		add_core_of = GRL
+		buildings = {
+			infrastructure = 1
+			4480 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 4480 1 }
+	}
+	provinces={
+		4438 4441 4455 4465 4474 4478 4480 4483 4488 4491 4496 4502 4504 4534 4537 4541 4542 4543 4544 4545
+	}
+}

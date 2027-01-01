@@ -1,0 +1,19 @@
+state={
+	id=101
+	name="STATE_101"
+	manpower=5000
+	state_category=rural
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		add_core_of = RSK
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 1706 3 }
+	}
+	provinces={
+		1491 1706
+	}
+}

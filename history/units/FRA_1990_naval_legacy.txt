@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "Marine Nationale"
+		naval_base = 2829
+		task_force = {
+			name = "Marine Nationale"
+			location = 2829
+			ship = { name = "FS Clemenceau" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Foch" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Colbert" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Suffren" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Duquesne" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Tourville" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Duguay-Trouin" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS De Grasse" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Georges Leygues" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Dupleix" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Montcalm" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Jean de Vienne" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Primauguet" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS La Motte-Picquet" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Latouche-Tréville" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Cassard" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Jean Bart" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Rubis" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Saphir" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Casabianca" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Émeraude" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Améthyste" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Agosta" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Bévéziers" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS La Praya" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Ouessant" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+			ship = { name = "FS Daphné" definition = submarine equipment = { submarine_1 = { amount = 1 owner = FRA } } }
+		}
+	}
+}

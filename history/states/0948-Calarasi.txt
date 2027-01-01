@@ -1,0 +1,17 @@
+state={
+	id=948
+	name="STATE_948"
+	manpower=11079
+	state_category=pastoral
+	history={
+		owner = ROM
+		add_core_of = ROM
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 8699 1 }
+	}
+	provinces={
+		8699 8824 8826 8828 8851 8880 8944 8956 9006 9065 9098 9107 9112 9119
+	}
+}

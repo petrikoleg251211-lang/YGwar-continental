@@ -1,0 +1,320 @@
+guiTypes = {
+	containerWindowType = {
+		name = "countrytechtreeview"
+		position = { x = -606 y = 78 }
+		size = { width = 100%% height = 100%% }
+		margin = { top = 13 left = 13 bottom = 24 right = 25 }
+		drag_scroll = { left middle }
+		verticalScrollbar = "right_vertical_slider"
+		horizontalScrollbar = "bottom_horizontal_slider"
+		scroll_wheel_factor = 40
+		background = { name = "Background" quadTextureSprite = "GFX_tiled_window_2b_border" }
+
+		containerWindowType = {
+			name = "folder_tabs"
+			position = { x = 40 y = 7 }
+			size = { width = 100%% height = 52 }
+			buttonType = {
+				name = "ygwar_infantry_folder_tab"
+				position = { x = 0 y = 0 }
+				quadTextureSprite = "GFX_ygwar_infantry_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_infantry_folder_tab_title"
+				position = { x = 4 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_infantry_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_armor_folder_tab"
+				position = { x = 134 y = 0 }
+				quadTextureSprite = "GFX_ygwar_armor_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_armor_folder_tab_title"
+				position = { x = 138 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_armor_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_artillery_folder_tab"
+				position = { x = 268 y = 0 }
+				quadTextureSprite = "GFX_ygwar_artillery_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_artillery_folder_tab_title"
+				position = { x = 272 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_artillery_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_air_folder_tab"
+				position = { x = 402 y = 0 }
+				quadTextureSprite = "GFX_ygwar_air_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_air_folder_tab_title"
+				position = { x = 406 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_air_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_navy_folder_tab"
+				position = { x = 536 y = 0 }
+				quadTextureSprite = "GFX_ygwar_navy_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_navy_folder_tab_title"
+				position = { x = 540 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_navy_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_electronics_folder_tab"
+				position = { x = 670 y = 0 }
+				quadTextureSprite = "GFX_ygwar_electronics_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_electronics_folder_tab_title"
+				position = { x = 674 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_electronics_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+			buttonType = {
+				name = "ygwar_industry_folder_tab"
+				position = { x = 804 y = 0 }
+				quadTextureSprite = "GFX_ygwar_industry_folder_tab"
+				frame = 1
+				clicksound = click_default
+			}
+			instantTextBoxType = {
+				name = "ygwar_industry_folder_tab_title"
+				position = { x = 808 y = 13 }
+				font = "hoi_16mbs"
+				text = "ygwar_industry_folder"
+				maxWidth = 122
+				maxHeight = 24
+				format = center
+				alwaystransparent = yes
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_infantry_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_infantry_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_armor_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_armor_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_artillery_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_artillery_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_air_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_air_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_navy_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_navy_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_electronics_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_electronics_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		containerWindowType = {
+			name = "ygwar_industry_folder"
+			position = { x = 0 y = 56 }
+			size = { width = 100%% height = 100%% }
+			margin = { top = 13 left = 13 bottom = 24 right = 25 }
+			drag_scroll = { left middle }
+			verticalScrollbar = "right_vertical_slider"
+			horizontalScrollbar = "bottom_horizontal_slider"
+			scroll_wheel_factor = 40
+			background = { name = "Background" quadTextureSprite = "GFX_ygwar_techtree_bg" }
+			gridboxtype = {
+				name = "ygwar_industry_folder_grid"
+				position = { x = 90 y = 20 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 110 height = 110 }
+				format = UPPER_LEFT
+			}
+		}
+
+		buttonType = {
+			name = "close_button"
+			position = { x = -50 y = 11 }
+			quadTextureSprite = "GFX_closebutton"
+			buttonFont = "Main_14_black"
+			shortcut = "ESCAPE"
+			Orientation = UPPER_RIGHT
+			clicksound = click_close
+		}
+	}
+
+	containerWindowType = {
+		name = "techtree_item"
+		position = { x = 0 y = 5 }
+		size = { width = 72 height = 72 }
+		clipping = no
+		buttonType = {
+			name = "Background"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_technology_unavailable_item_bg"
+		}
+		iconType = {
+			name = "Icon"
+			position = { x = 3 y = 3 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bonus_icon"
+			position = { x = -1 y = -22 }
+			spriteType = "GFX_tech_sharing_icon"
+		}
+		instantTextBoxType = {
+			name = "Name"
+			position = { x = 3 y = 3 }
+			font = "hoi_16mbs"
+			maxWidth = 138
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "bonus"
+			position = { x = 0 y = -22 }
+			font = "hoi_16mbs"
+			maxWidth = 80
+			maxHeight = 20
+			format = center
+		}
+	}
+}

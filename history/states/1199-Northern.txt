@@ -1,0 +1,20 @@
+state={
+	id=1199
+	name="STATE_1199"
+	manpower=605018
+	state_category=city
+	history={
+		owner = SUD
+		add_core_of = SUD
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 12818 1 }
+	}
+	provinces={
+		12818 12826 12828 12830 12835 12839 12848 12850 12852 12858 12860 12868 12873 12874 12877
+	}
+}

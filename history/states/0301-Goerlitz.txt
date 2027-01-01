@@ -1,0 +1,20 @@
+state={
+	id=301
+	name="STATE_301"
+	manpower=379660
+	state_category=large_town
+	history={
+		owner = DDR
+		add_core_of = DDR
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
+		victory_points = { 1886 1 }
+	}
+	provinces={
+		1886 1895 1898 1917 1934 1972 1978 1994 2016 2026 2039
+	}
+}

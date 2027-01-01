@@ -1,0 +1,18 @@
+state={
+	id=801
+	name="STATE_801"
+	manpower=68954
+	state_category=town
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = { 7198 1 }
+	}
+	provinces={
+		7198 7229 7263 7265 7267 7270
+	}
+}

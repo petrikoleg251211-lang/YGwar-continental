@@ -1,0 +1,20 @@
+state={
+	id=783
+	name="STATE_783"
+	manpower=1087975
+	state_category=city
+	history={
+		owner = NGR
+		add_core_of = NGR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 7110 5 }
+	}
+	provinces={
+		7110 7116 7119 7123 7124 7130 7131 7142 7152 7155
+	}
+}

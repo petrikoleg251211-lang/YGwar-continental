@@ -1,0 +1,19 @@
+state={
+	id=52
+	name="STATE_52"
+	manpower=23412
+	state_category=rural
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = HRZ
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 4664 3 }
+	}
+	provinces={
+		4664 4673 4679 4687 4688 4693 4700 4711
+	}
+}

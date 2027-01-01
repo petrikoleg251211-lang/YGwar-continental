@@ -1,0 +1,20 @@
+state={
+	id=1273
+	name="STATE_1273"
+	manpower=889786
+	state_category=metropolis
+	history={
+		owner = TUR
+		add_core_of = TUR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 13447 25 }
+	}
+	provinces={
+		13447 13511 13536 13810 13820 13834 13887 13898
+	}
+}

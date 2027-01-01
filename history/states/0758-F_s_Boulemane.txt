@@ -1,0 +1,20 @@
+state={
+	id=758
+	name="STATE_758"
+	manpower=970341
+	state_category=metropolis
+	history={
+		owner = MOR
+		add_core_of = MOR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 4
+		}
+		victory_points = { 6815 15 }
+	}
+	provinces={
+		6815 6850 6895 6910 6912 6939 7001 7004
+	}
+}

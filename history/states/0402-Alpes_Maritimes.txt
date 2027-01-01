@@ -1,0 +1,23 @@
+state={
+	id=402
+	name="STATE_402"
+	manpower=529446
+	state_category=large_city
+	history={
+		owner = FRA
+		add_core_of = FRA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			2832 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 2832 10 }
+	}
+	provinces={
+		2832 2912 2956 3047 3353 3382 3438 3537
+	}
+}

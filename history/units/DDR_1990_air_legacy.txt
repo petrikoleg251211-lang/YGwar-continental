@@ -1,0 +1,6 @@
+air_wings = {
+	300 = {
+		fighter_equipment_0 = { owner = "DDR" amount = 110 }
+		tac_bomber_equipment_0 = { owner = "DDR" amount = 60 }
+	}
+}

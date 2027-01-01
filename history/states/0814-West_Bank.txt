@@ -1,0 +1,25 @@
+state={
+	id=814
+	name="STATE_814"
+	manpower=2087161
+	state_category=large_city
+	history={
+		owner = ISR
+		add_core_of = ISR
+		add_core_of = PAL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			7381 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 7381 10 }
+	}
+	provinces={
+		7374 7375 7376 7377 7378 7379 7380 7381
+	}
+}

@@ -1,0 +1,20 @@
+state={
+	id=390
+	name="STATE_390"
+	manpower=59341
+	state_category=city
+	history={
+		owner = FIN
+		add_core_of = FIN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
+		victory_points = { 2734 5 }
+	}
+	provinces={
+		2734 2758 2813
+	}
+}

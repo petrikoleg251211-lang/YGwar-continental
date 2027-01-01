@@ -1,0 +1,23 @@
+state={
+	id=1239
+	name="STATE_1239"
+	manpower=633670
+	state_category=large_city
+	resources={
+		oil=26
+	}
+	history={
+		owner = SYR
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 13210 10 }
+	}
+	provinces={
+		13210 13221 13222 13238 13246 13262 13294 13299
+	}
+}

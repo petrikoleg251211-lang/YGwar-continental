@@ -1,0 +1,10 @@
+air_wings = {
+	815 = {
+		small_plane_airframe_0 = { owner = "PER" amount = 70 version_name = "1990 Multirole Fighter" }
+		medium_plane_airframe_0 = { owner = "PER" amount = 45 version_name = "1990 Strike Aircraft" }
+	}
+	852 = {
+		small_plane_airframe_0 = { owner = "PER" amount = 70 version_name = "1990 Multirole Fighter" }
+		medium_plane_airframe_0 = { owner = "PER" amount = 45 version_name = "1990 Strike Aircraft" }
+	}
+}

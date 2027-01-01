@@ -1,0 +1,159 @@
+# HUN_OOB - one infantry division per county, in its main province
+
+division_template = {
+	name = "Піхотна дивізія"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-ша піхотна дивізія"
+		location = 4718
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "2-ша піхотна дивізія"
+		location = 4727
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "3-ша піхотна дивізія"
+		location = 4859
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "4-ша піхотна дивізія"
+		location = 4861
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "5-ша піхотна дивізія"
+		location = 4737
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "6-ша піхотна дивізія"
+		location = 4966
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "7-ша піхотна дивізія"
+		location = 4942
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "8-ша піхотна дивізія"
+		location = 4834
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "9-ша піхотна дивізія"
+		location = 4719
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "10-ша піхотна дивізія"
+		location = 4819
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "11-ша піхотна дивізія"
+		location = 4745
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "12-ша піхотна дивізія"
+		location = 4844
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "13-ша піхотна дивізія"
+		location = 4786
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "14-ша піхотна дивізія"
+		location = 4775
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "15-ша піхотна дивізія"
+		location = 4752
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "16-ша піхотна дивізія"
+		location = 4892
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "17-ша піхотна дивізія"
+		location = 4781
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "18-ша піхотна дивізія"
+		location = 4826
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "19-ша піхотна дивізія"
+		location = 4828
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division = {
+		name = "20-ша піхотна дивізія"
+		location = 4924
+		division_template = "Піхотна дивізія"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+}

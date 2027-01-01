@@ -1,0 +1,184 @@
+# YGwar - re-asserts every state's starting cores at game start (GENERATED from history/states by tools/build_cores.py).
+# Scope: any country; state blocks are addressed by id.
+YGwar_ensure_cores = {
+	1 = { add_core_of = YUG add_core_of = SVN }
+	2 = { add_core_of = YUG add_core_of = MAC }
+	3 = { add_core_of = YUG add_core_of = CRO }
+	4 = { add_core_of = YUG add_core_of = VOJ }
+	5 = { add_core_of = YUG add_core_of = CRO }
+	6 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	7 = { add_core_of = YUG add_core_of = KOS }
+	8 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	9 = { add_core_of = YUG add_core_of = SER }
+	10 = { add_core_of = YUG add_core_of = SVN }
+	11 = { add_core_of = YUG add_core_of = VOJ }
+	12 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	13 = { add_core_of = YUG add_core_of = MAC }
+	14 = { add_core_of = YUG add_core_of = CRO }
+	15 = { add_core_of = YUG add_core_of = MNT }
+	16 = { add_core_of = YUG add_core_of = SER }
+	17 = { add_core_of = YUG add_core_of = SER }
+	18 = { add_core_of = YUG add_core_of = VOJ }
+	19 = { add_core_of = YUG add_core_of = SER }
+	20 = { add_core_of = YUG add_core_of = CRO }
+	21 = { add_core_of = YUG add_core_of = BOS add_core_of = HRZ }
+	22 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	23 = { add_core_of = YUG add_core_of = SVN }
+	24 = { add_core_of = YUG add_core_of = CRO }
+	25 = { add_core_of = YUG add_core_of = MNT }
+	26 = { add_core_of = YUG add_core_of = SER }
+	27 = { add_core_of = YUG add_core_of = CRO }
+	28 = { add_core_of = YUG add_core_of = KOS }
+	29 = { add_core_of = YUG add_core_of = SVN }
+	30 = { add_core_of = YUG add_core_of = VOJ }
+	31 = { add_core_of = YUG add_core_of = CRO }
+	32 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	33 = { add_core_of = YUG add_core_of = SER }
+	34 = { add_core_of = YUG add_core_of = BOS }
+	35 = { add_core_of = YUG add_core_of = CRO }
+	36 = { add_core_of = YUG add_core_of = CRO }
+	37 = { add_core_of = YUG add_core_of = MAC }
+	38 = { add_core_of = YUG add_core_of = MNT }
+	39 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	40 = { add_core_of = YUG add_core_of = SER }
+	41 = { add_core_of = YUG add_core_of = SER }
+	42 = { add_core_of = YUG add_core_of = MAC }
+	43 = { add_core_of = YUG add_core_of = CRO }
+	44 = { add_core_of = YUG add_core_of = SER }
+	45 = { add_core_of = YUG add_core_of = SER }
+	46 = { add_core_of = YUG add_core_of = BOS add_core_of = HRZ }
+	47 = { add_core_of = YUG add_core_of = BOS }
+	48 = { add_core_of = YUG add_core_of = CRO }
+	49 = { add_core_of = YUG add_core_of = VOJ }
+	50 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	51 = { add_core_of = YUG add_core_of = SER }
+	52 = { add_core_of = YUG add_core_of = BOS add_core_of = HRZ }
+	53 = { add_core_of = YUG add_core_of = SER }
+	54 = { add_core_of = YUG add_core_of = KOS }
+	55 = { add_core_of = YUG add_core_of = VOJ }
+	56 = { add_core_of = YUG add_core_of = CRO }
+	57 = { add_core_of = YUG add_core_of = MNT }
+	58 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	59 = { add_core_of = YUG add_core_of = CRO }
+	60 = { add_core_of = YUG add_core_of = SVN }
+	61 = { add_core_of = YUG add_core_of = SVN }
+	62 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	63 = { add_core_of = YUG add_core_of = SVN }
+	64 = { add_core_of = YUG add_core_of = SER }
+	65 = { add_core_of = YUG add_core_of = SER }
+	66 = { add_core_of = YUG add_core_of = SER }
+	67 = { add_core_of = YUG add_core_of = MAC }
+	68 = { add_core_of = YUG add_core_of = VOJ }
+	69 = { add_core_of = YUG add_core_of = SVN }
+	70 = { add_core_of = YUG add_core_of = MNT }
+	71 = { add_core_of = YUG add_core_of = VOJ }
+	72 = { add_core_of = YUG add_core_of = CRO }
+	73 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	74 = { add_core_of = YUG add_core_of = CRO }
+	75 = { add_core_of = YUG add_core_of = CRO }
+	76 = { add_core_of = YUG add_core_of = SER }
+	77 = { add_core_of = YUG add_core_of = MAC }
+	78 = { add_core_of = YUG add_core_of = CRO }
+	79 = { add_core_of = YUG add_core_of = KOS }
+	80 = { add_core_of = YUG add_core_of = SER }
+	81 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	82 = { add_core_of = YUG add_core_of = KOS }
+	83 = { add_core_of = YUG add_core_of = SER }
+	84 = { add_core_of = YUG add_core_of = BOS }
+	85 = { add_core_of = YUG add_core_of = CRO }
+	86 = { add_core_of = YUG add_core_of = SER }
+	87 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	88 = { add_core_of = YUG add_core_of = VOJ }
+	89 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	90 = { add_core_of = YUG add_core_of = CRO }
+	91 = { add_core_of = YUG add_core_of = CRO }
+	92 = { add_core_of = YUG add_core_of = SER }
+	93 = { add_core_of = YUG add_core_of = SVN }
+	94 = { add_core_of = YUG add_core_of = SER }
+	95 = { add_core_of = YUG add_core_of = CRO }
+	96 = { add_core_of = YUG add_core_of = SVN }
+	97 = { add_core_of = YUG add_core_of = SER }
+	98 = { add_core_of = YUG add_core_of = CRO }
+	99 = { add_core_of = YUG add_core_of = CRO }
+	100 = { add_core_of = YUG add_core_of = CRO }
+	101 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	102 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	103 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	104 = { add_core_of = YUG add_core_of = CRO }
+	105 = { add_core_of = YUG add_core_of = BOS }
+	106 = { add_core_of = YUG add_core_of = BOS }
+	107 = { add_core_of = YUG add_core_of = CRO add_core_of = RSK }
+	108 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	109 = { add_core_of = YUG add_core_of = BOS }
+	110 = { add_core_of = YUG add_core_of = BOS }
+	111 = { add_core_of = YUG add_core_of = BOS }
+	112 = { add_core_of = YUG add_core_of = BOS }
+	113 = { add_core_of = YUG add_core_of = BOS add_core_of = RSB }
+	114 = { add_core_of = YUG add_core_of = BOS }
+	115 = { add_core_of = YUG add_core_of = BOS }
+	116 = { add_core_of = YUG add_core_of = SVN }
+	117 = { add_core_of = YUG add_core_of = SVN }
+	118 = { add_core_of = YUG add_core_of = SVN }
+	119 = { add_core_of = YUG add_core_of = BOS }
+	120 = { add_core_of = YUG add_core_of = CRO }
+	121 = { add_core_of = ALB }
+	122 = { add_core_of = ALB }
+	123 = { add_core_of = ALB }
+	124 = { add_core_of = ALB }
+	125 = { add_core_of = ALB }
+	126 = { add_core_of = ALB }
+	127 = { add_core_of = ALB }
+	128 = { add_core_of = ALB }
+	129 = { add_core_of = ALB }
+	130 = { add_core_of = ALB }
+	131 = { add_core_of = ALB }
+	132 = { add_core_of = ALB }
+	133 = { add_core_of = HUN }
+	134 = { add_core_of = HUN }
+	135 = { add_core_of = HUN }
+	136 = { add_core_of = HUN }
+	137 = { add_core_of = HUN }
+	138 = { add_core_of = HUN }
+	139 = { add_core_of = HUN }
+	140 = { add_core_of = HUN }
+	141 = { add_core_of = HUN }
+	142 = { add_core_of = HUN }
+	143 = { add_core_of = HUN }
+	144 = { add_core_of = HUN }
+	145 = { add_core_of = HUN }
+	146 = { add_core_of = HUN }
+	147 = { add_core_of = HUN }
+	148 = { add_core_of = HUN }
+	149 = { add_core_of = HUN }
+	150 = { add_core_of = HUN }
+	151 = { add_core_of = HUN }
+	152 = { add_core_of = HUN }
+	153 = { add_core_of = BUL }
+	154 = { add_core_of = BUL }
+	155 = { add_core_of = BUL }
+	156 = { add_core_of = BUL }
+	157 = { add_core_of = BUL }
+	158 = { add_core_of = BUL }
+	159 = { add_core_of = BUL }
+	160 = { add_core_of = BUL }
+	161 = { add_core_of = BUL }
+	162 = { add_core_of = BUL }
+	163 = { add_core_of = BUL }
+	164 = { add_core_of = BUL }
+	165 = { add_core_of = BUL }
+	166 = { add_core_of = BUL }
+	167 = { add_core_of = BUL }
+	168 = { add_core_of = BUL }
+	169 = { add_core_of = BUL }
+	170 = { add_core_of = BUL }
+	171 = { add_core_of = BUL }
+	172 = { add_core_of = BUL }
+	173 = { add_core_of = BUL }
+	174 = { add_core_of = BUL }
+	175 = { add_core_of = BUL }
+	176 = { add_core_of = BUL }
+	177 = { add_core_of = BUL }
+	178 = { add_core_of = BUL }
+	179 = { add_core_of = BUL }
+	180 = { add_core_of = BUL }
+}

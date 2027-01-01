@@ -1,0 +1,17 @@
+units = {
+	fleet = {
+		name = "Marinha Portuguesa"
+		naval_base = 8522
+		task_force = {
+			name = "Marinha Portuguesa"
+			location = 8522
+			ship = { name = "NRP Vasco da Gama" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POR version_name = "1990 Frigate Class" } } }
+			ship = { name = "NRP Álvares Cabral" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POR version_name = "1990 Frigate Class" } } }
+			ship = { name = "NRP João Belo" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POR version_name = "1990 Frigate Class" } } }
+			ship = { name = "NRP Hermenegildo Capelo" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = POR version_name = "1990 Frigate Class" } } }
+			ship = { name = "NRP Albacora" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "NRP Barracuda" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POR version_name = "1990 Attack Submarine" } } }
+			ship = { name = "NRP Delfim" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = POR version_name = "1990 Attack Submarine" } } }
+		}
+	}
+}

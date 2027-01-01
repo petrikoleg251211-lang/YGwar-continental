@@ -1,0 +1,25 @@
+state={
+	id=1235
+	name="STATE_1235"
+	manpower=856351
+	state_category=large_city
+	history={
+		owner = SYR
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			13205 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 13205 15 }
+		victory_points = { 13208 5 }
+	}
+	provinces={
+		13205 13208 13218 13240 13273
+	}
+}

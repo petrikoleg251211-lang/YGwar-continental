@@ -1,0 +1,21 @@
+state={
+	id=724
+	name="STATE_724"
+	manpower=75858
+	state_category=town
+	history={
+		owner = LBA
+		add_core_of = LBA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			6109 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 6109 1 }
+	}
+	provinces={
+		6109 6124 6160 6184 6228 6235 6267
+	}
+}

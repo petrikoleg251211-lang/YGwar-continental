@@ -1,0 +1,359 @@
+# YGwar - GRE 1990-1999 National Focus Tree
+focus_tree = {
+	id = GRE_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 tag = GRE }
+	}
+	default = no
+
+	focus = {
+		id = GRE_mitsotakis_cabinet
+		icon = GFX_goal_generic_national_unity
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = GRE_nato_mediterranean_pillar
+		icon = GFX_goal_support_democracy
+		x = 1
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_mitsotakis_cabinet }
+		mutually_exclusive = { focus = GRE_orthodox_balkan_axis focus = GRE_hellenic_national_deterrence }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GRE_nato_mediterranean_spirit
+			add_opinion_modifier = { target = ENG modifier = large_increase }
+			add_opinion_modifier = { target = FRA modifier = large_increase }
+		}
+	}
+
+	focus = {
+		id = GRE_orthodox_balkan_axis
+		icon = GFX_goal_generic_improve_relations
+		x = 3
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_mitsotakis_cabinet }
+		mutually_exclusive = { focus = GRE_nato_mediterranean_pillar focus = GRE_hellenic_national_deterrence }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GRE_orthodox_solidarity_spirit
+			add_opinion_modifier = { target = YUG modifier = large_increase }
+			add_opinion_modifier = { target = SER modifier = large_increase }
+			add_political_power = 75
+		}
+	}
+
+	focus = {
+		id = GRE_hellenic_national_deterrence
+		icon = GFX_goal_generic_fortify_city
+		x = 5
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_mitsotakis_cabinet }
+		mutually_exclusive = { focus = GRE_nato_mediterranean_pillar focus = GRE_orthodox_balkan_axis }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GRE_aegean_fortress_spirit
+			add_war_support = 0.12
+			add_manpower = 20000
+		}
+	}
+
+	focus = {
+		id = GRE_eu_maastricht_convergence
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 1
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_nato_mediterranean_pillar }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 100
+			add_tech_bonus = { name = gre_ind_eu bonus = 0.5 uses = 2 category = ygwar_ind_cat }
+		}
+	}
+
+	focus = {
+		id = GRE_balkan_volunteer_support
+		icon = GFX_goal_generic_military_deal
+		x = 3
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_orthodox_balkan_axis }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			add_political_power = 75
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = GRE_cyprus_joint_defense
+		icon = GFX_goal_generic_defence
+		x = 5
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_hellenic_national_deterrence }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = { limit = { country_exists = CYP } give_guarantee = CYP }
+			air_experience = 25
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = GRE_eastern_med_leadership
+		icon = GFX_goal_generic_major_alliance
+		x = 3
+		y = 3
+		cost = 8
+		prerequisite = { focus = GRE_eu_maastricht_convergence focus = GRE_balkan_volunteer_support focus = GRE_cyprus_joint_defense }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 120
+		}
+	}
+
+	focus = {
+		id = GRE_macedonia_naming_dispute
+		icon = GFX_goal_generic_propaganda
+		x = 8
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 80
+			add_war_support = 0.06
+		}
+	}
+
+	focus = {
+		id = GRE_thessaloniki_trade_embargo
+		icon = GFX_goal_generic_trade
+		x = 7
+		y = 1
+		cost = 6
+		prerequisite = { focus = GRE_macedonia_naming_dispute }
+		mutually_exclusive = { focus = GRE_interim_accord_diplomacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_war_support = 0.08
+			add_political_power = 60
+		}
+	}
+
+	focus = {
+		id = GRE_interim_accord_diplomacy
+		icon = GFX_goal_generic_improve_relations
+		x = 9
+		y = 1
+		cost = 6
+		prerequisite = { focus = GRE_macedonia_naming_dispute }
+		mutually_exclusive = { focus = GRE_thessaloniki_trade_embargo }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.06
+			add_political_power = 90
+		}
+	}
+
+	focus = {
+		id = GRE_aegean_airspace_patrols
+		icon = GFX_goal_generic_air_doctrine
+		x = 8
+		y = 2
+		cost = 6
+		prerequisite = { focus = GRE_thessaloniki_trade_embargo focus = GRE_interim_accord_diplomacy }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = GRE_athens_economic_modernization
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 13
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gre_ind_bonus bonus = 0.75 uses = 2 category = ygwar_ind_cat }
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = GRE_piraeus_shipping_boom
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 11
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_athens_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GRE_maritime_economy_boom
+			random_owned_controlled_state = { limit = { is_core_of = GRE is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GRE_defense_industry_elbo
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_athens_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = GRE } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GRE_egnatia_highway_project
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 15
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_athens_economic_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = GRE } add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = GRE } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+
+	focus = {
+		id = GRE_boeotia_metallurgy
+		icon = GFX_goal_generic_production2
+		x = 13
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_piraeus_shipping_boom }
+		prerequisite = { focus = GRE_defense_industry_elbo }
+		prerequisite = { focus = GRE_egnatia_highway_project }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gre_elec_bonus bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = GRE_hellenic_army_modernization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 19
+		y = 0
+		cost = 6
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			add_tech_bonus = { name = gre_inf_bonus bonus = 0.75 uses = 2 category = ygwar_inf_cat }
+		}
+	}
+
+	focus = {
+		id = GRE_leopard_m60_armored_corps
+		icon = GFX_goal_generic_army_tanks
+		x = 17
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_hellenic_army_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gre_arm_bonus bonus = 0.75 uses = 2 category = ygwar_arm_cat }
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = GRE_f16_mirage_air_superiority
+		icon = GFX_goal_generic_air_fighter
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_hellenic_army_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 35
+			add_tech_bonus = { name = gre_air_bonus bonus = 0.75 uses = 2 category = ygwar_air_cat }
+		}
+	}
+
+	focus = {
+		id = GRE_hydra_class_frigates
+		icon = GFX_goal_generic_build_navy
+		x = 21
+		y = 1
+		cost = 7
+		prerequisite = { focus = GRE_hellenic_army_modernization }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 35
+			add_tech_bonus = { name = gre_nav_bonus bonus = 0.75 uses = 2 category = ygwar_nav_cat }
+		}
+	}
+
+	focus = {
+		id = GRE_amphibious_raider_brigades
+		icon = GFX_goal_generic_amphibious_assault
+		x = 18
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_leopard_m60_armored_corps }
+		prerequisite = { focus = GRE_f16_mirage_air_superiority }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GRE_hellenic_modern_military
+			add_manpower = 15000
+		}
+	}
+
+	focus = {
+		id = GRE_aegean_radar_network
+		icon = GFX_goal_generic_radar
+		x = 20
+		y = 2
+		cost = 7
+		prerequisite = { focus = GRE_f16_mirage_air_superiority }
+		prerequisite = { focus = GRE_hydra_class_frigates }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_tech_bonus = { name = gre_radar_bonus bonus = 0.75 uses = 2 category = ygwar_elec_cat }
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = GRE_force_2000_aegean
+		icon = GFX_goal_generic_army_doctrines
+		x = 19
+		y = 3
+		cost = 8
+		prerequisite = { focus = GRE_amphibious_raider_brigades }
+		prerequisite = { focus = GRE_aegean_radar_network }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 35
+			air_experience = 35
+			navy_experience = 35
+		}
+	}
+
+}

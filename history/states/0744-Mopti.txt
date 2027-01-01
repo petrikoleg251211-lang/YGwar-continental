@@ -1,0 +1,20 @@
+state={
+	id=744
+	name="STATE_744"
+	manpower=2004419
+	state_category=large_city
+	history={
+		owner = MLI
+		add_core_of = MLI
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+		victory_points = { 6525 5 }
+	}
+	provinces={
+		6525 6527 6545 6548 6557 6566 6588 6589 6591 6593 6604 6631 6640 6643 6644 6673 6677 6680 6684
+	}
+}

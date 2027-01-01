@@ -1,0 +1,23 @@
+state={
+	id=792
+	name="STATE_792"
+	manpower=79390
+	state_category=city
+	history={
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			7187 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 7187 10 }
+	}
+	provinces={
+		7187 7228 7232 7239 7249 7288 7289
+	}
+}

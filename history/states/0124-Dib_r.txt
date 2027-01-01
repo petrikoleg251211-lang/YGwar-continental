@@ -14,8 +14,7 @@ history={
 	provinces={
 		85 101 116 124
 	}
-}
-
 	resources={
 		chromium=38
 	}
+}

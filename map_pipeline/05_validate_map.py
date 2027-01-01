@@ -227,6 +227,15 @@ def validate(root: pathlib.Path, mod_base: pathlib.Path):
 
     px_cnt, min_y, max_y, min_x, max_x, coastal_bmp, x_cross = scan_bmp_topology(prov, kind, max_id)
 
+    # Engine wraps adjacency horizontally across the map seam (x=W-1 <-> x=0), not vertically.
+    # Right-edge land touching left-edge sea counts as coastal (and vice versa).
+    _lp = prov[:, 0]
+    _rp = prov[:, -1]
+    _m = (kind[_rp] == 1) & (kind[_lp] == 0)
+    coastal_bmp[_rp[_m]] = 1
+    _m = (kind[_lp] == 1) & (kind[_rp] == 0)
+    coastal_bmp[_lp[_m]] = 1
+
     missing_provs = int(np.sum(px_cnt[1:] == 0))
     if missing_provs > 0:
         add("CRITICAL", "missing_provinces", f"{missing_provs} provinces in definition.csv have 0 pixels in provinces.bmp")
@@ -277,6 +286,13 @@ def validate(root: pathlib.Path, mod_base: pathlib.Path):
         add("INFO", "border_cap", f"Drawn province borders: {len(drawn_edges_enc):,} / 65,536 ({len(drawn_edges_enc)/655.36:.1f}% of cap)")
 
     adj_set = set(all_edges_enc.tolist())
+    # Include horizontal map-seam adjacency (x=W-1 <-> x=0) to mirror the engine's wrap behaviour.
+    _lp = prov[:, 0]
+    _rp = prov[:, -1]
+    _sm = _lp != _rp
+    for _a, _b in zip(_lp[_sm].tolist(), _rp[_sm].tolist()):
+        if _a > _b: _a, _b = _b, _a
+        adj_set.add(_a * (max_id + 1) + _b)
     def are_adj(u, v):
         if u > v: u, v = v, u
         return (u * (max_id + 1) + v) in adj_set
@@ -452,7 +468,9 @@ def validate(root: pathlib.Path, mod_base: pathlib.Path):
     bad_bldg_pos = 0
     bad_bldg_sea = 0
     bldg_cnt = 0
-    COASTAL_B = {"naval_base", "dockyard", "coastal_bunker", "floating_harbor", "naval_headquarters", "naval_supply_hub"}
+    # Only naval_base_spawn / floating_harbor reference an adjacent sea province in vanilla 1.20.
+    NAVAL_SEA_B = {"naval_base_spawn", "floating_harbor"}
+    spawn_ports = np.zeros(max_id + 1, dtype=np.uint8)
     for line in (map_dir / "buildings.txt").read_text(encoding="utf-8", errors="ignore").splitlines():
         parts = line.strip().split(";")
         if len(parts) < 7: continue
@@ -469,13 +487,18 @@ def validate(root: pathlib.Path, mod_base: pathlib.Path):
         p = int(prov[row, x])
         if sid not in state_provs or p not in state_provs[sid]:
             bad_bldg_pos += 1
-        if btype in COASTAL_B:
+        if btype == "naval_base_spawn":
+            spawn_ports[p] = 1
+        if btype in NAVAL_SEA_B:
             if not (1 <= sea_p <= max_id and kind[sea_p] == 0 and are_adj(p, sea_p)):
                 bad_bldg_sea += 1
+    missing_ports = int(np.sum((kind[1:] == 1) & (coastal_bmp[1:] != 0) & (spawn_ports[1:] == 0)))
+    if missing_ports:
+        add("CRITICAL", "buildings", f"{missing_ports} coastal land provinces have no naval_base_spawn in buildings.txt (engine will likely crash)")
     if bad_bldg_pos:
         add("HIGH", "buildings", f"{bad_bldg_pos}/{bldg_cnt} buildings positioned outside their state's provinces")
     if bad_bldg_sea:
-        add("HIGH", "buildings", f"{bad_bldg_sea} coastal buildings reference a non-adjacent or non-sea province")
+        add("HIGH", "buildings", f"{bad_bldg_sea} naval buildings reference a non-adjacent or non-sea province")
     metrics["buildings"] = bldg_cnt
 
     # 10. Supply nodes & Railways contiguity

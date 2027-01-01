@@ -18,9 +18,8 @@ history={
 	provinces={
 		3560 3563 3569 3585 3591 3594 3605
 	}
-}
-
 	resources={
 		steel=16
 		chromium=14
 	}
+}

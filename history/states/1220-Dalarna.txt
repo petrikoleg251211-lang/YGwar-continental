@@ -15,9 +15,8 @@ history={
 	provinces={
 		13027 13063 13076 13079 13099 13100 13117 13135
 	}
-}
-
 	resources={
 		tungsten=20
 		steel=28
 	}
+}

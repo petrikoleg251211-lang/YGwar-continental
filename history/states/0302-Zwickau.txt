@@ -18,9 +18,8 @@ history={
 	provinces={
 		1877 1882 1945 1954 1970 1980
 	}
-}
-
 	resources={
 		tungsten=18
 		steel=12
 	}
+}

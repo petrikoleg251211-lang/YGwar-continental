@@ -21,9 +21,8 @@ history={
 	provinces={
 		8640 8665 8805 8813 8906 8928 9078 9079 9117 9142
 	}
-}
-
 	resources={
 		aluminium=18
 		steel=26
 	}
+}

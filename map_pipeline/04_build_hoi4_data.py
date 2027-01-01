@@ -345,6 +345,17 @@ def main():
         elif v <= n_land and n_land < u <= n_land + n_sea:
             adj_sea_of_land[v].append(u)
 
+    # The engine wraps province adjacency horizontally across the map seam (x=W-1 <-> x=0),
+    # but not vertically. Add land-sea pairs across that seam so right-edge coastal provinces
+    # get their naval_base_spawn rows (matches engine's bitmap adjacency result).
+    left_col = prov[:, 0]
+    right_col = prov[:, -1]
+    for a, b in zip(right_col.tolist(), left_col.tolist()):
+        if 1 <= a <= n_land and n_land < b <= n_land + n_sea and b not in adj_sea_of_land[a]:
+            adj_sea_of_land[a].append(b)
+        elif 1 <= b <= n_land and n_land < a <= n_land + n_sea and a not in adj_sea_of_land[b]:
+            adj_sea_of_land[b].append(a)
+
     # Map major GeoNames cities to their containing land province
     prov_city = {}  # pid -> (name, asciiname, pop, fcode, cc)
     for c in cities:
@@ -918,8 +929,9 @@ def main():
         else:
             cat, infra, civ, mil = "wasteland", 1, 0, 0
 
-        # Coastal port check (find highest-pop coastal province with a real adjacent sea province!)
-        coastal_ps = [p for p in ps if coastal[p] and adj_sea_of_land[p]]
+        # Coastal port check (find highest-pop province with real bitmap sea adjacency!)
+        # Use adjacency only: definition.csv coastal flags can be stale/wrong; engine prefers bitmap.
+        coastal_ps = [p for p in ps if adj_sea_of_land[p]]
         port_block = ""
         dock = 0
         if coastal_ps:
@@ -1025,11 +1037,12 @@ def main():
             return cx[p] + 0.5, hm_u8[cy[p], cx[p]] / 10.0, MAP_H - 1 - cy[p] + 0.5
 
         # Distribute state buildings across state provinces (all verified strictly inside their province!)
+        # NOTE: HOI4 1.20 nudger buildings.txt requires the *_spawn variants for construction slots.
         n_p = len(ps)
         for btype, count in (
             ("arms_factory", 6), ("industrial_complex", 6), ("anti_air_building", 3),
             ("air_base", 1), ("radar_station", 1), ("fuel_silo", 1),
-            ("synthetic_refinery", 1), ("nuclear_reactor", 1), ("rocket_site", 1),
+            ("synthetic_refinery", 1), ("nuclear_reactor_spawn", 1), ("rocket_site_spawn", 1),
             ("stronghold_network", 1),
         ):
             for i in range(count):
@@ -1037,26 +1050,31 @@ def main():
                 x, y, z = pt(p)
                 bldg_lines.append(f"{sid};{btype};{x:.2f};{y:.2f};{z:.2f};0.00;0")
 
-        # Per-province bunkers & supply nodes on capital + first 3 provs
-        for p in ps[:min(4, n_p)]:
+        # One bunker / supply node / special project facility spawn per land province (vanilla 1.20 layout)
+        for p in ps:
             x, y, z = pt(p)
-            bldg_lines.append(f"{sid};bunker;{x:.2f};{y:.2f};{z:.2f};0.00;0")
-            bldg_lines.append(f"{sid};supply_node;{x:.2f};{y:.2f};{z:.2f};0.00;0")
+            for btype in ("bunker", "supply_node", "special_project_facility_spawn"):
+                bldg_lines.append(f"{sid};{btype};{x:.2f};{y:.2f};{z:.2f};0.00;0")
 
-        # Coastal buildings with verified adjacent sea province!
-        if sid in state_port_prov:
-            port_p, sea_nb = state_port_prov[sid]
+        # Every coastal province (bitmap sea adjacency, incl. horizontal map-seam wrap) MUST have a
+        # naval_base_spawn in the nudger. Missing ones trigger:
+        # "Province N is setup as coastal but has no port building in the nudger. This will likely crash the game."
+        coastal_ps = [p for p in ps if adj_sea_of_land[p]]
+        if coastal_ps:
+            for cp in coastal_ps:
+                x, y, z = pt(cp)
+                snb = max(adj_sea_of_land[cp])  # deterministic adjacent sea province
+                for btype in ("naval_base_spawn", "floating_harbor"):
+                    bldg_lines.append(f"{sid};{btype};{x:.2f};{y:.2f};{z:.2f};0.00;{snb}")
+                for btype in ("coastal_bunker", "naval_supply_hub", "naval_headquarters"):
+                    bldg_lines.append(f"{sid};{btype};{x:.2f};{y:.2f};{z:.2f};0.00;0")
+            port_p = state_port_prov[sid][0] if sid in state_port_prov else (cap if cap in coastal_ps else coastal_ps[0])
             x, y, z = pt(port_p)
-            for cb in ("naval_base", "dockyard", "coastal_bunker", "floating_harbor", "naval_headquarters", "naval_supply_hub"):
-                bldg_lines.append(f"{sid};{cb};{x:.2f};{y:.2f};{z:.2f};0.00;{sea_nb}")
-            # Also coastal_bunker / naval_base_spawn for any other coastal province in state
-            for cp in [p for p in ps if coastal[p] and adj_sea_of_land[p] and p != port_p][:3]:
-                cx_, cy_, cz_ = pt(cp)
-                snb = adj_sea_of_land[cp][0]
-                bldg_lines.append(f"{sid};coastal_bunker;{cx_:.2f};{cy_:.2f};{cz_:.2f};0.00;{snb}")
-                bldg_lines.append(f"{sid};floating_harbor;{cx_:.2f};{cy_:.2f};{cz_:.2f};0.00;{snb}")
+            bldg_lines.append(f"{sid};dockyard;{x:.2f};{y:.2f};{z:.2f};0.00;0")
 
-    (OUT / "map" / "buildings.txt").write_text("\n".join(bldg_lines) + "\n", encoding="utf-8")
+    # Vanilla 1.20 buildings.txt has NO trailing newline: a trailing newline creates an empty last
+    # line and the engine logs "map/buildings.txt error at line N: invalid arguments count."
+    (OUT / "map" / "buildings.txt").write_text("\n".join(bldg_lines), encoding="utf-8")
     log(f"  buildings.txt: {len(bldg_lines):,} entries (100% interior-verified)")
 
     # -----------------------------------------------------------------------

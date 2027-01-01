@@ -86,7 +86,7 @@ add_equipment_to_stockpile = { type = yug_bov_equipment amount = 600 producer = 
 add_equipment_to_stockpile = { type = yug_2s1_equipment amount = 600 producer = YUG }
 add_equipment_to_stockpile = { type = yug_osa_equipment amount = 500 producer = YUG }
 add_equipment_to_stockpile = { type = yug_strela_equipment amount = 400 producer = YUG }
-add_equipment_to_stockpile = { type = support_equipment amount = 2200 producer = YUG }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 2200 producer = YUG }
 # --- YGWAR_STAGE3_ARMIES_END ---
 
 # --- YGWAR_ALL97_STAFF_START ---

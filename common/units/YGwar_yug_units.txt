@@ -124,7 +124,7 @@ sub_units = {
 		need = { yug_sub_equipment = 1 }
 		max_organisation = 40
 		supply_consumption = 0.01
-		critical_parts = { damaged_torpedo_tubes ballast_tanks_inoperable }
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
 		critical_part_damage_chance_mult = 1
 		hit_profile_mult = 1.0
 	}

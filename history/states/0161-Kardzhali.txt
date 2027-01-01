@@ -14,9 +14,8 @@ history={
 	provinces={
 		1117 1220 1227 1254 1273 1283
 	}
-}
-
 	resources={
 		tungsten=12
 		chromium=8
 	}
+}

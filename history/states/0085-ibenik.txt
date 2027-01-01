@@ -18,8 +18,7 @@ history={
 	provinces={
 		1402 1434 1510 1516 1529 1540 1626 1702 1718
 	}
-}
-
 	resources={
 		aluminium=14
 	}
+}

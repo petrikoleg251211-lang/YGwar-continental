@@ -18,9 +18,8 @@ history={
 	provinces={
 		14820 14832 14836 14879 14883 14894 14903 14910 14918
 	}
-}
-
 	resources={
 		oil=10
 		rubber=10
 	}
+}

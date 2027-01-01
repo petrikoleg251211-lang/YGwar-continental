@@ -17,8 +17,7 @@ history={
 	provinces={
 		737 751 753 798 812
 	}
-}
-
 	resources={
 		steel=34
 	}
+}

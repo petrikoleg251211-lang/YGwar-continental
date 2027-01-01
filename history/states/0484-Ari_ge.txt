@@ -14,8 +14,7 @@ history={
 	provinces={
 		3068 3198 3316 3506
 	}
-}
-
 	resources={
 		tungsten=18
 	}
+}

@@ -22,8 +22,7 @@ history={
 	provinces={
 		1733 1734 1735 1736 1737 1738 1739 1740
 	}
-}
-
 	resources={
 		chromium=10
 	}
+}

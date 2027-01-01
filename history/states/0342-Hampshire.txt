@@ -22,8 +22,7 @@ history={
 	provinces={
 		2331 2340 2385 2436 2472 2483 2534 2562 2595 2656
 	}
-}
-
 	resources={
 		rubber=20
 	}
+}

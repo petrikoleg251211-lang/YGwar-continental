@@ -16,8 +16,7 @@ history={
 	provinces={
 		1408 1509 1532 1687 1708
 	}
-}
-
 	resources={
 		oil=14
 	}
+}

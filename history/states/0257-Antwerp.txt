@@ -17,9 +17,8 @@ history={
 	provinces={
 		734 744 757 760 763 769 773 774 790 800 801 809 810 811
 	}
-}
-
 	resources={
 		aluminium=8
 		rubber=18
 	}
+}

@@ -21,9 +21,8 @@ history={
 	provinces={
 		5662 5667 5668 5669 5671 5673 5674 5675 5676 5678 5679
 	}
-}
-
 	resources={
 		aluminium=24
 		tungsten=6
 	}
+}

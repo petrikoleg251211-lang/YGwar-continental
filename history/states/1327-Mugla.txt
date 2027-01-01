@@ -19,8 +19,7 @@ history={
 	provinces={
 		13526 13565 13600 13608 13703 13707 13733 13838 13851
 	}
-}
-
 	resources={
 		chromium=26
 	}
+}

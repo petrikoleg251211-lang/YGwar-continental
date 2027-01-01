@@ -21,10 +21,9 @@ history={
 	provinces={
 		4565 4645 4647
 	}
-}
-
 	resources={
 		oil=12
 		aluminium=10
 		steel=24
 	}
+}

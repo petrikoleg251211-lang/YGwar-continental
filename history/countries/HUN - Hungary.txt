@@ -71,13 +71,13 @@ if = {
 		}
 	}
 	set_air_oob = "HUN_1990_air_bba"
+	else = {
+		set_technology = {
+			early_fighter = 1
+			early_bomber = 1
+		}
+		set_air_oob = "HUN_1990_air_legacy"
 }
-else = {
-	set_technology = {
-		early_fighter = 1
-		early_bomber = 1
-	}
-	set_air_oob = "HUN_1990_air_legacy"
 }
 # --- YGWAR_AIR_NAVY_1990_END ---
 

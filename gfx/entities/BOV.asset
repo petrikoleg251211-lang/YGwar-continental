@@ -1,18 +1,4 @@
-# BOV-M / BOV-VP — Yugoslav 4x4 Armored Vehicle (built from scratch for YGwar)
-# Mesh: gfx/models/units/tanks/BOV.mesh (2604 tris)
-
-animation = {
-	name = "BOV_idle_animation"
-	file = "gfx/models/units/tanks/BOV_idle.anim"
-}
-animation = {
-	name = "BOV_move_animation"
-	file = "gfx/models/units/tanks/BOV_move.anim"
-}
-animation = {
-	name = "BOV_attack_animation"
-	file = "gfx/models/units/tanks/BOV_attack.anim"
-}
+# BOV-M / BOV-VP — Yugoslav MUP 4x4 Armored Vehicle (high-detail BRDM2 chassis + MUP skin)
 
 entity = {
 	name = "BOV_entity"

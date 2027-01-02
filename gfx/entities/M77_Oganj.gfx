@@ -16,5 +16,6 @@ objectTypes = {
 			texture_normal = "M77_Oganj_normal.dds"
 			texture_specular = "M77_Oganj_specular.dds"
 			shader = "PdxMeshAdvanced"
-		}}
-	}}
+		}
+	}
+}

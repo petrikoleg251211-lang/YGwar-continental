@@ -2,15 +2,15 @@ objectTypes = {
 
 	pdxmesh = {
 		name = "F16Shape"
-		file = "gfx/models/units/planes/F16.mesh"
-		scale = 1.0
+		file = "gfx/models/units/planes/YUG_mig29.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
 
 		meshsettings = {
-			name = "F16Shape"
+			name = "YUG_mig29Shape"
 			index = 0
 			texture_diffuse = "F16_diffuse.dds"
-			texture_normal = "F16_normal.dds"
-			texture_specular = "F16_specular.dds"
+			texture_normal = "YUG_mig29_normal.dds"
+			texture_specular = "YUG_mig29_specular.dds"
 			shader = "PdxMeshAdvanced"
 		}
 	}

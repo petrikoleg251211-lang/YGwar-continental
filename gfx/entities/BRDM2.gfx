@@ -16,5 +16,6 @@ objectTypes = {
 			texture_normal = "BRDM2_normal.dds"
 			texture_specular = "BRDM2_specular.dds"
 			shader = "PdxMeshAdvanced"
-		}}
-	}}
+		}
+	}
+}

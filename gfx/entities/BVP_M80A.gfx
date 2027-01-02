@@ -16,5 +16,6 @@ objectTypes = {
 			texture_normal = "BVP_M80A_normal.dds"
 			texture_specular = "BVP_M80A_specular.dds"
 			shader = "PdxMeshAdvanced"
-		}}
-	}}
+		}
+	}
+}

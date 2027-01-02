@@ -16,5 +16,6 @@ objectTypes = {
 			texture_normal = "TAM110_normal.dds"
 			texture_specular = "TAM110_specular.dds"
 			shader = "PdxMeshAdvanced"
-		}}
-	}}
+		}
+	}
+}

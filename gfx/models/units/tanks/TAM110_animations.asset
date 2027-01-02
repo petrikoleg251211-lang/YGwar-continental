@@ -1,0 +1,15 @@
+# TAM110 animation clips
+animation = {
+	name = "TAM110_idle_animation"
+	file = "TAM110_idle.anim"
+}
+
+animation = {
+	name = "TAM110_attack_animation"
+	file = "TAM110_attack.anim"
+}
+
+animation = {
+	name = "TAM110_move_animation"
+	file = "TAM110_move.anim"
+}

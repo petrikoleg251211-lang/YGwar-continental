@@ -1,0 +1,16 @@
+# M36 Jackson - animation clips
+
+animation = {
+	name = "M36_Jackson_idle_animation"
+	file = "M36_Jackson_idle.anim"
+}
+
+animation = {
+	name = "M36_Jackson_attack_animation"
+	file = "M36_Jackson_attack.anim"
+}
+
+animation = {
+	name = "M36_Jackson_move_animation"
+	file = "M36_Jackson_move.anim"
+}

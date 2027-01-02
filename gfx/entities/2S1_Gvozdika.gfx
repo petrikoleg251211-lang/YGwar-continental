@@ -1,0 +1,21 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "2S1_Gvozdika_mesh"
+		file = "gfx/models/units/tanks/2S1_Gvozdika.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"		type = "2S1_Gvozdika_idle_animation" }
+		animation = { id = "attack"		type = "2S1_Gvozdika_attack_animation" }
+		animation = { id = "move"		type = "2S1_Gvozdika_move_animation" }
+
+		meshsettings = {
+			name = "2S1_GvozdikaShape"
+			index = 0
+			texture_diffuse = "2S1_Gvozdika_diffuse.dds"
+			texture_normal = "2S1_Gvozdika_normal.dds"
+			texture_specular = "2S1_Gvozdika_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

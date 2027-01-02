@@ -1,0 +1,16 @@
+# 2S1 Gvozdika - animation clips
+
+animation = {
+	name = "2S1_Gvozdika_idle_animation"
+	file = "2S1_Gvozdika_idle.anim"
+}
+
+animation = {
+	name = "2S1_Gvozdika_attack_animation"
+	file = "2S1_Gvozdika_attack.anim"
+}
+
+animation = {
+	name = "2S1_Gvozdika_move_animation"
+	file = "2S1_Gvozdika_move.anim"
+}

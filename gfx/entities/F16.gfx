@@ -1,0 +1,17 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "F16Shape"
+		file = "gfx/models/units/planes/F16.mesh"
+		scale = 1.0
+
+		meshsettings = {
+			name = "F16Shape"
+			index = 0
+			texture_diffuse = "F16_diffuse.dds"
+			texture_normal = "F16_normal.dds"
+			texture_specular = "F16_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

@@ -1,0 +1,21 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "Leopard2A4Shape"
+		file = "gfx/models/units/tanks/Leopard2A4.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"   type = "Leopard2A4_idle_animation" }
+		animation = { id = "attack" type = "Leopard2A4_attack_animation" }
+		animation = { id = "move"   type = "Leopard2A4_move_animation" }
+
+		meshsettings = {
+			name = "Leopard2A4Shape"
+			index = 0
+			texture_diffuse = "Leopard2A4_diffuse.dds"
+			texture_normal = "Leopard2A4_normal.dds"
+			texture_specular = "Leopard2A4_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

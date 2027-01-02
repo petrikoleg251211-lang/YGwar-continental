@@ -1,0 +1,15 @@
+# BVP_M80A animation clips
+animation = {
+	name = "BVP_M80A_idle_animation"
+	file = "BVP_M80A_idle.anim"
+}
+
+animation = {
+	name = "BVP_M80A_attack_animation"
+	file = "BVP_M80A_attack.anim"
+}
+
+animation = {
+	name = "BVP_M80A_move_animation"
+	file = "BVP_M80A_move.anim"
+}

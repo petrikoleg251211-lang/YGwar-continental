@@ -1,0 +1,20 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "BVP_M80AShape"
+		file = "gfx/models/units/tanks/BVP_M80A.mesh"
+		scale = 1.0
+
+		animation = { id = "idle" type = "BVP_M80A_idle_animation" }
+		animation = { id = "attack" type = "BVP_M80A_attack_animation" }
+		animation = { id = "move" type = "BVP_M80A_move_animation" }
+
+		meshsettings = {
+			name = "BVP_M80AShape"
+			index = 0
+			texture_diffuse = "BVP_M80A_diffuse.dds"
+			texture_normal = "BVP_M80A_normal.dds"
+			texture_specular = "BVP_M80A_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}}
+	}}

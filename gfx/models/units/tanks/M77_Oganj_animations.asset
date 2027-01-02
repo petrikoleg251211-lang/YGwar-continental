@@ -1,0 +1,15 @@
+# M77_Oganj animation clips
+animation = {
+	name = "M77_Oganj_idle_animation"
+	file = "M77_Oganj_idle.anim"
+}
+
+animation = {
+	name = "M77_Oganj_attack_animation"
+	file = "M77_Oganj_attack.anim"
+}
+
+animation = {
+	name = "M77_Oganj_move_animation"
+	file = "M77_Oganj_move.anim"
+}

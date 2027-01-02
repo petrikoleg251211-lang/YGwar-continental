@@ -1,0 +1,15 @@
+# BRDM2 animation clips
+animation = {
+	name = "BRDM2_idle_animation"
+	file = "BRDM2_idle.anim"
+}
+
+animation = {
+	name = "BRDM2_attack_animation"
+	file = "BRDM2_attack.anim"
+}
+
+animation = {
+	name = "BRDM2_move_animation"
+	file = "BRDM2_move.anim"
+}

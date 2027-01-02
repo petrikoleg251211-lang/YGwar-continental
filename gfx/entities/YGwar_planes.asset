@@ -1,0 +1,145 @@
+# YGwar - Yugoslav 1990s fighter 3D models
+# MiG-29 / MiG-29SE (YUG), equipment fighter_equipment_yug_1990_mig29
+# and fighter_equipment_yug_1994_mig29se.
+
+entity = {
+	name = "YUG_fighter_equipment_yug_1990_mig29_entity"
+	pdxmesh = "YUG_mig29_mesh"
+
+	default_state = "idle"
+	state = { name = "fire" animation = "idle"
+		event = { time = 0 node = "gun1" particle = "plane_mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "airplane_ger_jet_fire" } }
+		event = { time = 0.3 node = "gun2" particle = "plane_mg_muzzle_particle" keep_particle = yes }
+	}
+	state = { name = "bomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "bomb_particle" keep_particle = yes }
+	}
+	state = { name = "firebomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "napalm_particle" keep_particle = yes }
+	}
+	state = { name = "idle" animation = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_jet_idle" } }
+		event = { node = "fumes1" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "fumes2" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "wing_trail1" particle = "air_trail_particle" keep_particle = yes }
+		event = { node = "wing_trail2" particle = "air_trail_particle" keep_particle = yes }
+	}
+	state = { name = "crash" animation = "idle"
+		event = { time = 0 node = "engine1" particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+		event = { time = 0 node = "engine2" particle = "explosion_particle" keep_particle = yes }
+	}
+	state = { name = "explode" animation = "idle"
+		event = { time = 0 particle = "vehicle_explode_effect" keep_particle = yes }
+	}
+	scale = 0.19
+}
+
+entity = {
+	name = "fighter_equipment_yug_1990_mig29_entity"
+	pdxmesh = "YUG_mig29_mesh"
+
+	default_state = "idle"
+	state = { name = "fire" animation = "idle"
+		event = { time = 0 node = "gun1" particle = "plane_mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "airplane_ger_jet_fire" } }
+		event = { time = 0.3 node = "gun2" particle = "plane_mg_muzzle_particle" keep_particle = yes }
+	}
+	state = { name = "bomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "bomb_particle" keep_particle = yes }
+	}
+	state = { name = "firebomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "napalm_particle" keep_particle = yes }
+	}
+	state = { name = "idle" animation = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_jet_idle" } }
+		event = { node = "fumes1" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "fumes2" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "wing_trail1" particle = "air_trail_particle" keep_particle = yes }
+		event = { node = "wing_trail2" particle = "air_trail_particle" keep_particle = yes }
+	}
+	state = { name = "crash" animation = "idle"
+		event = { time = 0 node = "engine1" particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+		event = { time = 0 node = "engine2" particle = "explosion_particle" keep_particle = yes }
+	}
+	state = { name = "explode" animation = "idle"
+		event = { time = 0 particle = "vehicle_explode_effect" keep_particle = yes }
+	}
+	scale = 0.19
+}
+
+entity = {
+	name = "YUG_fighter_equipment_yug_1994_mig29se_entity"
+	pdxmesh = "YUG_mig29_mesh"
+
+	default_state = "idle"
+	state = { name = "fire" animation = "idle"
+		event = { time = 0 node = "gun1" particle = "plane_mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "airplane_ger_jet_fire" } }
+		event = { time = 0.3 node = "gun2" particle = "plane_mg_muzzle_particle" keep_particle = yes }
+	}
+	state = { name = "bomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "bomb_particle" keep_particle = yes }
+	}
+	state = { name = "firebomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "napalm_particle" keep_particle = yes }
+	}
+	state = { name = "idle" animation = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_jet_idle" } }
+		event = { node = "fumes1" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "fumes2" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "wing_trail1" particle = "air_trail_particle" keep_particle = yes }
+		event = { node = "wing_trail2" particle = "air_trail_particle" keep_particle = yes }
+	}
+	state = { name = "crash" animation = "idle"
+		event = { time = 0 node = "engine1" particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+		event = { time = 0 node = "engine2" particle = "explosion_particle" keep_particle = yes }
+	}
+	state = { name = "explode" animation = "idle"
+		event = { time = 0 particle = "vehicle_explode_effect" keep_particle = yes }
+	}
+	scale = 0.19
+}
+
+entity = {
+	name = "fighter_equipment_yug_1994_mig29se_entity"
+	pdxmesh = "YUG_mig29_mesh"
+
+	default_state = "idle"
+	state = { name = "fire" animation = "idle"
+		event = { time = 0 node = "gun1" particle = "plane_mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "airplane_ger_jet_fire" } }
+		event = { time = 0.3 node = "gun2" particle = "plane_mg_muzzle_particle" keep_particle = yes }
+	}
+	state = { name = "bomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "bomb_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "bomb_particle" keep_particle = yes }
+	}
+	state = { name = "firebomb" animation = "idle"
+		event = { time = 0 node = "bomb1" particle = "napalm_particle" keep_particle = yes sound = { soundeffect = "airplane_bomb" } }
+		event = { time = 0.2 node = "bomb2" particle = "napalm_particle" keep_particle = yes }
+	}
+	state = { name = "idle" animation = "idle"
+		event = { trigger_once = yes sound = { soundeffect = "airplane_jet_idle" } }
+		event = { node = "fumes1" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "fumes2" particle = "afterburner_particle" keep_particle = yes }
+		event = { node = "wing_trail1" particle = "air_trail_particle" keep_particle = yes }
+		event = { node = "wing_trail2" particle = "air_trail_particle" keep_particle = yes }
+	}
+	state = { name = "crash" animation = "idle"
+		event = { time = 0 node = "engine1" particle = "explosion_particle" keep_particle = yes sound = { soundeffect = "airplane_crash" } }
+		event = { time = 0 node = "engine2" particle = "explosion_particle" keep_particle = yes }
+	}
+	state = { name = "explode" animation = "idle"
+		event = { time = 0 particle = "vehicle_explode_effect" keep_particle = yes }
+	}
+	scale = 0.19
+}
+
+entity = { name = "YUG_yug_mig29_equipment_entity" clone = "YUG_fighter_equipment_yug_1990_mig29_entity" }
+entity = { name = "yug_mig29_equipment_entity" clone = "YUG_fighter_equipment_yug_1990_mig29_entity" }
+entity = { name = "YUG_yug_mig29sm_equipment_entity" clone = "YUG_fighter_equipment_yug_1994_mig29se_entity" }
+entity = { name = "yug_mig29sm_equipment_entity" clone = "YUG_fighter_equipment_yug_1994_mig29se_entity" }
+entity = { name = "YUG_yug_fighter_equipment_entity" clone = "YUG_fighter_equipment_yug_1990_mig29_entity" }

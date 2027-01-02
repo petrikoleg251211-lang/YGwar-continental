@@ -1,0 +1,20 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "M77_OganjShape"
+		file = "gfx/models/units/tanks/M77_Oganj.mesh"
+		scale = 1.0
+
+		animation = { id = "idle" type = "M77_Oganj_idle_animation" }
+		animation = { id = "attack" type = "M77_Oganj_attack_animation" }
+		animation = { id = "move" type = "M77_Oganj_move_animation" }
+
+		meshsettings = {
+			name = "M77_OganjShape"
+			index = 0
+			texture_diffuse = "M77_Oganj_diffuse.dds"
+			texture_normal = "M77_Oganj_normal.dds"
+			texture_specular = "M77_Oganj_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}}
+	}}

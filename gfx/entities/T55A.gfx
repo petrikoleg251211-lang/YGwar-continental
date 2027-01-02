@@ -1,0 +1,21 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "T55A_mesh"
+		file = "gfx/models/units/tanks/T55A.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"		type = "T55A_idle_animation" }
+		animation = { id = "attack"		type = "T55A_attack_animation" }
+		animation = { id = "move"		type = "T55A_move_animation" }
+
+		meshsettings = {
+			name = "T55AShape"
+			index = 0
+			texture_diffuse = "T55A_diffuse.dds"
+			texture_normal = "T55A_normal.dds"
+			texture_specular = "T55A_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

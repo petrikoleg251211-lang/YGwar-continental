@@ -1,0 +1,16 @@
+# T-55A - animation clips
+
+animation = {
+	name = "T55A_idle_animation"
+	file = "T55A_idle.anim"
+}
+
+animation = {
+	name = "T55A_attack_animation"
+	file = "T55A_attack.anim"
+}
+
+animation = {
+	name = "T55A_move_animation"
+	file = "T55A_move.anim"
+}

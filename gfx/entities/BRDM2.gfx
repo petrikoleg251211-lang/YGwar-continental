@@ -1,0 +1,20 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "BRDM2Shape"
+		file = "gfx/models/units/tanks/BRDM2.mesh"
+		scale = 1.0
+
+		animation = { id = "idle" type = "BRDM2_idle_animation" }
+		animation = { id = "attack" type = "BRDM2_attack_animation" }
+		animation = { id = "move" type = "BRDM2_move_animation" }
+
+		meshsettings = {
+			name = "BRDM2Shape"
+			index = 0
+			texture_diffuse = "BRDM2_diffuse.dds"
+			texture_normal = "BRDM2_normal.dds"
+			texture_specular = "BRDM2_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}}
+	}}

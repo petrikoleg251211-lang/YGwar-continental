@@ -1,0 +1,17 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "YUG_mig29_mesh"
+		file = "gfx/models/units/planes/YUG_mig29.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+
+		meshsettings = {
+			name = "YUG_mig29Shape"
+			index = 0
+			texture_diffuse = "YUG_mig29_diffuse.dds"
+			texture_normal = "YUG_mig29_normal.dds"
+			texture_specular = "YUG_mig29_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

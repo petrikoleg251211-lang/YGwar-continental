@@ -1,0 +1,17 @@
+# M53/59 Praga - HOI4 animation clips
+# Mesh and textures live next to this file in gfx/models/units/tanks/
+
+animation = {
+	name = "M53_Praga_idle_animation"
+	file = "M53_Praga_idle.anim"
+}
+
+animation = {
+	name = "M53_Praga_attack_animation"
+	file = "M53_Praga_attack.anim"
+}
+
+animation = {
+	name = "M53_Praga_move_animation"
+	file = "M53_Praga_move.anim"
+}

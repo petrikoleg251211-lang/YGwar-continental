@@ -1,0 +1,12 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "M53_Praga_mesh"
+		file = "gfx/models/units/tanks/M53_Praga.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"		type = "M53_Praga_idle_animation" }
+		animation = { id = "attack"		type = "M53_Praga_attack_animation" }
+		animation = { id = "move"		type = "M53_Praga_move_animation" }
+	}
+}

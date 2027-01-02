@@ -1,0 +1,21 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "M36_Jackson_mesh"
+		file = "gfx/models/units/tanks/M36_Jackson.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"		type = "M36_Jackson_idle_animation" }
+		animation = { id = "attack"		type = "M36_Jackson_attack_animation" }
+		animation = { id = "move"		type = "M36_Jackson_move_animation" }
+
+		meshsettings = {
+			name = "M36_JacksonShape"
+			index = 0
+			texture_diffuse = "M36_Jackson_diffuse.dds"
+			texture_normal = "M36_Jackson_normal.dds"
+			texture_specular = "M36_Jackson_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

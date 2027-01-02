@@ -1,0 +1,21 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "BOVShape"
+		file = "gfx/models/units/tanks/BOV.mesh"
+		scale = 1.0
+
+		animation = { id = "idle"   type = "BOV_idle_animation" }
+		animation = { id = "attack" type = "BOV_attack_animation" }
+		animation = { id = "move"   type = "BOV_move_animation" }
+
+		meshsettings = {
+			name = "BOVShape"
+			index = 0
+			texture_diffuse = "BOV_diffuse.dds"
+			texture_normal = "BOV_normal.dds"
+			texture_specular = "BOV_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+}

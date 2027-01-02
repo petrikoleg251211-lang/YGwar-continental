@@ -1,0 +1,17 @@
+# M-84 AS2 - animation clips
+# Files live next to this asset in gfx/models/units/tanks/
+
+animation = {
+	name = "M84_AS2_idle_animation"
+	file = "M84_AS2_idle.anim"
+}
+
+animation = {
+	name = "M84_AS2_attack_animation"
+	file = "M84_AS2_attack.anim"
+}
+
+animation = {
+	name = "M84_AS2_move_animation"
+	file = "M84_AS2_move.anim"
+}

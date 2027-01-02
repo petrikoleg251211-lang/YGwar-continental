@@ -1,0 +1,198 @@
+# T-55A - 100 mm Soviet medium tank, Yugoslav service
+# Mesh: gfx/models/units/tanks/T55A.mesh
+# Triangles: 13334
+
+entity = {
+	name = "T55A_entity"
+	pdxmesh = "T55A_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	scale = 0.5
+}
+
+entity = {
+	name = "YUG_medium_armor_entity"
+	pdxmesh = "T55A_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	scale = 0.5
+}
+
+entity = {
+	name = "YUG_medium_armor_0_entity"
+	pdxmesh = "T55A_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	scale = 0.5
+}
+
+entity = {
+	name = "YUG_medium_armor_1_entity"
+	pdxmesh = "T55A_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	scale = 0.5
+}
+
+entity = {
+	name = "YUG_medium_armor_2_entity"
+	pdxmesh = "T55A_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "barrel" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	scale = 0.5
+}

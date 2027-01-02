@@ -1,0 +1,15 @@
+# PT76B animation clips
+animation = {
+	name = "PT76B_idle_animation"
+	file = "PT76B_idle.anim"
+}
+
+animation = {
+	name = "PT76B_attack_animation"
+	file = "PT76B_attack.anim"
+}
+
+animation = {
+	name = "PT76B_move_animation"
+	file = "PT76B_move.anim"
+}

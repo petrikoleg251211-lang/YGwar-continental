@@ -1,0 +1,64 @@
+# M53/59 Praga - wheeled self-propelled anti-aircraft gun (SPAA / ЗСУ)
+# Mesh: gfx/models/units/tanks/M53_Praga.mesh
+# Clips: gfx/models/units/tanks/M53_Praga_animations.asset
+#
+# The country bindings for the `sp_aa` sprite live in YGwar_sp_aa.asset.
+
+entity = {
+	name = "M53_Praga_entity"
+	pdxmesh = "M53_Praga_mesh"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.1667 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.5417 node = "muzzle_L" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_particle" keep_particle = yes sound = { soundeffect = medium_armour_fire } }
+		event = { time = 0.7083 node = "muzzle_R" particle = "light_tank_attack_barrel_smoke_particle" keep_particle = yes }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+	}
+
+	# Matches the in-game vehicle size established by the working M84 asset.
+	scale = 0.7
+}

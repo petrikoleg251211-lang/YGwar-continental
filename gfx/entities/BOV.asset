@@ -1,0 +1,48 @@
+# BOV-M / BOV-VP — Yugoslav 4x4 Armored Vehicle (built from scratch for YGwar)
+# Mesh: gfx/models/units/tanks/BOV.mesh (2604 tris)
+
+animation = {
+	name = "BOV_idle_animation"
+	file = "gfx/models/units/tanks/BOV_idle.anim"
+}
+animation = {
+	name = "BOV_move_animation"
+	file = "gfx/models/units/tanks/BOV_move.anim"
+}
+animation = {
+	name = "BOV_attack_animation"
+	file = "gfx/models/units/tanks/BOV_attack.anim"
+}
+
+entity = {
+	name = "BOV_entity"
+	pdxmesh = "BOVShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_wheel" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_wheel" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "motorized_unit_move_animation" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
+
+entity = { name = "YUG_yug_milicija_entity" clone = "BOV_entity" }
+entity = { name = "YUG_armored_car_2_entity" clone = "BOV_entity" }
+entity = { name = "YUG_yug_bov_equipment_entity" clone = "BOV_entity" }
+entity = { name = "YUG_mot_recon_entity" clone = "BOV_entity" }

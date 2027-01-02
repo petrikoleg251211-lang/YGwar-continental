@@ -1,0 +1,139 @@
+# BVP M-80A - Yugoslav IFV
+# Mesh: gfx/models/units/tanks/BVP_M80A.mesh
+# Triangles: 11619
+
+entity = {
+	name = "BVP_M80A_entity"
+	pdxmesh = "BVP_M80AShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
+entity = {
+	name = "YUG_mechanized_entity"
+	pdxmesh = "BVP_M80AShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
+entity = {
+	name = "YUG_mechanized_0_entity"
+	pdxmesh = "BVP_M80AShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
+entity = {
+	name = "YUG_mechanized_brigade_entity"
+	pdxmesh = "BVP_M80AShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
+entity = {
+	name = "YUG_mechanized_brigade_0_entity"
+	pdxmesh = "BVP_M80AShape"
+
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.3
+		event = { time = 0 node = "left_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_exhaust" particle = "tank_exhaust_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "left_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { time = 0 node = "right_tracks" particle = "tank_moving_tracks_particle" keep_particle = no trigger_once = yes }
+		event = { trigger_once = yes sound = { soundeffect = "tank_engine_medium_move" } }
+	}
+	state = { name = "retreat" animation = "move" animation_blend_time = 0.3 }
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "defend" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "support_attack" animation = "attack" animation_blend_time = 0.3
+		event = { time = 0 node = "barrel" particle = "mg_muzzle_particle" keep_particle = yes sound = { soundeffect = "mechanized_units_mg_fire" } }
+	}
+	state = { name = "training" animation = "idle" animation_blend_time = 0.3 }
+
+	scale = 0.5
+}
